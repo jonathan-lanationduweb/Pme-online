@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "note": "Stories (vitrines) fictives, durée 24 h dans la version réelle.",
+  "vitrines": [
+    { "id": "am", "nom": "Atelier Morel", "ini": "AM", "cls": "ava--prune", "slides": [
+      { "t": "Plateau d'accueil livré ce matin : chêne massif, huit semaines de l'étude à la pose.", "bg": "bleu", "img": "img/ac-menuiserie.svg" },
+      { "t": "Nous cherchons un poseur de parquet pour janvier, deux chantiers à Villeurbanne.", "bg": "nuit" } ] },
+    { "id": "bq", "nom": "Brasserie du Quai", "ini": "BQ", "cls": "ava--nuit", "slides": [
+      { "t": "Nouvelle carte d'hiver à partir de ce soir.", "bg": "bleu", "img": "img/ac-brasserie.svg" },
+      { "t": "On cherche un fournisseur de bois de chauffe autour de Nantes.", "bg": "prune" } ] },
+    { "id": "dr", "nom": "Deux Rives", "ini": "DR", "cls": "", "slides": [
+      { "t": "Papier recyclé sur tous les catalogues de printemps.", "bg": "bleu", "img": "img/ac-imprimerie.svg" } ] },
+    { "id": "tv", "nom": "Transports Vasseur", "ini": "TV", "cls": "ava--jaune", "vu": true, "slides": [
+      { "t": "Deux tournées par semaine : Amiens, Lille, Rouen.", "bg": "jaune" } ] },
+    { "id": "ng", "nom": "Numérique Garonne", "ini": "NG", "cls": "ava--ciel", "slides": [
+      { "t": "Astuce du jour : testez vos sauvegardes une fois par trimestre.", "bg": "nuit" } ] },
+    { "id": "md", "nom": "Maison Duval", "ini": "MD", "cls": "ava--prune", "vu": true, "slides": [
+      { "t": "Les galettes sont arrivées.", "bg": "bleu", "img": "img/ac-boulangerie.svg" } ] },
+    { "id": "ba", "nom": "Bureau Aubrac", "ini": "BA", "cls": "ava--nuit", "slides": [
+      { "t": "Plan validé, chantier lancé en février.", "bg": "bleu", "img": "img/ac-bureau-etudes.svg" } ] },
+    { "id": "em", "nom": "Électricité Marchand", "ini": "EM", "cls": "ava--jaune", "slides": [
+      { "t": "Tableau électrique refait en une journée chez un client.", "bg": "jaune" } ] },
+    { "id": "cl", "nom": "Cabinet Lefèvre", "ini": "CL", "cls": "ava--prune", "slides": [
+      { "t": "Rappel : la facturation électronique arrive, préparez vos fichiers clients.", "bg": "bleu", "img": "img/ac-bureau-etudes.svg" } ] },
+    { "id": "ce", "nom": "Cidrerie du Bocage", "ini": "CB", "cls": "ava--nuit", "slides": [
+      { "t": "Première pressée de la saison.", "bg": "prune" } ] },
+    { "id": "ct", "nom": "Courtage Tardy", "ini": "CT", "cls": "ava--ciel", "slides": [
+      { "t": "Trois questions à poser avant de changer d'assurance pro.", "bg": "nuit" } ] },
+    { "id": "ep", "nom": "Entrepôts du Pont", "ini": "EP", "cls": "", "slides": [
+      { "t": "Nouvelle zone de stockage disponible dès janvier.", "bg": "bleu", "img": "img/ac-entrepot.svg" } ] }
+  ]
+}

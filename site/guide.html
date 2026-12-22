@@ -4,150 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guide PME et Académie · PME-Online</title>
-<meta name="description" content="Articles pratiques, parcours de formation et retours d'experts pour les dirigeants de PME. Contenus de démonstration.">
+<meta name="description" content="Guides, tutoriels et formations pour créer et développer une PME. Démonstration.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/guide.css">
-<link rel="stylesheet" href="css/p2.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
-<a class="sauter" href="#contenu">Aller au contenu</a>
-<header class="entete">
-  <div class="conteneur entete__ligne">
-    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
-    <nav class="nav" aria-label="Principale">
-      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Appels d'offres</a><a href="guide.html" aria-current="page">Guide PME</a>
-    </nav>
-    <div class="entete__actions">
-      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
-      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
-    </div>
-    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+<body class="app" data-active="">
+<main id="contenu" class="page">
+  <div class="ph"><div><h1>Guide PME</h1><p>Articles, tutoriels et retours d'experts pour les nouvelles entreprises. Chaque article renvoie vers la discussion du forum.</p></div></div>
+  <div class="chips"><button type="button" data-filtre="creation" aria-pressed="false">Création</button><button type="button" data-filtre="gestion" aria-pressed="false">Gestion</button><button type="button" data-filtre="vente" aria-pressed="false">Vente</button><button type="button" data-filtre="formation" aria-pressed="false">Formation</button></div>
+  <div class="grid grid--3" data-liste>
+    <a class="carte art-c" data-tags="creation" href="sujet.html"><div class="w"><img src="img/ac-bureau-etudes.svg" alt="" width="1200" height="600" loading="lazy"></div><div><span class="chip chip--b" style="justify-self:start">Création · 6 min</span><b>Créer son entreprise : les sept étapes, dans l'ordre</b><span class="muted petit">Statut, banque, assurance, premières factures. Liens officiels inclus.</span></div></a>
+    <a class="carte art-c" data-tags="gestion" href="sujet.html"><div class="w"><img src="img/ac-imprimerie.svg" alt="" width="1200" height="600" loading="lazy"></div><div><span class="chip chip--b" style="justify-self:start">Gestion · 8 min</span><b>Facturation électronique : se préparer sans paniquer</b><span class="muted petit">Calendrier, outils, premières questions à poser à son comptable.</span></div></a>
+    <a class="carte art-c" data-tags="vente" href="sujet.html"><div class="w"><img src="img/ac-entrepot.svg" alt="" width="1200" height="600" loading="lazy"></div><div><span class="chip chip--b" style="justify-self:start">Vente · 5 min</span><b>Répondre à un appel d'offres sans y laisser sa semaine</b><span class="muted petit">Lire, décider, répondre : une méthode en trois temps.</span></div></a>
+    <a class="carte art-c" data-tags="creation vente" href="sujet.html"><div class="w"><img src="img/ac-boulangerie.svg" alt="" width="1200" height="600" loading="lazy"></div><div><span class="chip chip--b" style="justify-self:start">Création · 7 min</span><b>Fixer ses prix quand on démarre</b><span class="muted petit">Coûts, marge, devis : trois chiffres à connaître avant la première offre.</span></div></a>
+    <a class="carte art-c" data-tags="gestion" href="sujet.html"><div class="w"><img src="img/ac-brasserie.svg" alt="" width="1200" height="600" loading="lazy"></div><div><span class="chip chip--b" style="justify-self:start">Gestion · 5 min</span><b>Choisir son statut juridique sans se tromper</b><span class="muted petit">Micro-entreprise, SAS, SARL : les questions à se poser avant de décider.</span></div></a>
+    <a class="carte art-c" data-tags="formation vente" href="sujet.html"><div class="w"><img src="img/ac-menuiserie.svg" alt="" width="1200" height="600" loading="lazy"></div><div><span class="chip chip--b" style="justify-self:start">Formation · 4 min</span><b>Se faire connaître sans budget publicitaire</b><span class="muted petit">Fiche entreprise, avis, réseau local : trois leviers gratuits.</span></div></a>
   </div>
-</header>
-<main id="contenu">
-
-<section class="g-tete">
-  <div class="conteneur g-tete__grille">
-    <div>
-      <h1>Guide PME et Académie</h1>
-      <p class="g-lede">Des articles courts pour décider, des parcours pour apprendre pas à pas, des retours de dirigeants qui sont passés par là. Informations générales, sans valeur de conseil juridique ou fiscal.</p>
-      <nav class="g-sommaire" aria-label="Dans cette page"><a href="#articles">Articles</a><a href="#parcours">Parcours de formation</a><a href="#experts">Retours d'experts</a><a href="forum.html">Forum</a></nav>
+  <section id="academie" class="carte bloc"><h2>Académie</h2>
+    <div class="grid grid--3">
+      <div class="note" style="display:grid"><b>Parcours « Premiers pas »</b><span>5 modules · 2 h · gratuit</span><span class="muted petit">Avec retours d'une experte-comptable vérifiée.</span></div>
+      <div class="note" style="display:grid"><b>Parcours « Vendre en B2B »</b><span>6 modules · 3 h</span><span class="muted petit">À venir.</span></div>
+      <div class="note" style="display:grid"><b>Questions aux experts</b><span>Chaque mois, en direct</span><a href="forum.html" style="color:var(--bleu);font-weight:700">Poser sa question sur le forum</a></div>
     </div>
-    <article class="g-une p2-une">
-      <img class="p2-une__regle" src="img/p2-regle.svg" alt="" width="360" height="40">
-      <p class="p2-une__cit" aria-hidden="true">Comparer trois devis, c'est d'abord les remettre sur le même pied.</p>
-      <p class="g-une__t"><span class="num">Article à la une · A-0012</span><span class="num">8 min</span></p>
-      <h2><a href="guide.html#articles">Lire un devis sans se laisser surprendre</a></h2>
-      <p>Ce qui est inclus, ce qui ne l'est pas, les lignes à surveiller : une méthode en cinq relectures pour comparer trois devis sur le même pied.</p>
-      <a class="lien-fleche" href="guide.html#articles">Lire l'article</a>
-    </article>
-  </div>
-</section>
-
-<section class="section g-articles" id="articles" aria-labelledby="h-art">
-  <div class="conteneur">
-    <div class="titre-section"><h2 id="h-art">Articles</h2><span class="num">données fictives</span></div>
-    <div class="onglets g-filtres" role="group" aria-label="Filtrer par thème">
-      <button type="button" data-theme="tous" aria-pressed="true">Tous</button>
-      <button type="button" data-theme="Gestion" aria-pressed="false">Gestion</button>
-      <button type="button" data-theme="Commercial" aria-pressed="false">Commercial</button>
-      <button type="button" data-theme="Numérique" aria-pressed="false">Numérique</button>
-      <button type="button" data-theme="Équipe" aria-pressed="false">Équipe</button>
-    </div>
-    <ol class="registre g-liste" id="liste-art">
-      <li class="ligne ligne--haute" data-theme="Commercial"><span class="ligne__n">A-0012</span><div class="ligne__corps"><a class="ligne__nom" href="guide.html#articles">Lire un devis sans se laisser surprendre</a><span class="ligne__meta">Commercial · Mis à jour le 10/12/2026</span></div><span class="ligne__etat num">8 min</span></li>
-      <li class="ligne ligne--haute" data-theme="Gestion"><span class="ligne__n">A-0011</span><div class="ligne__corps"><a class="ligne__nom" href="guide.html#articles">Suivre sa trésorerie sur une seule feuille</a><span class="ligne__meta">Gestion · Mis à jour le 02/12/2026</span></div><span class="ligne__etat num">6 min</span></li>
-      <li class="ligne ligne--haute" data-theme="Numérique"><span class="ligne__n">A-0010</span><div class="ligne__corps"><a class="ligne__nom" href="guide.html#articles">Six habitudes simples pour protéger ses données</a><span class="ligne__meta">Numérique · Mis à jour le 25/11/2026</span></div><span class="ligne__etat num">7 min</span></li>
-      <li class="ligne ligne--haute" data-theme="Équipe"><span class="ligne__n">A-0009</span><div class="ligne__corps"><a class="ligne__nom" href="guide.html#articles">Accueillir un apprenti : ce qu'il faut préparer</a><span class="ligne__meta">Équipe · Mis à jour le 18/11/2026</span></div><span class="ligne__etat num">9 min</span></li>
-      <li class="ligne ligne--haute" data-theme="Commercial"><span class="ligne__n">A-0008</span><div class="ligne__corps"><a class="ligne__nom" href="guide.html#articles">Répondre à son premier appel d'offres</a><span class="ligne__meta">Commercial · Mis à jour le 04/11/2026</span></div><span class="ligne__etat num">10 min</span></li>
-    </ol>
-    <p class="g-vide" id="art-vide" hidden>Aucun article pour ce thème pour le moment.</p>
-  </div>
-</section>
-
-<section class="section section--ciel g-parcours" id="parcours" aria-labelledby="h-par">
-  <div class="conteneur">
-    <div class="titre-section"><h2 id="h-par">Parcours de formation de l'Académie</h2><span class="num">3 parcours</span></div>
-    <div class="g-parcours__grille">
-      <article class="g-parcours__a">
-        <p class="g-parcours__n num">Parcours P-01</p>
-        <h3>Piloter sa trésorerie</h3>
-        <p>Pour un dirigeant qui veut voir clair sur les trois prochains mois. Quatre modules, une heure en tout.</p>
-        <ol class="g-modules">
-          <li><span class="num">M1</span>Entrées et sorties : le tableau de base<span class="num">12 min</span></li>
-          <li><span class="num">M2</span>Anticiper les retards de paiement<span class="num">15 min</span></li>
-          <li><span class="num">M3</span>Parler chiffres avec son comptable<span class="num">18 min</span></li>
-          <li><span class="num">M4</span>Votre plan sur trois mois<span class="num">15 min</span></li>
-        </ol>
-        <button class="btn" type="button" data-parcours="Piloter sa trésorerie">Suivre ce parcours</button>
-      </article>
-      <article class="g-parcours__b">
-        <p class="g-parcours__n num">Parcours P-02</p>
-        <h3>Gagner des marchés</h3>
-        <p>De la veille au dossier de réponse. Trois modules.</p>
-        <ol class="g-modules g-modules--court"><li><span class="num">M1</span>Repérer les bons appels<span class="num">10 min</span></li><li><span class="num">M2</span>Construire sa réponse<span class="num">20 min</span></li><li><span class="num">M3</span>Chiffrer et présenter son prix<span class="num">20 min</span></li></ol>
-        <button class="btn btn--secondaire" type="button" data-parcours="Gagner des marchés">Suivre ce parcours</button>
-      </article>
-      <article class="g-parcours__b">
-        <p class="g-parcours__n num">Parcours P-03</p>
-        <h3>Être visible en ligne</h3>
-        <p>Une fiche soignée, un site clair, des avis traités. Trois modules.</p>
-        <ol class="g-modules g-modules--court"><li><span class="num">M1</span>Soigner sa fiche entreprise<span class="num">12 min</span></li><li><span class="num">M2</span>Écrire pour être compris<span class="num">15 min</span></li><li><span class="num">M3</span>Répondre aux messages<span class="num">10 min</span></li></ol>
-        <button class="btn btn--secondaire" type="button" data-parcours="Être visible en ligne">Suivre ce parcours</button>
-      </article>
-    </div>
-    <p class="g-parcours__etat" id="par-etat" role="status" aria-live="polite"></p>
-  </div>
-</section>
-
-<section class="section g-experts" id="experts" aria-labelledby="h-exp">
-  <div class="conteneur">
-    <div class="titre-section"><h2 id="h-exp">Retours d'experts</h2><span class="num">témoignages fictifs</span></div>
-    <div class="g-experts__grille">
-      <figure class="g-cite g-cite--grande">
-        <blockquote><p>On croit que le devis le moins cher est le plus simple à comparer. C'est l'inverse : c'est celui où il manque le plus de lignes.</p></blockquote>
-        <figcaption><strong>Mireille Aubrac</strong>Experte-comptable, Aubrac Conseil (fictif)<span class="num">E-0003</span></figcaption>
-      </figure>
-      <figure class="g-cite">
-        <blockquote><p>Mon apprenti m'a appris à écrire ce que je faisais « à l'œil ». Mon atelier en est sorti plus clair pour tout le monde.</p></blockquote>
-        <figcaption><strong>Jérôme Morel</strong>Menuisier, Atelier Morel (fictif)<span class="num">E-0002</span></figcaption>
-      </figure>
-      <figure class="g-cite">
-        <blockquote><p>Le jour où j'ai rendu mes prix lisibles, mes clients ont arrêté de négocier sur des points qu'ils n'avaient pas compris.</p></blockquote>
-        <figcaption><strong>Camille Vasseur</strong>Imprimeuse, Vasseur &amp; Fils (fictif)<span class="num">E-0001</span></figcaption>
-      </figure>
-    </div>
-    <div class="g-forum">
-      <div><h3>Une question après la lecture ?</h3><p>Les dirigeants vérifiés échangent sur le forum : posez la vôtre, ou lisez celles des autres.</p></div>
-      <a class="btn" href="forum.html">Aller au forum</a>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
-<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
-  <div class="conteneur bandeau-appel__grille">
-    <div>
-      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
-      <p>Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
-    </div>
-    <div class="rangee"><a class="btn btn--jaune" href="verification.html">Demander la vérification</a><a class="btn btn--clair" href="verification.html#garanties">Ce que garantit le badge</a></div>
-  </div>
-</section>
-<footer class="pied sur-nuit">
-  <div class="conteneur">
-    <div class="pied__grille">
-      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
-      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
-      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
-      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
-    </div>
-    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
-  </div>
-</footer>
-<script src="js/base.js"></script>
-<script src="js/lot-b.js"></script>
+<script src="js/shell.js"></script>
 </body>
 </html>

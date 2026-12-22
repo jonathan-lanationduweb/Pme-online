@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon accueil · PME-Online</title>
+<meta name="description" content="Accueil du compte PME-Online : fil, annuaire, appels d'offres et profil. Données de démonstration.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="app" data-active="accueil">
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<main id="contenu" class="page">
+  <section class="carte bloc" aria-label="Bienvenue">
+    <h1 style="font:800 clamp(1.6rem,1.2rem + 1.6vw,2.4rem)/1.1 var(--f-titre);letter-spacing:-.03em">Bonjour <span data-moi-nom></span></h1>
+    <p class="muted">Reprenez où vous en étiez.</p>
+    <div class="btns"><a class="btn" href="reseau.html">Mon fil</a><a class="btn btn--ghost" href="annuaire.html">Annuaire</a><a class="btn btn--ghost" href="appels-d-offres.html">Appels d'offres</a><a class="btn btn--ghost" href="profil.html">Mon profil</a></div>
+  </section>
+
+  <div class="ph"><div><h2 style="font:800 clamp(1.6rem,1.2rem + 1.6vw,2.4rem)/1.1 var(--f-titre);letter-spacing:-.03em">Deux espaces, un seul compte</h2><p>On s'inscrit une fois. On passe de l'un à l'autre sans rien ressaisir.</p></div></div>
+  <div class="deux">
+    <section class="carte espace espace--r" aria-labelledby="e-reseau">
+      <h2 id="e-reseau">Le réseau social</h2>
+      <p>Suivez des entreprises, publiez vos actualités, partagez des stories, discutez sur le forum et écrivez en privé. Votre fil s'adapte à ce que vous suivez et lisez.</p>
+      <ul class="liste-s"><li><svg class="ico"><use href="#i-reseau"/></svg>Fil d'actualités et stories</li><li><svg class="ico"><use href="#i-forum"/></svg>Forum ouvert à tous en lecture</li><li><svg class="ico"><use href="#i-msg"/></svg>Messages privés entre professionnels</li></ul>
+      <div class="btns"><a class="btn" href="reseau.html">Ouvrir le réseau</a><a class="btn btn--ghost" href="forum.html">Aller au forum</a></div>
+    </section>
+    <section class="carte espace espace--o" aria-labelledby="e-outils">
+      <h2 id="e-outils">Les outils PME</h2>
+      <p>Trouvez une entreprise, demandez un devis, répondez à un appel d'offres, faites vérifier la vôtre. Gratuit aujourd'hui, avec des options payantes plus tard.</p>
+      <ul class="liste-s"><li><svg class="ico"><use href="#i-annu"/></svg>Annuaire gratuit des entreprises</li><li><svg class="ico"><use href="#i-devis"/></svg>Devis et appels d'offres</li><li><svg class="ico"><use href="#i-guide"/></svg>Guide PME et Académie</li></ul>
+      <div class="btns"><a class="btn" href="annuaire.html">Parcourir l'annuaire</a><a class="btn btn--ghost" style="border-color:var(--nuit);color:var(--nuit)" href="devis.html">Demander un devis</a></div>
+    </section>
+  </div>
+
+  <div class="ph"><div><h2 style="font:800 clamp(1.4rem,1.1rem + 1.4vw,2rem)/1.1 var(--f-titre);letter-spacing:-.03em">Entreprises à la une</h2></div><a class="btn btn--ghost btn--s" href="annuaire.html">Tout l'annuaire</a></div>
+  <div class="grid grid--3">
+    <article class="carte ent"><div class="ent__t"><div class="ava ava--prune">AM</div><div><b>Atelier Morel SARL <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"></b><small>Menuiserie · Lyon (69)</small></div></div><div class="ent__f"><a class="btn btn--s" href="entreprise.html">Voir la fiche</a><span class="ent__n">SIREN fictif</span></div></article>
+    <article class="carte ent"><div class="ent__t"><div class="ava ava--nuit">BQ</div><div><b>Brasserie du Quai SAS <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"></b><small>Restauration · Nantes (44)</small></div></div><div class="ent__f"><a class="btn btn--s" href="entreprise.html">Voir la fiche</a><span class="ent__n">SIREN fictif</span></div></article>
+    <article class="carte ent"><div class="ent__t"><div class="ava ava--ciel">NG</div><div><b>Numérique Garonne SAS <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"></b><small>Informatique · Toulouse (31)</small></div></div><div class="ent__f"><a class="btn btn--s" href="entreprise.html">Voir la fiche</a><span class="ent__n">SIREN fictif</span></div></article>
+  </div>
+
+  <section class="carte badge-cta" style="grid-template-columns:auto 1fr;align-items:center;gap:18px;display:grid">
+    <img src="img/sceau.svg" alt="" width="88" height="88">
+    <div style="display:grid;gap:8px"><h2>Le badge bleu : une entreprise qui existe vraiment</h2><p>Il atteste que l'entreprise est inscrite aux registres officiels et que le compte est géré par une personne autorisée. Il ne juge pas la qualité des prestations.</p><div><a class="btn btn--jaune btn--s" href="verification.html">Comment l'obtenir</a></div></div>
+  </section>
+</main>
+<script>try{if(!localStorage.getItem("pme-compte"))location.replace("connexion.html");}catch(e){}</script>
+<script src="js/shell.js"></script>
+</body>
+</html>

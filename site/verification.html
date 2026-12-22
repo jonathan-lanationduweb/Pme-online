@@ -3,201 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vérification et sceau · PME-Online</title>
-<meta name="description" content="Le parcours du badge bleu : existence de l'entreprise, puis mandat. Données fictives, aucune pièce n'est envoyée.">
+<title>Vérification et badge bleu · PME-Online</title>
+<meta name="description" content="Faites vérifier l'existence de votre entreprise et votre droit à la représenter pour obtenir le badge bleu. Démonstration.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/verification.css">
-<link rel="stylesheet" href="css/p2.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
-<a class="sauter" href="#contenu">Aller au contenu</a>
-<header class="entete">
-  <div class="conteneur entete__ligne">
-    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
-    <nav class="nav" aria-label="Principale">
-      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Appels d'offres</a><a href="guide.html">Guide PME</a>
-    </nav>
-    <div class="entete__actions">
-      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
-      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
-    </div>
-    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
-  </div>
-</header>
-<main id="contenu">
-
-<section class="v-tete">
-  <div class="conteneur v-tete__grille">
-    <div>
-      <h1>Un sceau, posé après contrôle</h1>
-      <p class="v-lede">Le badge bleu atteste deux choses vérifiées sur pièces : votre entreprise existe, et vous êtes autorisé à parler en son nom. Rien d'autre, rien de moins.</p>
-      <div class="rangee"><a class="btn" href="#parcours">Commencer la vérification</a><a class="lien-fleche" href="#garanties">Ce que le badge garantit</a></div>
-    </div>
-    <div class="v-planche" aria-label="Exemple de ligne scellée">
-      <p class="v-planche__t"><span>Registre PME-Online</span><span class="chiffre">Exemple fictif</span></p>
-      <ol class="registre">
-        <li class="ligne"><span class="ligne__n">0409</span><div class="ligne__corps"><span class="ligne__nom">Brasserie du Quai SAS</span><span class="ligne__meta">Existence contrôlée · mandat contrôlé</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
-        <li class="ligne"><span class="ligne__n">0411</span><div class="ligne__corps"><span class="ligne__nom">Cabinet Lefèvre &amp; Associés</span><span class="ligne__meta">Pièces déposées, examen en cours</span></div><span class="ligne__etat"><span class="statut statut--attente">En attente</span></span></li>
-      </ol>
-      <img class="sceau v-planche__sceau" src="img/sceau.svg" alt="Sceau : existence et mandat contrôlés" data-pose>
-    </div>
-  </div>
-</section>
-
-<section class="section v-parcours" id="parcours" aria-labelledby="h-parcours">
-  <div class="conteneur">
-    <div class="titre-section"><h2 id="h-parcours">Votre parcours de vérification</h2><span class="num">2 étapes</span></div>
-
-    <div class="v-grille">
-      <div class="v-colonne-g">
-        <ol class="v-etapes" id="v-etapes" aria-label="Étapes">
-          <li data-e="1" aria-current="step"><span class="v-etapes__n">1</span><span class="v-etapes__t">Existence<small>SIREN et dénomination</small></span><span class="statut statut--neutre" data-s="1">À faire</span></li>
-          <li data-e="2"><span class="v-etapes__n">2</span><span class="v-etapes__t">Mandat<small>Vos pièces justificatives</small></span><span class="statut statut--neutre" data-s="2">À faire</span></li>
-        </ol>
-
-        <figure class="p2-planche" id="v-planche" aria-label="Planche de contrôle : deux emplacements de tampon">
-          <img class="p2-planche__encreur" src="img/p2-encreur.svg" alt="" width="120" height="120">
-          <div class="p2-planche__fiche">
-            <p class="p2-planche__t num">Planche de contrôle N° 0413</p>
-            <div class="p2-slot" data-slot="1" data-state="neutre"><span class="p2-slot__nom">Existence</span><span class="p2-tp" aria-hidden="true"><b>À poser</b></span><span class="p2-slot__etat">À faire</span></div>
-            <div class="p2-slot" data-slot="2" data-state="neutre"><span class="p2-slot__nom">Mandat</span><span class="p2-tp" aria-hidden="true"><b>À poser</b></span><span class="p2-slot__etat">À faire</span></div>
-          </div>
-        </figure>
-
-        <div class="v-demo">
-          <p class="v-demo__t">Simuler un état</p>
-          <div class="v-demo__b" role="group" aria-label="État de la demande, démonstration">
-            <button class="btn btn--secondaire btn--petit" type="button" data-etat="attente">En attente</button>
-            <button class="btn btn--secondaire btn--petit" type="button" data-etat="verifie">Vérifié</button>
-            <button class="btn btn--secondaire btn--petit" type="button" data-etat="refuse">Refusé</button>
-          </div>
-        </div>
+<body class="app" data-active="">
+<main id="contenu" class="page page--2">
+  <div class="grid" style="align-content:start">
+    <div class="ph"><div><h1>Le badge bleu</h1><p>Il atteste deux choses vérifiées sur pièces : votre entreprise existe, et vous êtes autorisé à parler en son nom. Rien d'autre.</p></div><img src="img/sceau.svg" alt="" width="88" height="88"></div>
+    <section class="carte" aria-label="Parcours de vérification">
+      <div class="et" id="e1"><div class="et__n">1</div><div class="grid" style="gap:10px"><h2 style="font-size:19px;font-weight:800">Existence de l'entreprise</h2><p class="muted">Indiquez votre SIREN. Nous le comparons au registre public des entreprises.</p>
+        <form class="form" data-demo><div class="champ"><label for="siren">Numéro SIREN</label><input id="siren" inputmode="numeric" placeholder="123 456 789" value="123 456 789"><small>Pour cette démonstration, le SIREN 123 456 789 est fictif.</small></div><div class="btns"><button class="btn" type="submit">Rechercher l'entreprise</button></div></form>
+        <p class="ok" role="status">Entreprise trouvée (simulation) : Atelier Morel SARL, Lyon, active.</p></div></div>
+      <div class="et et--att" id="e2"><div class="et__n">2</div><div class="grid" style="gap:10px"><h2 style="font-size:19px;font-weight:800">Mandat : vous pouvez agir pour elle</h2><p class="muted">Déposez une preuve : extrait de registre à votre nom, ou e-mail sur le domaine de l'entreprise. Les pièces restent confidentielles.</p>
+        <div class="champ"><label for="piece">Pièce justificative (fictive)</label><input id="piece" type="file"></div></div></div>
+    </section>
+    <section class="carte bloc" aria-label="État du dossier">
+      <h2>État du dossier (simulation)</h2>
+      <div class="chips" role="group" aria-label="Simuler un état">
+        <button type="button" data-etat="att" aria-pressed="true">En attente</button>
+        <button type="button" data-etat="ok" aria-pressed="false">Vérifié</button>
+        <button type="button" data-etat="ref" aria-pressed="false">Refusé</button>
       </div>
-
-      <div class="v-feuille">
-        <!-- Étape 1 -->
-        <form class="v-panneau" id="v-form1" data-panneau="1" novalidate>
-          <div class="v-panneau__tete"><span class="num">Ligne 1 sur 2</span><h3>Existence de l'entreprise</h3></div>
-          <p>Indiquez le SIREN de l'entreprise que vous représentez. Pour cette démonstration, essayez le SIREN fictif <span class="chiffre">123 456 789</span>.</p>
-          <div class="champ"><label for="v-siren">Numéro SIREN</label><input id="v-siren" type="text" inputmode="numeric" autocomplete="off" maxlength="11" aria-describedby="v-siren-a"><p class="aide" id="v-siren-a">Neuf chiffres, avec ou sans espaces.</p></div>
-          <p class="erreur-b" id="v-err1" role="alert" hidden></p>
-          <div class="v-trouve" id="v-trouve" role="status" hidden>
-            <dl class="fiche"><div><dt>Dénomination</dt><dd class="texte">Atelier Morel SARL (fictif)</dd></div><div><dt>SIREN</dt><dd>123 456 789</dd></div><div><dt>Siège</dt><dd class="texte">Lyon (69)</dd></div><div><dt>Activité</dt><dd class="texte">Menuiserie sur mesure</dd></div></dl>
-            <p class="petit discret" style="margin:var(--e3) 0 0">Démonstration : en conditions réelles, ces informations viendraient d'un registre officiel.</p>
-          </div>
-          <div class="rangee"><button class="btn" type="submit" id="v-b1">Rechercher l'entreprise</button><button class="btn" type="button" id="v-suite1" hidden>Passer au mandat</button></div>
-        </form>
-
-        <!-- Étape 2 -->
-        <form class="v-panneau" id="v-form2" data-panneau="2" hidden novalidate>
-          <div class="v-panneau__tete"><span class="num">Ligne 2 sur 2</span><h3>Mandat : vous représentez l'entreprise</h3></div>
-          <p>Montrez que vous êtes autorisé à agir pour l'entreprise. La liste ci-dessous est indicative ; la liste définitive sera précisée avant la mise en service.</p>
-          <fieldset class="champ v-types">
-            <legend>Nature de votre qualité</legend>
-            <label class="case"><input type="radio" name="qualite" value="dirigeant" checked> <span>Dirigeant ou représentant légal</span></label>
-            <label class="case"><input type="radio" name="qualite" value="delegue"> <span>Personne déléguée par le dirigeant</span></label>
-          </fieldset>
-          <div class="champ"><label for="v-piece1">Pièce d'identité ou justificatif d'identité</label><input id="v-piece1" type="file"><p class="aide">Démonstration : le fichier n'est ni lu ni envoyé.</p></div>
-          <div class="champ"><label for="v-piece2">Justificatif de mandat</label><input id="v-piece2" type="file"><p class="aide">Par exemple un document attestant votre fonction ou une délégation signée.</p></div>
-          <label class="case"><input type="checkbox" id="v-ok"> <span>J'atteste sur l'honneur représenter cette entreprise et l'exactitude des pièces déposées.</span></label>
-          <p class="erreur-b" id="v-err2" role="alert" hidden></p>
-          <div class="rangee"><button class="btn btn--secondaire" type="button" id="v-retour2">Retour</button><button class="btn" type="submit">Déposer mes pièces</button></div>
-        </form>
-
-        <!-- États -->
-        <div class="v-panneau v-etat" data-panneau="attente" hidden tabindex="-1" role="status">
-          <div class="v-etat__t"><span class="statut statut--attente">En attente</span><span class="num">Déposé le 22/12/2026</span></div>
-          <h3>Vos pièces sont en cours d'examen</h3>
-          <p>Un membre de l'équipe contrôle l'existence et le mandat. Le délai varie selon le volume ; il sera précisé avant la mise en service. Vous serez prévenu dès la décision.</p>
-          <ol class="v-suivi"><li class="est-fait"><span class="num">22/12</span>Existence reconnue</li><li class="est-fait"><span class="num">22/12</span>Pièces de mandat reçues</li><li><span class="num">…</span>Examen en cours</li></ol>
-        </div>
-        <div class="v-panneau v-etat v-etat--ok" data-panneau="verifie" hidden tabindex="-1" role="status">
-          <img class="sceau" src="img/sceau.svg" alt="Sceau posé : existence et mandat contrôlés" style="--taille:132px" data-pose>
-          <div>
-            <div class="v-etat__t"><span class="statut statut--verifie">Vérifiée</span><span class="num">Contrôlée le 22/12/2026</span></div>
-            <h3>Le sceau est posé sur votre ligne</h3>
-            <p>Votre fiche porte désormais le badge bleu, daté. Il est revu périodiquement et peut être retiré si une pièce cesse d'être valable.</p>
-            <a class="lien-fleche" href="entreprise.html">Voir ma fiche entreprise</a>
-          </div>
-        </div>
-        <div class="v-panneau v-etat v-etat--non" data-panneau="refuse" hidden tabindex="-1" role="status">
-          <div class="v-etat__t"><span class="statut statut--refuse">Refusée</span><span class="num">Décision du 22/12/2026</span><span class="tampon">Refusé</span></div>
-          <h3>Nous n'avons pas pu poser le sceau</h3>
-          <p>Motif (exemple fictif) : le justificatif de mandat ne permet pas de lier votre nom à l'entreprise. Vous pouvez déposer une autre pièce ; votre fiche reste visible, sans badge.</p>
-          <button class="btn" type="button" id="v-reprendre">Déposer une nouvelle pièce</button>
-        </div>
-      </div>
-    </div>
+      <div class="note" id="etat-txt" role="status"><p><b>En attente.</b> Un contrôleur examine vos pièces, comptez 2 jours ouvrés.</p></div>
+    </section>
+    <section class="carte bloc"><h2>Ce que le badge atteste, et ce qu'il n'atteste pas</h2>
+      <div class="grid grid--2"><div><h3>Il atteste</h3><ul class="liste-s"><li>L'entreprise existe, au SIREN indiqué.</li><li>Le compte est géré par une personne autorisée.</li></ul></div><div><h3>Il n'atteste pas</h3><ul class="liste-s"><li>La qualité des prestations.</li><li>La solidité financière.</li><li>Un abonnement : le badge est gratuit et distinct.</li></ul></div></div>
+    </section>
   </div>
-</section>
-
-<section class="section section--ciel v-garanties" id="garanties" aria-labelledby="h-gar">
-  <div class="conteneur">
-    <div class="titre-section"><h2 id="h-gar">Ce que le badge garantit</h2><span class="num">02</span></div>
-    <div class="v-deux">
-      <div class="v-liste v-liste--oui">
-        <h3>Le badge atteste</h3>
-        <ul>
-          <li>L'entreprise existe, au SIREN indiqué.</li>
-          <li>La personne qui gère la fiche est autorisée à agir pour elle.</li>
-          <li>La date du dernier contrôle, visible sur la fiche.</li>
-        </ul>
-      </div>
-      <div class="v-liste v-liste--non">
-        <h3>Le badge n'atteste pas</h3>
-        <ul>
-          <li>La qualité des prestations ou la solidité financière.</li>
-          <li>Un avis, une recommandation ou une note.</li>
-          <li>Une conformité à une obligation particulière : à vérifier directement avec l'entreprise.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section v-distinction" aria-labelledby="h-dist">
-  <div class="conteneur">
-    <div class="titre-section"><h2 id="h-dist">Vérification et abonnement, deux choses distinctes</h2><span class="num">03</span></div>
-    <div class="v-defil">
-      <table class="v-table">
-        <caption class="sr-only">Comparaison entre la vérification et un abonnement</caption>
-        <thead><tr><th scope="col"><span class="sr-only">Critère</span></th><th scope="col">Vérification (sceau)</th><th scope="col">Abonnement</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Ce que c'est</th><td>Un contrôle sur pièces, daté</td><td>Des outils et une visibilité en plus</td></tr>
-          <tr><th scope="row">Qui décide</th><td>L'équipe de contrôle, sur pièces</td><td>Vous, en choisissant une offre</td></tr>
-          <tr><th scope="row">Peut-on l'acheter ?</th><td>Non : ni accélérer ni obtenir le sceau contre paiement</td><td>Oui, c'est son objet</td></tr>
-          <tr><th scope="row">Ce que ça change</th><td>Le sceau apparaît sur votre fiche</td><td>Fonctions supplémentaires ; aucun effet sur le sceau</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="petit discret v-note">Les offres et leurs conditions seront détaillées séparément ; rien ici ne vaut tarif.</p>
-  </div>
-</section>
-
+  <aside class="cote"><section class="carte bloc"><h2>Où le voit-on ?</h2><p class="muted">Sur votre fiche, dans l'annuaire, sur vos publications et vos messages.</p><div class="ent__t"><div class="ava">AM</div><div><b>Atelier Morel SARL <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"></b><small>Menuiserie · Lyon</small></div></div></section></aside>
 </main>
-<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
-  <div class="conteneur bandeau-appel__grille">
-    <div>
-      <h2 id="appel">Une question avant de déposer vos pièces ?</h2>
-      <p>Le guide explique le contrôle pas à pas, et le forum répond aux cas particuliers.</p>
-    </div>
-    <div class="rangee"><a class="btn btn--jaune" href="guide.html">Lire le guide</a><a class="btn btn--clair" href="forum.html">Poser la question</a></div>
-  </div>
-</section>
-<footer class="pied sur-nuit">
-  <div class="conteneur">
-    <div class="pied__grille">
-      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
-      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
-      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
-      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
-    </div>
-    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
-  </div>
-</footer>
-<script src="js/base.js"></script>
-<script src="js/lot-b.js"></script>
+<script src="js/shell.js"></script>
+<script>
+(function () {
+  var t = { att: '<p><b>En attente.</b> Un contrôleur examine vos pièces, comptez 2 jours ouvrés.</p>', ok: '<p><b>Vérifié.</b> Le badge bleu apparaît sur votre fiche et vos publications.</p>', ref: '<p><b>Refusé.</b> La pièce ne prouve pas votre mandat. Vous pouvez en déposer une autre.</p>' };
+  var bs = document.querySelectorAll('[data-etat]'), box = document.getElementById('etat-txt'), e2 = document.getElementById('e2');
+  bs.forEach(function (b) { b.addEventListener('click', function () { bs.forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); var k = b.getAttribute('data-etat'); box.innerHTML = t[k]; e2.className = 'et et--' + k; }); });
+})();
+</script>
 </body>
 </html>

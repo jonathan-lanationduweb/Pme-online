@@ -4,150 +4,100 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réseau · PME-Online</title>
-<meta name="description" content="Le fil d'activité des entreprises que vous suivez, des connexions suggérées et la publication d'une actualité. Données de démonstration.">
+<meta name="description" content="Le fil social de PME-Online : actualités d'entreprises, stories, forum et appels d'offres. Lisible sans compte, personnalisé avec un compte. Données de démonstration.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/reseau.css">
-<link rel="stylesheet" href="css/p2.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
-<a class="sauter" href="#contenu">Aller au contenu</a>
-
-<header class="entete">
-  <div class="conteneur entete__ligne">
-    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
-    <nav class="nav" aria-label="Principale">
-      <a href="annuaire.html">Annuaire</a><a href="reseau.html" aria-current="page">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Opportunités</a><a href="guide.html">Ressources</a>
-    </nav>
-    <div class="entete__actions">
-      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
-      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+<body class="app" data-active="reseau">
+<main id="contenu" class="page page--2">
+  <div class="grid" style="align-content:start">
+    <div class="onglets" role="tablist" data-onglets aria-label="Réseau">
+      <button role="tab" aria-selected="true" data-cible="p-fil">Fil</button>
+      <button role="tab" aria-selected="false" data-cible="p-rel">Relations</button>
+      <button role="tab" aria-selected="false" data-cible="messages" data-connecte hidden>Messages</button>
     </div>
-    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
-  </div>
-</header>
 
-<main id="contenu">
-<section class="r-tete">
-  <div class="conteneur r-tete__grille">
-    <div>
-      <p class="petit discret r-fil"><a href="index.html">Accueil</a> / Réseau</p>
-      <h1>Le réseau</h1>
-    </div>
-    <p class="r-tete__lede">Les nouvelles des entreprises que vous suivez, rangées dans l'ordre du registre. Aperçu de démonstration, sans compte réel.</p>
-  </div>
-</section>
+    <div id="p-fil" class="grid" style="align-content:start">
+      <section class="carte" aria-label="Vitrines"><div data-vitrines></div></section>
 
-<div class="conteneur r-grille">
+      <section class="carte compo" aria-label="Publier">
+        <div class="compo__l">
+          <div class="ava ava--s ava--r" data-moi></div>
+          <button class="compo__champ" type="button" data-publier>Partagez une actualité, une offre ou une question…</button>
+        </div>
+        <div class="compo__a">
+          <button type="button" data-story-creer><svg class="ico"><use href="#i-plus"/></svg>Story</button>
+          <button type="button" data-publier><svg class="ico"><use href="#i-img"/></svg>Publication</button>
+          <a class="btn btn--s btn--ghost" href="devis.html" style="margin-left:auto">Demander un devis</a>
+        </div>
+      </section>
 
-  <div class="r-fil-col">
-
-    <section class="r-publier" id="publier" aria-labelledby="t-publier">
-      <h2 id="t-publier">Publier une actualité</h2>
-      <form id="r-form" data-simule="publication" novalidate>
-        <div class="champ"><label for="r-texte">Votre message</label><textarea id="r-texte" name="texte" rows="4" maxlength="500" aria-describedby="r-aide r-erreur"></textarea>
-          <p class="aide" id="r-aide"><span class="num" id="r-compte">500</span> caractères restants. Pas de coordonnées personnelles.</p>
-          <p class="erreur" id="r-erreur" hidden></p></div>
-        <div class="rangee r-publier__actions"><button class="btn" type="submit">Publier</button><span class="petit discret">Démonstration : le message reste sur cette page et disparaît à l'actualisation.</span></div>
+      <div class="onglets" role="tablist" data-fil-onglets aria-label="Contenu du fil">
+        <button role="tab" aria-selected="true" data-t="pour">Pour vous</button>
+        <button role="tab" aria-selected="false" data-t="abo">Abonnements</button>
+        <button role="tab" aria-selected="false" data-t="ao">Appels d'offres</button>
+        <button role="tab" aria-selected="false" data-t="forum">Forum</button>
+      </div>
+      <form class="tagrech carte" data-tag-form role="search" aria-label="Filtrer le fil par hashtag">
+        <label for="tag-q" class="sr">Chercher un hashtag</label>
+        <div class="tagrech__l"><span class="tagrech__c"><span aria-hidden="true">#</span><input id="tag-q" type="text" data-tag-q autocomplete="off" placeholder="recrutement, devis, nantes…"></span><button class="btn" type="submit">Appliquer</button></div>
+        <div class="chips chips--ligne" data-tag-sugg aria-label="Hashtags suggérés"></div>
       </form>
-    </section>
-
-    <div class="r-filtres" role="group" aria-label="Filtrer le fil">
-      <button type="button" class="r-filtre" data-filtre="tout" aria-pressed="true">Tout</button>
-      <button type="button" class="r-filtre" data-filtre="suivi" aria-pressed="false">Entreprises suivies</button>
-      <button type="button" class="r-filtre" data-filtre="ao" aria-pressed="false">Appels d'offres</button>
+      <p class="filtre-actif" data-tag-actif role="status" hidden></p>
+      <div class="fil" data-fil aria-live="polite"></div>
     </div>
 
-    <h2 class="sr-only">Fil d'activité</h2>
-    <ol class="r-fil-liste" id="r-fil">
-      <li class="r-item" data-type="ao" data-reveal>
-        <div class="r-item__marge"><span class="num">0416</span></div>
-        <article>
-          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Atelier Morel SARL</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-21">21/12/2026</time></header>
-          <p>Nous publions un appel d'offres pour l'agencement de 180 m² de bureaux à Villeurbanne. Visite du site possible jusqu'au 05/01/2027.</p>
-          <p class="r-item__lien"><a class="lien-fleche" href="appel-d-offres.html">Lire l'appel d'offres AO-0016</a></p>
-          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="7"><span>Utile</span> <span class="num">7</span></button><a href="reseau.html#message">Répondre</a></div>
-        </article>
-      </li>
-      <li class="r-item" data-type="suivi" data-reveal style="--i:1">
-        <div class="r-item__marge"><span class="num">0388</span></div>
-        <article>
-          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Numérique Garonne SAS</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-20">20/12/2026</time></header>
-          <p>Fermeture annuelle du 24/12/2026 au 02/01/2027. Les demandes de maintenance urgentes restent traitées par l'astreinte.</p>
-          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="3"><span>Utile</span> <span class="num">3</span></button><a href="reseau.html#message">Répondre</a></div>
-        </article>
-      </li>
-      <li class="r-item" data-type="suivi" data-reveal style="--i:2">
-        <div class="r-item__marge"><span class="num">0361</span></div>
-        <article>
-          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Imprimerie des Deux Rives</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-18">18/12/2026</time></header>
-          <p>Nouvelle presse numérique installée en novembre : les petites séries de moins de 500 exemplaires sont désormais livrées sous cinq jours ouvrés.</p>
-          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="12"><span>Utile</span> <span class="num">12</span></button><a href="reseau.html#message">Répondre</a></div>
-        </article>
-      </li>
-      <li class="r-item" data-type="ao" data-reveal style="--i:3">
-        <div class="r-item__marge"><span class="num">0342</span></div>
-        <article>
-          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Transports Vasseur &amp; Fils</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-17">17/12/2026</time></header>
-          <p>Recherche d'un prestataire pour deux tournées hebdomadaires de palettes entre Amiens et Lille, à compter du 15/01/2027.</p>
-          <p class="r-item__lien"><a class="lien-fleche" href="appel-d-offres.html">Lire l'appel d'offres AO-0014</a></p>
-          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="4"><span>Utile</span> <span class="num">4</span></button><a href="reseau.html#message">Répondre</a></div>
-        </article>
-      </li>
-    </ol>
-    <p class="r-vide" id="r-vide" hidden>Aucune actualité dans cette catégorie pour le moment.</p>
+    <div id="p-rel" class="grid" hidden style="align-content:start">
+      <h2 class="carte__t" style="padding:0">Invitations</h2>
+      <section class="carte" id="invitations">
+        <div class="rp"><div class="rp__t"><div class="ava ava--s ava--r ava--prune">CL</div><div><b>Claire Lefèvre</b><br><small class="muted">Cabinet Lefèvre · Lille</small></div><div class="btns" style="margin-left:auto"><button class="btn btn--s" type="button" data-suivre aria-pressed="false" data-non="Accepter" data-oui="Acceptée">Accepter</button></div></div></div>
+        <div class="rp"><div class="rp__t"><div class="ava ava--s ava--r ava--ciel">NG</div><div><b>Nicolas Garonne</b><br><small class="muted">Numérique Garonne · Toulouse</small></div><div class="btns" style="margin-left:auto"><button class="btn btn--s" type="button" data-suivre aria-pressed="false" data-non="Accepter" data-oui="Acceptée">Accepter</button></div></div></div>
+      </section>
+      <h2 class="carte__t" style="padding:0">Personnes que vous pourriez connaître</h2>
+      <div class="grid grid--2">
+        <article class="carte ent"><div class="ent__t"><div class="ava ava--r ava--nuit">SA</div><div><b>Sophie Aubrac <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"></b><small>Ingénieure · Clermont-Ferrand</small></div></div><p class="petit muted">Travaille sur 3 appels d'offres bâtiment.</p><div class="ent__f"><button class="btn btn--s" type="button" data-suivre aria-pressed="false" data-non="Se connecter" data-oui="Invitation envoyée">Se connecter</button></div></article>
+        <article class="carte ent"><div class="ent__t"><div class="ava ava--r">PV</div><div><b>Paul Vasseur</b><small>Dirigeant · Amiens</small></div></div><p class="petit muted">Transports Vasseur &amp; Fils, 6 relations en commun.</p><div class="ent__f"><button class="btn btn--s" type="button" data-suivre aria-pressed="false" data-non="Se connecter" data-oui="Invitation envoyée">Se connecter</button></div></article>
+        <article class="carte ent"><div class="ent__t"><div class="ava ava--r ava--jaune">EM</div><div><b>Élise Marchand <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"></b><small>Électricienne · Dijon</small></div></div><p class="petit muted">A répondu à un de vos appels d'offres.</p><div class="ent__f"><button class="btn btn--s" type="button" data-suivre aria-pressed="false" data-non="Se connecter" data-oui="Invitation envoyée">Se connecter</button></div></article>
+        <article class="carte ent"><div class="ent__t"><div class="ava ava--r ava--prune">MD</div><div><b>Marie Duval</b><small>Boulangère · Rennes</small></div></div><p class="petit muted">Suit 4 de vos relations.</p><div class="ent__f"><button class="btn btn--s" type="button" data-suivre aria-pressed="false" data-non="Se connecter" data-oui="Invitation envoyée">Se connecter</button></div></article>
+      </div>
+    </div>
+
+    <section id="messages" class="carte msg" hidden aria-label="Messagerie">
+      <div class="msg__l" role="tablist" aria-label="Conversations">
+        <button type="button" aria-selected="true"><div class="ava ava--s ava--r ava--prune">CL</div><span><b>Claire Lefèvre</b><small>Merci pour le devis…</small></span></button>
+        <button type="button" aria-selected="false"><div class="ava ava--s ava--r ava--nuit">PV</div><span><b>Paul Vasseur</b><small>Livraison jeudi ?</small></span></button>
+      </div>
+      <div class="msg__f">
+        <div class="msg__fil"><div class="bulle">Bonjour, merci pour le devis du plateau d'accueil. Pouvez-vous confirmer le délai ?</div><div class="bulle bulle--moi">Bonjour Claire, huit semaines à partir de la validation du plan.</div></div>
+        <div class="msg__fil" hidden><div class="bulle">Bonjour, la livraison de jeudi tient toujours ?</div></div>
+        <form class="msg__saisie"><input type="text" placeholder="Écrire un message" aria-label="Message"><button class="btn btn--s" type="submit">Envoyer</button></form>
+      </div>
+    </section>
   </div>
 
-  <aside class="r-lateral" aria-label="Connexions et messages">
-    <section aria-labelledby="t-sugg">
-      <div class="titre-section"><h2 id="t-sugg">Connexions suggérées</h2></div>
-      <ol class="registre r-sugg">
-        <li class="ligne ligne--haute"><span class="ligne__n">0317</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Bureau d'études Aubrac</a><span class="ligne__meta">Ingénierie du bâtiment · 63</span></div><span class="ligne__etat"><button class="btn btn--secondaire btn--petit r-conn" type="button" aria-pressed="false" data-nom="Bureau d'études Aubrac">Se connecter</button></span></li>
-        <li class="ligne ligne--haute"><span class="ligne__n">0251</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Logistique Tardy</a><span class="ligne__meta">Entreposage · 95</span></div><span class="ligne__etat"><button class="btn btn--secondaire btn--petit r-conn" type="button" aria-pressed="false" data-nom="Logistique Tardy">Se connecter</button></span></li>
-        <li class="ligne ligne--haute"><span class="ligne__n">0409</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Brasserie du Quai SAS</a><span class="ligne__meta">Restauration · 44</span></div><span class="ligne__etat"><button class="btn btn--secondaire btn--petit r-conn" type="button" aria-pressed="false" data-nom="Brasserie du Quai SAS">Se connecter</button></span></li>
-      </ol>
-      <p class="petit discret r-conn-etat" id="r-conn-etat" role="status"></p>
-      <a class="lien-fleche" href="annuaire.html">Chercher d'autres entreprises</a>
+  <aside class="cote" aria-label="Compléments">
+    <div data-fil-reglages></div>
+    <section class="carte">
+      <h2 class="carte__t">Entreprises à suivre</h2>
+      <ul class="sug">
+        <li><a class="sug__ava" href="entreprise.html?id=md" aria-label="Fiche de Maison Duval"><div class="ava ava--s ava--prune">MD</div></a><div><b><a href="entreprise.html?id=md">Maison Duval</a></b><small>Boulangerie · Rennes</small></div><a class="btn btn--ghost btn--s" style="margin-left:auto" href="entreprise.html?id=md" aria-label="Voir la fiche de Maison Duval">Voir</a></li>
+        <li><a class="sug__ava" href="entreprise.html?id=ba" aria-label="Fiche du Bureau d'études Aubrac"><div class="ava ava--s ava--nuit">BA</div></a><div><b><a href="entreprise.html?id=ba">Bureau d'études Aubrac</a></b><small>Ingénierie · Clermont</small></div><a class="btn btn--ghost btn--s" style="margin-left:auto" href="entreprise.html?id=ba" aria-label="Voir la fiche du Bureau d'études Aubrac">Voir</a></li>
+        <li><a class="sug__ava" href="entreprise.html?id=em" aria-label="Fiche d'Électricité Marchand"><div class="ava ava--s ava--jaune">EM</div></a><div><b><a href="entreprise.html?id=em">Électricité Marchand</a></b><small>Bâtiment · Dijon</small></div><a class="btn btn--ghost btn--s" style="margin-left:auto" href="entreprise.html?id=em" aria-label="Voir la fiche d'Électricité Marchand">Voir</a></li>
+      </ul>
     </section>
-
-    <section class="r-message" id="message" aria-labelledby="t-message">
-      <h2 id="t-message">Écrire un message</h2>
-      <form data-simule="message" id="r-msg" novalidate>
-        <div class="champ"><label for="m-dest">Destinataire</label>
-          <select id="m-dest" name="dest"><option>Atelier Morel SARL</option><option>Numérique Garonne SAS</option><option>Imprimerie des Deux Rives</option></select></div>
-        <div class="champ"><label for="m-txt">Message</label><textarea id="m-txt" name="msg" rows="3" aria-describedby="m-erreur"></textarea><p class="erreur" id="m-erreur" hidden></p></div>
-        <button class="btn" type="submit">Envoyer</button>
-        <div class="message message--info" data-signe="i" id="m-ok" role="status" hidden><p><strong>Message simulé</strong>Rien n'a été envoyé : ceci est une démonstration.</p></div>
-      </form>
+    <section class="carte tend">
+      <h2 class="carte__t">Sujets du moment</h2>
+      <ul><li><small>Forum · en hausse</small><a href="reseau.html?tag=facturationelectronique" data-tag-lien="facturationelectronique">#facturationélectronique</a><small>128 messages</small></li><li><small>Appels d'offres</small><a href="reseau.html?tag=maintenanceinformatique" data-tag-lien="maintenanceinformatique">#maintenanceinformatique</a><small>14 nouveaux cette semaine</small></li><li><small>Réseau</small><a href="reseau.html?tag=recrutement" data-tag-lien="recrutement">#recrutement</a><small>96 publications</small></li></ul>
     </section>
   </aside>
-</div>
 </main>
-
-<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
-  <div class="conteneur bandeau-appel__grille">
-    <div>
-      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
-      <p>Gratuit. Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
-    </div>
-    <div class="rangee"><a class="btn btn--jaune" href="inscription.html">Créer un compte</a><a class="btn btn--clair" href="verification.html">Comment ça marche</a></div>
-  </div>
-</section>
-
-<footer class="pied sur-nuit">
-  <div class="conteneur">
-    <div class="pied__grille">
-      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p class="pied__mot">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
-      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
-      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Faire vérifier mon entreprise</a></li></ul></div>
-      <div><h2>Compte</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche</a></li></ul></div>
-    </div>
-    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
-  </div>
-</footer>
-
-<script src="js/base.js"></script>
-<script src="js/lot-a.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/fil.js"></script>
+<script>
+function ouvrirSelonHash() { var cb = { '#messages': 'messages', '#invitations': 'p-rel' }[location.hash]; if (cb === 'messages' && !PME.compte()) cb = null; if (cb) { var t = document.querySelector('[data-cible="' + cb + '"]'); if (t) t.click(); } }
+ouvrirSelonHash(); window.addEventListener('hashchange', ouvrirSelonHash);
+</script>
 </body>
 </html>

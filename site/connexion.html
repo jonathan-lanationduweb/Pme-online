@@ -4,87 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Connexion · PME-Online</title>
-<meta name="robots" content="noindex">
+<meta name="description" content="Connectez-vous à PME-Online. Démonstration, aucun compte réel.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/compte.css">
-<link rel="stylesheet" href="css/p2.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
-<a class="sauter" href="#contenu">Aller au contenu</a>
-
-<header class="entete">
-  <div class="conteneur entete__ligne">
-    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
-    <nav class="nav" aria-label="Principale">
-      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Opportunités</a><a href="guide.html">Ressources</a>
-    </nav>
-    <div class="entete__actions">
-      <a class="btn btn--secondaire btn--petit" href="connexion.html" aria-current="page">Connexion</a>
-      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
-    </div>
-    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
-  </div>
-</header>
-
-<main id="contenu" class="c-page">
-  <div class="conteneur c-grille">
-
-    <section class="c-feuille" aria-labelledby="t-connexion">
-      <p class="c-num num">Accès au registre</p>
-      <h1 id="t-connexion">Connexion</h1>
-      <p class="discret">Retrouvez vos demandes de devis, vos messages et la fiche de votre entreprise.</p>
-
-      <form class="c-form" id="c-connexion" data-simule="connexion" novalidate>
-        <div class="message message--erreur" data-signe="!" id="c-erreur-globale" role="alert" hidden><p><strong>Connexion impossible</strong><span id="c-erreur-texte"></span></p></div>
-        <div class="champ"><label for="c-mail">E-mail</label><input id="c-mail" name="mail" type="email" autocomplete="username" required aria-describedby="c-mail-e"><p class="erreur" id="c-mail-e" hidden></p></div>
-        <div class="champ"><label for="c-mdp">Mot de passe</label>
-          <div class="c-mdp"><input id="c-mdp" name="mdp" type="password" autocomplete="current-password" required aria-describedby="c-mdp-e"><button class="c-voir" type="button" data-voir="c-mdp" aria-pressed="false">Afficher</button></div>
-          <p class="erreur" id="c-mdp-e" hidden></p></div>
-        <div class="c-ligne">
-          <label class="case"><input type="checkbox" name="rester"> <span>Rester connecté sur cet appareil</span></label>
-          <button class="c-lien" type="button" id="c-oubli">Mot de passe oublié</button>
-        </div>
-        <button class="btn" type="submit">Se connecter</button>
-        <p class="petit discret c-note">Démonstration : rien n'est envoyé ni enregistré. Aucun compte réel n'existe.</p>
-      </form>
-
-      <div class="message message--info" data-signe="i" id="c-succes" role="status" hidden><p><strong>Connexion simulée</strong>Dans la version réelle, vous arriveriez sur votre tableau de bord. <a href="reseau.html">Voir le réseau</a></p></div>
-      <div class="message message--info" data-signe="i" id="c-oubli-msg" role="status" hidden><p><strong>Réinitialisation simulée</strong>Un lien serait envoyé à l'adresse saisie, valable une heure.</p></div>
-
-      <p class="c-bas">Pas encore au registre ? <a class="lien-fleche" href="inscription.html">Créer un compte</a></p>
-    </section>
-
-    <aside class="c-registre" aria-label="À propos du registre">
-      <img class="p2-carnet" src="img/p2-carnet.svg" alt="" width="320" height="400">
-      <div class="feuille-lignee c-page-reg">
-        <p class="c-reg-titre">Registre PME-Online</p>
-        <ol class="c-reg-liste">
-          <li><span class="num">0001</span> Vous vous connectez</li>
-          <li><span class="num">0002</span> Vous retrouvez vos demandes</li>
-          <li><span class="num">0003</span> Vous suivez les réponses</li>
-          <li><span class="num">0004</span> Vous faites sceller votre fiche</li>
-        </ol>
-      </div>
-      <p class="c-reg-texte">Le sceau bleu n'apparaît sur une fiche qu'après contrôle de l'existence de l'entreprise et du mandat de son représentant.</p>
-    </aside>
-  </div>
+<body class="app" data-active="">
+<main id="contenu" class="centre">
+  <h1>Bon retour</h1>
+  <p class="muted">Connectez-vous pour retrouver votre fil, vos devis et vos messages.</p>
+  <section class="carte bloc">
+    <form class="form" data-demo>
+      <div class="champ"><label for="mail">Adresse e-mail</label><input id="mail" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="mdp">Mot de passe</label><input id="mdp" type="password" autocomplete="current-password" required></div>
+      <button class="btn" type="submit">Se connecter</button>
+      <a href="connexion.html" style="color:var(--bleu);font-weight:700;font-size:15px">Mot de passe oublié</a>
+    </form>
+    <p class="ok" role="status">Démonstration : aucune connexion réelle. <a href="index.html" style="color:var(--bleu)">Retour à l'accueil</a></p>
+    <div class="sep">ou</div>
+    <button class="btn btn--jaune" type="button" data-demo-entrer>Entrer avec le compte de démonstration</button>
+    <p class="petit muted">Compte fictif « Camille Laurent, gérante » : aucun mot de passe, rien n'est envoyé, tout reste dans votre navigateur.</p>
+  </section>
+  <p class="muted" style="text-align:center">Pas encore de compte ? <a href="inscription.html" style="color:var(--bleu);font-weight:700">Créer un compte gratuit</a></p>
 </main>
-
-<footer class="pied sur-nuit">
-  <div class="conteneur">
-    <div class="pied__grille">
-      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p class="pied__mot">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
-      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
-      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Faire vérifier mon entreprise</a></li></ul></div>
-      <div><h2>Compte</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche</a></li></ul></div>
-    </div>
-    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
-  </div>
-</footer>
-
-<script src="js/base.js"></script>
-<script src="js/lot-a.js"></script>
+<script src="js/shell.js"></script>
 </body>
 </html>

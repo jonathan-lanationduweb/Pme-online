@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon profil · PME-Online</title>
+<meta name="description" content="Profil d'un membre de PME-Online : présentation, publications, photos, parcours et recommandations. Compte de démonstration.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="app" data-active="profil">
+<main id="contenu" class="page">
+  <p data-connecte hidden><a class="btn btn--ghost btn--s" href="compte.html">← Retour à mon accueil</a></p>
+  <p class="note" data-visiteur><span>Vous regardez un profil d'exemple.</span> <button class="btn btn--s" type="button" data-demo-entrer style="margin-left:auto">Entrer avec le compte de démonstration</button></p>
+
+  <section class="carte" style="overflow:hidden">
+    <div class="couv"><img src="img/ac-bureau-etudes.svg" alt="" width="1200" height="400"></div>
+    <div class="pf">
+      <div class="pf__l">
+        <div class="ava ava--r pf__ava" data-moi>CL</div>
+        <div class="pf__act">
+          <a class="btn" href="parametres.html">Modifier le profil</a>
+          <button class="btn btn--ghost" type="button" data-copier>Partager le profil</button>
+        </div>
+      </div>
+      <h1><span data-moi-nom>Camille Laurent</span> <img class="verif" style="width:26px;height:26px" src="img/sceau-mini.svg" alt="Compte vérifié"></h1>
+      <p class="muted"><span data-moi-poste>Gérante · Atelier Laurent</span> · <span data-moi-ville>Lyon</span></p>
+      <ul class="chiffres" aria-label="Chiffres du profil"><li><b>24</b> publications</li><li><b>214</b> relations</li><li><b>38</b> suivis</li><li><b>12</b> recommandations</li></ul>
+    </div>
+    <div class="une" aria-label="À la une">
+      <button type="button" class="une__i" data-story="moi"><span class="une__r"><img src="img/ac-menuiserie.svg" alt=""></span>Chantiers</button>
+      <button type="button" class="une__i" data-story="moi"><span class="une__r"><img src="img/ac-bureau-etudes.svg" alt=""></span>Études</button>
+      <button type="button" class="une__i" data-story="moi"><span class="une__r"><img src="img/ac-entrepot.svg" alt=""></span>Atelier</button>
+      <button type="button" class="une__i" data-story="moi"><span class="une__r"><img src="img/ac-imprimerie.svg" alt=""></span>Salons</button>
+    </div>
+  </section>
+
+  <div class="page--2 page" style="padding:0">
+    <div class="grid" style="align-content:start">
+      <div class="onglets" role="tablist" data-onglets aria-label="Sections du profil">
+        <button role="tab" aria-selected="true" data-cible="t-pub">Publications</button>
+        <button role="tab" aria-selected="false" data-cible="t-photos">Photos</button>
+        <button role="tab" aria-selected="false" data-cible="t-parcours">Parcours</button>
+        <button role="tab" aria-selected="false" data-cible="t-reco">Recommandations</button>
+      </div>
+
+      <div id="t-pub" class="fil">
+        <section class="carte compo" aria-label="Publier">
+          <div class="compo__l"><div class="ava ava--s ava--r" data-moi>CL</div><button class="compo__champ" type="button" data-compo>Quoi de neuf dans votre entreprise ?</button></div>
+          <div class="compo__a"><button type="button" data-story-creer><svg class="ico"><use href="#i-plus"/></svg>Story</button><button type="button"><svg class="ico"><use href="#i-img"/></svg>Photo</button><button type="button"><svg class="ico"><use href="#i-ao"/></svg>Appel d'offres</button></div>
+        </section>
+        <article class="carte post">
+          <header class="post__tete"><div class="ava ava--s ava--r" data-moi>CL</div><div><b data-moi-nom>Camille Laurent</b><small>Atelier Laurent · il y a 2 jours</small></div></header>
+          <p class="post__txt">Fin de chantier pour un cabinet d'avocats : 180 m² d'agencement en six semaines. Merci aux deux sous-traitants qui ont tenu le planning.</p>
+          <div class="post__img post__img--duo"><img src="img/ac-menuiserie.svg" alt="Illustration d'un atelier" width="1200" height="675" loading="lazy"></div>
+          <div class="tags"><a href="#">#agencement</a><a href="#">#lyon</a></div>
+          <div class="stats"><span>41 utiles</span><span>6 commentaires</span></div>
+          <div class="act"><button type="button" data-like aria-pressed="false"><svg class="ico"><use href="#i-utile"/></svg><span>Utile</span></button><button type="button"><svg class="ico"><use href="#i-com"/></svg><span>Commenter</span></button><button type="button"><svg class="ico"><use href="#i-part"/></svg><span>Partager</span></button><button type="button"><svg class="ico"><use href="#i-env"/></svg><span>Message</span></button></div>
+        </article>
+        <article class="carte post">
+          <header class="post__tete"><div class="ava ava--s ava--r" data-moi>CL</div><div><b data-moi-nom>Camille Laurent</b><small>Atelier Laurent · il y a 1 semaine</small></div></header>
+          <p class="post__txt">Question aux dirigeants : comment organisez-vous les congés de fin d'année avec une équipe de huit ? Je prends toutes les idées.</p>
+          <div class="tags"><a href="#">#organisation</a><a href="#">#équipe</a></div>
+          <div class="stats"><span>18 utiles</span><span>22 commentaires</span></div>
+          <div class="act"><button type="button" data-like aria-pressed="false"><svg class="ico"><use href="#i-utile"/></svg><span>Utile</span></button><button type="button"><svg class="ico"><use href="#i-com"/></svg><span>Commenter</span></button><button type="button"><svg class="ico"><use href="#i-part"/></svg><span>Partager</span></button><button type="button"><svg class="ico"><use href="#i-env"/></svg><span>Message</span></button></div>
+        </article>
+      </div>
+
+      <section id="t-photos" class="carte bloc" hidden>
+        <h2>Photos</h2>
+        <div class="mosaique">
+          <img src="img/ac-menuiserie.svg" alt="Illustration : atelier" loading="lazy"><img src="img/ac-bureau-etudes.svg" alt="Illustration : bureau d'études" loading="lazy"><img src="img/ac-entrepot.svg" alt="Illustration : entrepôt" loading="lazy">
+          <img src="img/ac-imprimerie.svg" alt="Illustration : imprimerie" loading="lazy"><img src="img/ac-brasserie.svg" alt="Illustration : brasserie" loading="lazy"><img src="img/ac-boulangerie.svg" alt="Illustration : boulangerie" loading="lazy">
+        </div>
+        <p class="petit muted">Illustrations de démonstration. Vos propres photos apparaîtront ici.</p>
+      </section>
+
+      <section id="t-parcours" class="carte bloc" hidden>
+        <h2>Parcours</h2>
+        <ol class="frise">
+          <li><b>Gérante, Atelier Laurent</b><span class="muted">depuis 2019 · Lyon</span><p>Agencement de bureaux et commerces, huit personnes.</p></li>
+          <li><b>Cheffe de projet, Agencements du Rhône</b><span class="muted">2013 à 2019</span><p>Pilotage de chantiers de 50 à 400 m².</p></li>
+          <li><b>BTS Agencement de l'environnement architectural</b><span class="muted">2011 · Lyon</span></li>
+        </ol>
+        <div class="chips" aria-label="Compétences"><span class="chip chip--b">Agencement</span><span class="chip chip--b">Devis et chiffrage</span><span class="chip chip--b">Gestion de chantier</span><span class="chip chip--b">Sous-traitance</span></div>
+        <p class="petit muted">Parcours fictif, pour la démonstration.</p>
+      </section>
+
+      <section id="t-reco" class="carte" hidden>
+        <div class="rp"><div class="rp__t"><div class="ava ava--s ava--r ava--prune">CL</div><div><b>Claire Lefèvre</b><br><small class="muted">Cabinet Lefèvre · cliente</small></div></div><p>« Délais tenus, devis clair, aucune mauvaise surprise sur le chantier. »</p></div>
+        <div class="rp"><div class="rp__t"><div class="ava ava--s ava--r ava--nuit">JM</div><div><b>Julien Morel</b><br><small class="muted">Atelier Morel · sous-traitant</small></div></div><p>« Une donneuse d'ordre qui paie à l'heure et qui explique ce qu'elle attend. »</p></div>
+      </section>
+    </div>
+
+    <aside class="cote">
+      <section class="carte bloc"><h2>À propos</h2><p data-moi-bio class="muted">Je dirige un atelier d'agencement de huit personnes. Ici pour trouver des sous-traitants fiables et échanger avec d'autres dirigeants.</p>
+        <ul class="liste-s"><li><svg class="ico ico--s"><use href="#i-annu"/></svg><a href="entreprise.html" style="color:var(--bleu);font-weight:700">Atelier Laurent</a></li><li><svg class="ico ico--s"><use href="#i-reseau"/></svg>Rejoint le 22/12/2026</li></ul></section>
+      <section class="carte bloc"><h2>Relations en commun</h2>
+        <div class="empile" aria-label="Relations en commun"><span class="ava ava--r ava--s ava--prune">CL</span><span class="ava ava--r ava--s ava--nuit">JM</span><span class="ava ava--r ava--s ava--jaune">EM</span><span class="ava ava--r ava--s ava--ciel">NG</span><span class="ava ava--r ava--s">PV</span></div>
+        <p class="petit muted">Claire, Julien et 36 autres.</p><a class="btn btn--ghost btn--s" style="justify-self:start" href="reseau.html">Voir mon réseau</a></section>
+    </aside>
+  </div>
+</main>
+<script src="js/shell.js"></script>
+<script>
+(function () {
+  var c = PME.compte(); if (!c) return;
+  var bio = document.querySelector('[data-moi-bio]'); if (bio && c.bio) bio.textContent = c.bio;
+  var cp = document.querySelector('[data-copier]');
+  cp.addEventListener('click', function () { var u = location.href; if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { cp.textContent = 'Lien copié'; }, function () { cp.textContent = 'Copie impossible'; }); });
+})();
+</script>
+</body>
+</html>

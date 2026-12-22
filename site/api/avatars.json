@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "note": "Avatars illustrés de démonstration. Dans la version réelle, cette liste viendra d'un service de PME-Online.",
+  "avatars": [
+    { "id": "a1", "nom": "Immeuble", "src": "img/avatars/a1.svg" },
+    { "id": "a2", "nom": "Engrenage", "src": "img/avatars/a2.svg" },
+    { "id": "a3", "nom": "Feuille", "src": "img/avatars/a3.svg" },
+    { "id": "a4", "nom": "Camion", "src": "img/avatars/a4.svg" },
+    { "id": "a5", "nom": "Tasse", "src": "img/avatars/a5.svg" },
+    { "id": "a6", "nom": "Ordinateur", "src": "img/avatars/a6.svg" },
+    { "id": "a7", "nom": "Imprimante", "src": "img/avatars/a7.svg" },
+    { "id": "a8", "nom": "Boussole", "src": "img/avatars/a8.svg" }
+  ]
+}

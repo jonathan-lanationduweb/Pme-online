@@ -4,120 +4,152 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Forum · PME-Online</title>
-<meta name="description" content="Le forum des dirigeants de PME : catégories, sujets récents. Écrire est réservé aux comptes vérifiés.">
+<meta name="description" content="Forum entre PME : posez votre question, retrouvez les discussions résolues et les meilleures réponses. Écriture réservée aux comptes vérifiés. Démonstration.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/forum.css">
-<link rel="stylesheet" href="css/p2.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
-<a class="sauter" href="#contenu">Aller au contenu</a>
-<header class="entete">
-  <div class="conteneur entete__ligne">
-    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
-    <nav class="nav" aria-label="Principale">
-      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html" aria-current="page">Forum</a><a href="appels-d-offres.html">Appels d'offres</a><a href="guide.html">Guide PME</a>
-    </nav>
-    <div class="entete__actions">
-      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
-      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
-    </div>
-    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
-  </div>
-</header>
-<main id="contenu">
+<body class="app" data-active="forum">
+<main id="contenu" class="page page--2">
+  <div class="grid" style="align-content:start">
+    <div class="ph"><div><h1>Forum</h1><p>Une question de dirigeant ? Posez-la ici. Chacun peut lire ; publier demande un compte dont l'entreprise est vérifiée.</p></div></div>
 
-<section class="b-tete">
-  <div class="conteneur b-tete__grille">
-    <div>
-      <h1>Le forum, entre dirigeants vérifiés</h1>
-      <p class="b-lede">Posez une question, partagez un retour d'expérience. Tout le monde peut lire ; seuls les comptes vérifiés peuvent écrire, pour que chaque voix ait un nom et une entreprise réels.</p>
+    <div class="fo-haut">
+      <form class="carte fo-poser" data-poser novalidate>
+        <label for="fo-q">Posez votre question</label>
+        <div class="fo-poser__l"><input id="fo-q" type="text" autocomplete="off" placeholder="Par exemple : comment relancer un devis ?" aria-describedby="fo-aide" aria-controls="fo-deja"><button class="btn" type="submit">Publier</button></div>
+        <p id="fo-aide" class="petit muted">Pendant que vous écrivez, les discussions déjà résolues s'affichent.</p>
+        <div id="fo-deja" class="fo-deja" hidden aria-live="polite"></div>
+        <p class="note" data-refus hidden role="status">Publier est réservé aux comptes dont l'entreprise est vérifiée. <a href="verification.html" style="color:var(--bleu);font-weight:700;margin-left:6px">Faire vérifier mon entreprise</a></p>
+      </form>
+      <aside class="carte fo-sem" aria-labelledby="fo-sem-t">
+        <p class="fo-sem__k">Réponse de la semaine</p>
+        <blockquote id="fo-sem-t">« Relancez à J+7 avec une question précise, pas avec un « avez-vous vu mon devis ? ». Vous gardez la main et vous facilitez la réponse. »</blockquote>
+        <p class="fo-sem__s"><span class="ava ava--s ava--jaune" aria-hidden="true">EM</span><span><b>Élise Marchand</b> <img class="verif" src="img/sceau-mini.svg" alt="Vérifiée"><br><small>Électricité Marchand · 41 dirigeants l'ont jugée utile</small></span></p>
+      </aside>
     </div>
-    <aside class="b-acces" aria-label="Votre accès au forum">
-      <p class="b-acces__t">Aperçu de démonstration</p>
-      <fieldset class="b-bascule">
-        <legend>Voir le forum comme</legend>
-        <label><input type="radio" name="compte" value="non" checked><span>Compte non vérifié</span></label>
-        <label><input type="radio" name="compte" value="oui"><span>Compte vérifié</span></label>
-      </fieldset>
-      <button class="btn" type="button" id="btn-nouveau" aria-controls="zone-nouveau">Nouveau sujet</button>
-    </aside>
-  </div>
-</section>
 
-<div class="conteneur">
-  <div id="zone-nouveau" class="b-zone" aria-live="polite">
-    <div class="message message--erreur" data-signe="!" id="acces-refuse" role="alert" hidden>
-      <p><strong>Accès refusé : ce compte n'est pas vérifié</strong>Pour publier un sujet ou répondre, l'existence de votre entreprise et votre mandat doivent être contrôlés. <a href="verification.html">Demander la vérification</a>.</p>
-    </div>
-    <form id="form-sujet" class="b-nouveau" hidden novalidate>
-      <h2>Nouveau sujet</h2>
-      <div class="b-duo">
-        <div class="champ"><label for="n-cat">Catégorie</label><select id="n-cat"><option>Gestion et trésorerie</option><option>Recrutement et RH</option><option>Numérique et outils</option><option>Commercial et marchés</option><option>Réglementation et obligations</option><option>Présentations</option></select></div>
-        <div class="champ"><label for="n-titre">Titre</label><input id="n-titre" type="text" maxlength="100"></div>
+    <section aria-labelledby="fo-salles-t">
+      <h2 class="carte__t" id="fo-salles-t" style="padding:0 0 10px">Les salles</h2>
+      <div class="fo-salles" data-salles role="group" aria-label="Choisir une salle">
+        <button type="button" data-salle="compta" aria-pressed="false"><span class="fo-salle__i"><img src="img/ac-bureau-etudes.svg" alt="" width="1200" height="600" loading="lazy"></span><b>Comptabilité</b><small data-n="compta"></small></button>
+        <button type="button" data-salle="rh" aria-pressed="false"><span class="fo-salle__i"><img src="img/ac-boulangerie.svg" alt="" width="1200" height="600" loading="lazy"></span><b>Recrutement</b><small data-n="rh"></small></button>
+        <button type="button" data-salle="vente" aria-pressed="false"><span class="fo-salle__i"><img src="img/ac-entrepot.svg" alt="" width="1200" height="600" loading="lazy"></span><b>Ventes</b><small data-n="vente"></small></button>
+        <button type="button" data-salle="juridique" aria-pressed="false"><span class="fo-salle__i"><img src="img/ac-imprimerie.svg" alt="" width="1200" height="600" loading="lazy"></span><b>Juridique</b><small data-n="juridique"></small></button>
+        <button type="button" data-salle="outils" aria-pressed="false"><span class="fo-salle__i"><img src="img/ac-menuiserie.svg" alt="" width="1200" height="600" loading="lazy"></span><b>Outils</b><small data-n="outils"></small></button>
       </div>
-      <div class="champ"><label for="n-msg">Votre message</label><textarea id="n-msg" rows="5"></textarea><p class="aide">Pas de données personnelles ni de pièces confidentielles. Les contenus sont modérables.</p></div>
-      <p class="erreur-b" id="n-err" role="alert" hidden></p>
-      <div class="rangee"><button class="btn" type="submit">Publier</button><span class="petit discret">Simulation : rien n'est publié.</span></div>
-    </form>
-    <div class="message message--info" data-signe="i" id="n-ok" role="status" hidden tabindex="-1"><p><strong>Sujet prêt, non publié</strong>Démonstration : en conditions réelles, il apparaîtrait en tête de sa catégorie.</p></div>
-  </div>
-</div>
+    </section>
 
-<section class="section b-forum">
-  <div class="conteneur b-forum__grille">
-
-    <div class="b-cats">
-      <div class="titre-section"><h2>Catégories</h2><span class="num">06</span></div>
-      <ol class="registre b-cats__liste">
-        <li class="ligne"><span class="ligne__n">C-01</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Gestion et trésorerie</a><span class="ligne__meta">Factures, délais de paiement, financement</span></div><span class="ligne__etat num">142</span></li>
-        <li class="ligne"><span class="ligne__n">C-02</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Recrutement et RH</a><span class="ligne__meta">Embaucher, former, fidéliser</span></div><span class="ligne__etat num">96</span></li>
-        <li class="ligne"><span class="ligne__n">C-03</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Numérique et outils</a><span class="ligne__meta">Logiciels, sécurité, site web</span></div><span class="ligne__etat num">118</span></li>
-        <li class="ligne"><span class="ligne__n">C-04</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Commercial et marchés</a><span class="ligne__meta">Devis, appels d'offres, prospection</span></div><span class="ligne__etat num">87</span></li>
-        <li class="ligne"><span class="ligne__n">C-05</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Réglementation et obligations</a><span class="ligne__meta">Retours d'expérience, sans valeur de conseil</span></div><span class="ligne__etat num">64</span></li>
-        <li class="ligne"><span class="ligne__n">C-06</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Présentations</a><span class="ligne__meta">Dites qui vous êtes</span></div><span class="ligne__etat num">53</span></li>
-      </ol>
-      <p class="petit discret b-cats__n">Nombres de sujets : données fictives.</p>
+    <div class="onglets" role="tablist" data-vue aria-label="Trier les discussions">
+      <button role="tab" aria-selected="true" data-v="recentes">Récentes</button>
+      <button role="tab" aria-selected="false" data-v="sans">Sans réponse</button>
+      <button role="tab" aria-selected="false" data-v="resolues">Résolues</button>
     </div>
+    <p class="filtre-actif" data-salle-actif hidden role="status"></p>
+    <section class="carte fl fo-liste" data-sujets aria-label="Discussions" aria-live="polite"></section>
 
-    <div class="b-recents">
-      <div class="titre-section"><h2>Sujets récents</h2><span class="num">22/12/2026</span></div>
-      <ol class="registre b-sujets">
-        <li class="ligne ligne--haute p2-epingle"><span class="ligne__n">S-2087</span><div class="ligne__corps"><span class="p2-pin">Sujet épinglé</span><a class="ligne__nom" href="sujet.html">Comment structurer un devis de maintenance informatique ?</a><span class="ligne__meta">Numérique et outils · par Claire Aubrac, Aubrac Services (fictif) · il y a 2 h <span class="badge-verifie">Vérifiée</span></span></div><span class="ligne__etat"><span class="b-rep num">7<small>réponses</small></span></span></li>
-        <li class="ligne ligne--haute"><span class="ligne__n">S-2086</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Délais de paiement : comment relancer sans abîmer la relation</a><span class="ligne__meta">Gestion et trésorerie · par Paul Garnier, Garnier &amp; Fils (fictif) · hier</span></div><span class="ligne__etat"><span class="b-rep num">12<small>réponses</small></span></span></li>
-        <li class="ligne ligne--haute"><span class="ligne__n">S-2084</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Apprenti en atelier : retour après un an</a><span class="ligne__meta">Recrutement et RH · par Nadia Tessier, Studio Tessier (fictif) · 20/12/2026</span></div><span class="ligne__etat"><span class="b-rep num">4<small>réponses</small></span></span></li>
-        <li class="ligne ligne--haute"><span class="ligne__n">S-2081</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Première réponse à un appel d'offres : par où commencer ?</a><span class="ligne__meta">Commercial et marchés · par Hugo Lacoste, Chais Lacoste (fictif) · 18/12/2026</span></div><span class="ligne__etat"><span class="b-rep num">9<small>réponses</small></span></span></li>
-        <li class="ligne ligne--haute"><span class="ligne__n">S-2079</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Sauvegarde des données : quelle routine pour six postes ?</a><span class="ligne__meta">Numérique et outils · par Samir Delcourt, Maison Delcourt (fictif) · 16/12/2026</span></div><span class="ligne__etat"><span class="b-rep num">5<small>réponses</small></span></span></li>
-      </ol>
-      <nav class="pagination b-pagi" aria-label="Pagination"><a href="forum.html" aria-current="page">1</a><a href="forum.html" aria-label="Page 2, démonstration">2</a><a href="forum.html" aria-label="Page 3, démonstration">3</a></nav>
-    </div>
 
+    <section class="v-faq-forum" aria-labelledby="fo-faq-t"><h2 class="carte__t" id="fo-faq-t" style="padding:0 0 10px">FAQ du forum</h2><div class="faq"><details><summary>Qui peut écrire sur le forum ?</summary><div class="faq__r"><p>Tout le monde peut lire. Publier une question ou répondre est réservé aux comptes dont l'entreprise est vérifiée (badge bleu), pour limiter les faux profils. <a href="verification.html">Faire vérifier mon entreprise</a>.</p></div></details><details><summary>Comment répondre à une personne précise ?</summary><div class="faq__r"><p>Sous chaque réponse, « Répondre » cible la personne et ajoute son nom dans votre message. « Citer » reprend un extrait de son message dans un bloc cliquable qui renvoie au message d'origine. Chaque réponse a aussi un numéro (#3) que vous pouvez partager.</p></div></details><details><summary>Qu'est-ce qu'une discussion « résolue » ?</summary><div class="faq__r"><p>Une discussion est résolue quand l'auteur de la question retient une réponse. La meilleure réponse s'affiche alors directement dans la liste. Les questions sans réponse portent le bouton « Je connais la réponse ».</p></div></details><details><summary>Comment éviter de poser une question déjà traitée ?</summary><div class="faq__r"><p>Pendant que vous écrivez votre question, le champ propose les discussions résolues sur le même sujet. Les meilleures réponses deviennent aussi des articles du <a href="guide.html">Guide PME</a>.</p></div></details><details><summary>Comment signaler un message ?</summary><div class="faq__r"><p>Chaque fiche et chaque discussion peut être signalée en un clic. Un modérateur humain examine le signalement. La prospection non sollicitée est interdite.</p></div></details><details><summary>Mes questions sont-elles publiques ?</summary><div class="faq__r"><p>Oui : le forum est lisible par tous, sans compte, et référencé par les moteurs de recherche. Ne publiez pas de données confidentielles. Pour échanger en privé, utilisez les messages.</p></div></details></div><p class="petit muted" style="margin-top:10px">Autres questions : <a href="faq.html" style="color:var(--bleu);font-weight:700">FAQ générale</a>.</p></section>
+    <section class="carte bloc fo-guide">
+      <h2>Du forum au Guide PME</h2>
+      <p>Les meilleures réponses deviennent des articles courts du Guide, avec un renvoi vers la discussion d'origine.</p>
+      <a class="btn btn--ghost" style="justify-self:start" href="guide.html">Lire le Guide PME</a>
+    </section>
   </div>
-</section>
 
+  <aside class="cote">
+    <section class="carte bloc"><h2>Ceux qui aident le plus</h2>
+      <ul class="sug" style="padding:0">
+        <li><span class="ava ava--s ava--jaune" aria-hidden="true">EM</span><div><b><a href="entreprise.html?id=em">Élise Marchand</a></b><small>38 réponses jugées utiles</small></div></li>
+        <li><span class="ava ava--s ava--prune" aria-hidden="true">CL</span><div><b><a href="entreprise.html?id=cl">Claire Lefèvre</a></b><small>31 réponses jugées utiles</small></div></li>
+        <li><span class="ava ava--s ava--ciel" aria-hidden="true">NG</span><div><b><a href="entreprise.html?id=ng">Nicolas Garonne</a></b><small>22 réponses jugées utiles</small></div></li>
+      </ul>
+      <p class="petit muted">Chiffres fictifs de démonstration.</p>
+    </section>
+    <section class="carte bloc"><h2>Règles du forum</h2><ul class="liste-s"><li>Un compte vérifié pour publier.</li><li>Pas de prospection non sollicitée.</li><li>Signalement en un clic, modération humaine.</li></ul><a href="#fo-faq-t" style="color:var(--bleu);font-weight:700">Voir la FAQ du forum</a></section>
+    <section class="carte tend"><h2 class="carte__t">Sujets du moment</h2><ul><li><small>Forum</small><a href="reseau.html?tag=facturationelectronique">#facturationélectronique</a><small>128 messages</small></li><li><small>Forum</small><a href="reseau.html?tag=recrutement">#recrutement</a><small>96 messages</small></li></ul></section>
+  </aside>
 </main>
-<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
-  <div class="conteneur bandeau-appel__grille">
-    <div>
-      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
-      <p>Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
-    </div>
-    <div class="rangee"><a class="btn btn--jaune" href="verification.html">Demander la vérification</a><a class="btn btn--clair" href="guide.html">Comment ça marche</a></div>
-  </div>
-</section>
-<footer class="pied sur-nuit">
-  <div class="conteneur">
-    <div class="pied__grille">
-      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
-      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
-      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
-      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
-    </div>
-    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
-  </div>
-</footer>
-<script src="js/base.js"></script>
-<script src="js/lot-b.js"></script>
+<script src="js/shell.js"></script>
+<script>
+(function () {
+  var SALLES = { compta: 'Comptabilité', rh: 'Recrutement', vente: 'Ventes', juridique: 'Juridique', outils: 'Outils' };
+  var S = [
+    { id: 1, t: 'Facturation électronique : qui s\'y prépare déjà, et avec quel outil ?', n: 'Claire Lefèvre', e: 'Cabinet Lefèvre', s: 'compta', v: 86, r: 23, h: 24, st: 'resolu', pin: true, b: { n: 'Nicolas Garonne', e: 'Numérique Garonne', t: 'Partez du calendrier officiel, puis choisissez l\'outil qui s\'intègre à votre logiciel de facturation.' } },
+    { id: 2, t: 'Premier recrutement : CDI direct ou période de freelance ?', n: 'Julien Morel', e: 'Atelier Morel', s: 'rh', v: 41, r: 12, h: 2, st: 'ouvert', b: { n: 'Élise Marchand', e: 'Électricité Marchand', t: 'Un freelance pour tester, puis un CDI si l\'entente est bonne.' } },
+    { id: 3, t: 'Comment relancer un devis sans passer pour insistant ?', n: 'Élise Marchand', e: 'Électricité Marchand', s: 'vente', v: 37, r: 18, h: 26, st: 'resolu', b: { n: 'Paul Vasseur', e: 'Transports Vasseur', t: 'Relancez à J+7 avec une question précise plutôt qu\'une relance générale.' } },
+    { id: 4, t: 'Conditions générales : modèle gratuit ou avocat ?', n: 'Nicolas Garonne', e: 'Numérique Garonne', s: 'juridique', v: 29, r: 9, h: 72, st: 'ouvert', b: { n: 'Claire Lefèvre', e: 'Cabinet Lefèvre', t: 'Un modèle suffit au départ ; faites-le relire quand les montants augmentent.' } },
+    { id: 5, t: 'Quel outil pour suivre ses appels d\'offres au quotidien ?', n: 'Paul Vasseur', e: 'Transports Vasseur', s: 'outils', v: 24, r: 14, h: 96, st: 'ouvert', b: { n: 'Julien Morel', e: 'Atelier Morel', t: 'Un tableau partagé avec la date de clôture suffit jusqu\'à dix appels d\'offres par mois.' } },
+    { id: 6, t: 'TVA sur les acomptes : le point de départ du délai', n: 'Claire Lefèvre', e: 'Cabinet Lefèvre', s: 'compta', v: 18, r: 6, h: 120, st: 'resolu', b: { n: 'Nicolas Garonne', e: 'Numérique Garonne', t: 'Reportez-vous à la documentation officielle de l\'administration fiscale pour votre cas.' } },
+    { id: 7, t: 'Quel logiciel de planning pour des tournées de livraison ?', n: 'Paul Vasseur', e: 'Transports Vasseur', s: 'outils', v: 6, r: 0, h: 3, st: 'sans' },
+    { id: 8, t: 'Réduire les retours de colis : vos astuces ?', n: 'Marie Duval', e: 'Maison Duval', s: 'vente', v: 4, r: 0, h: 20, st: 'sans' },
+    { id: 9, t: 'Contrat d\'apprentissage : qui contacter pour démarrer ?', n: 'Julien Morel', e: 'Atelier Morel', s: 'rh', v: 2, r: 0, h: 30, st: 'sans' }
+  ];
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function quand(h) { return h < 24 ? 'il y a ' + h + ' h' : 'il y a ' + Math.round(h / 24) + ' j'; }
+  function sansAccent(t) { return String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  var etat = { v: 'recentes', salle: '' }, liste = document.querySelector('[data-sujets]');
+
+  document.querySelectorAll('[data-n]').forEach(function (n) { var k = n.getAttribute('data-n'); var c = S.filter(function (x) { return x.s === k; }).length; n.textContent = c + ' discussion' + (c > 1 ? 's' : ''); });
+
+  function visibles() {
+    var l = S.filter(function (x) { return !etat.salle || x.s === etat.salle; });
+    if (etat.v === 'sans') l = l.filter(function (x) { return x.r === 0; });
+    if (etat.v === 'resolues') l = l.filter(function (x) { return x.st === 'resolu'; });
+    return l.sort(function (a, b) { return (b.pin ? 1 : 0) - (a.pin ? 1 : 0) || a.h - b.h; });
+  }
+  function ligne(x) {
+    var pastille = x.st === 'resolu' ? '<span class="chip chip--b">Résolue</span>' : (x.r === 0 ? '<span class="chip">Sans réponse</span>' : '');
+    var best = x.b ? '<p class="fo-best"><span class="fo-best__k">Meilleure réponse</span><b>' + esc(x.b.n) + '</b>, ' + esc(x.b.e) + ' : ' + esc(x.b.t) + '</p>' : '';
+    var act = x.r === 0 ? '<button class="btn btn--s" type="button" data-connais="' + x.id + '">Je connais la réponse</button>' : '';
+    return '<article class="fo-l" data-id="' + x.id + '"><div class="fli__v"><span>' + x.v + '</span><small>votes</small></div><div class="fo-l__c"><p class="fo-l__m">' + pastille + '<span>' + esc(SALLES[x.s]) + '</span></p><h3><a href="sujet.html">' + esc(x.t) + '</a></h3><small>' + esc(x.n) + ' · ' + esc(x.e) + (x.pin ? ' · épinglé' : '') + '</small>' + best + '<div class="fo-rep" data-rep hidden></div></div><div class="fli__n">' + x.r + ' réponse' + (x.r > 1 ? 's' : '') + '<br>' + quand(x.h) + '<br>' + act + '</div></article>';
+  }
+  function dessiner() {
+    var l = visibles();
+    liste.innerHTML = l.length ? l.map(ligne).join('') : '<p class="vide" style="padding:20px">Aucune discussion ne correspond. Changez de salle ou d\'onglet.</p>';
+    var ac = document.querySelector('[data-salle-actif]');
+    ac.hidden = !etat.salle;
+    ac.innerHTML = etat.salle ? '<span class="filtre-actif__t">Salle : <b>' + esc(SALLES[etat.salle]) + '</b> · ' + l.length + ' discussion' + (l.length > 1 ? 's' : '') + '</span><button class="btn btn--ghost btn--s" type="button" data-salle-retirer>Toutes les salles</button>' : '';
+  }
+  dessiner();
+
+  document.querySelector('[data-vue]').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-v]'); if (!b) return;
+    document.querySelectorAll('[data-vue] [data-v]').forEach(function (x) { x.setAttribute('aria-selected', x === b); });
+    etat.v = b.getAttribute('data-v'); dessiner();
+  });
+  document.querySelector('[data-salles]').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-salle]'); if (!b) return;
+    var k = b.getAttribute('data-salle'); etat.salle = etat.salle === k ? '' : k;
+    document.querySelectorAll('[data-salle]').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-salle') === etat.salle); });
+    dessiner();
+  });
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('[data-salle-retirer]')) { etat.salle = ''; document.querySelectorAll('[data-salle]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); dessiner(); return; }
+    var c = e.target.closest('[data-connais]'); if (!c) return;
+    var art = c.closest('.fo-l'), rep = art.querySelector('[data-rep]');
+    if (!PME.compte()) { rep.hidden = false; rep.innerHTML = '<p class="note">Pour répondre, il faut un compte dont l\'entreprise est vérifiée. <a href="inscription.html" style="color:var(--bleu);font-weight:700">Créer un compte</a> ou <a href="verification.html" style="color:var(--bleu);font-weight:700">faire vérifier mon entreprise</a>.</p>'; return; }
+    if (!rep.firstChild) rep.innerHTML = '<form class="coms__f"><input type="text" aria-label="Votre réponse" placeholder="Votre réponse" required><button class="btn btn--s" type="submit">Envoyer</button></form>';
+    rep.hidden = !rep.hidden; if (!rep.hidden) rep.querySelector('input').focus();
+  });
+  liste.addEventListener('submit', function (e) {
+    var f = e.target.closest('.coms__f'); if (!f) return; e.preventDefault();
+    var v = f.querySelector('input').value.trim(); if (!v) return;
+    f.parentNode.innerHTML = '<p class="note" role="status">Merci : dans cette démonstration, votre réponse n\'est pas publiée. Un compte vérifié est nécessaire pour écrire sur le forum.</p>';
+  });
+
+  /* poser une question : discussions résolues proposées pendant la saisie */
+  var q = document.getElementById('fo-q'), deja = document.getElementById('fo-deja'), refus = document.querySelector('[data-refus]');
+  q.addEventListener('input', function () {
+    var mots = sansAccent(q.value).split(/[^a-z0-9]+/).filter(function (m) { return m.length > 3; });
+    if (!mots.length) { deja.hidden = true; deja.innerHTML = ''; return; }
+    var res = S.filter(function (x) { if (x.st !== 'resolu') return false; var t = sansAccent(x.t); return mots.some(function (m) { return t.indexOf(m) > -1; }); }).slice(0, 3);
+    deja.hidden = false;
+    deja.innerHTML = res.length ? '<p class="fo-deja__t">Déjà résolu, peut-être pour vous :</p>' + res.map(function (x) { return '<a href="sujet.html"><b>' + esc(x.t) + '</b><small>' + esc(SALLES[x.s]) + ' · ' + x.r + ' réponses</small></a>'; }).join('') : '<p class="fo-deja__t">Aucune discussion résolue sur ce sujet : votre question est nouvelle.</p>';
+  });
+  document.querySelector('[data-poser]').addEventListener('submit', function (e) { e.preventDefault(); if (!q.value.trim()) { q.focus(); return; } refus.hidden = false; });
+})();
+</script>
 </body>
 </html>

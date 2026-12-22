@@ -3,154 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comment structurer un devis de maintenance informatique ? · Forum · PME-Online</title>
-<meta name="description" content="Un sujet du forum PME-Online (contenu fictif) : réponses, partage, signalement et modération.">
+<title>Facturation électronique : retours d'expérience · Forum PME-Online</title>
+<meta name="description" content="Discussion du forum PME-Online. Démonstration.">
 <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/forum.css">
-<link rel="stylesheet" href="css/p2.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
-<body>
-<a class="sauter" href="#contenu">Aller au contenu</a>
-<header class="entete">
-  <div class="conteneur entete__ligne">
-    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
-    <nav class="nav" aria-label="Principale">
-      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html" aria-current="page">Forum</a><a href="appels-d-offres.html">Appels d'offres</a><a href="guide.html">Guide PME</a>
-    </nav>
-    <div class="entete__actions">
-      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
-      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
-    </div>
-    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+<body class="app" data-active="forum">
+<main id="contenu" class="page page--2">
+  <div class="grid" style="align-content:start">
+    <p class="petit"><a href="forum.html" style="color:var(--bleu);font-weight:700">← Forum</a></p>
+    <article class="carte post" style="padding-bottom:16px">
+      <header class="post__tete"><div class="ava ava--s ava--r ava--prune">CL</div><div><b>Claire Lefèvre <img class="verif" src="img/sceau-mini.svg" alt="Compte vérifié"></b><small>Cabinet Lefèvre &amp; Associés · Lille · hier</small></div><span class="chip chip--b" style="margin-left:auto">Comptabilité</span></header>
+      <h1 style="font:800 clamp(1.5rem,1.2rem + 1.4vw,2.1rem)/1.15 var(--f-titre);letter-spacing:-.03em;margin-top:14px">Facturation électronique : qui s'y prépare déjà, et avec quel outil ?</h1>
+      <p class="post__txt">Nous accompagnons une quinzaine de TPE et hésitons entre deux plateformes. Vos retours d'expérience m'intéressent, notamment sur la reprise des fiches clients et le temps réellement passé.</p>
+      <div class="tags"><a href="#">#facturation</a><a href="#">#comptabilité</a></div>
+      <div class="act" style="margin-top:12px"><button type="button" data-like aria-pressed="false"><svg class="ico"><use href="#i-utile"/></svg><span>Utile · 86</span></button><button type="button"><svg class="ico"><use href="#i-part"/></svg><span>Partager</span></button><button type="button"><svg class="ico"><use href="#i-env"/></svg><span>Message</span></button><button type="button"><svg class="ico"><use href="#i-info"/></svg><span>Signaler</span></button></div>
+    </article>
+
+    <section class="carte" aria-label="Réponses">
+      <h2 class="carte__t">23 réponses</h2>
+      <div class="rp rp--ok"><div class="rp__t"><div class="ava ava--s ava--r ava--nuit">JM</div><div><b>Julien Morel <img class="verif" src="img/sceau-mini.svg" alt="Compte vérifié"></b><br><small class="muted">Atelier Morel · Lyon · réponse retenue</small></div><span class="chip" style="margin-left:auto">Utile à l'auteur</span></div><p>Nous testons depuis septembre. Le plus long a été de nettoyer les fiches clients : comptez une demi-journée par tranche de cinquante clients. L'outil lui-même se prend en main vite.</p><div class="btns"><button class="btn btn--ghost btn--s" type="button" data-like aria-pressed="false">Utile · 34</button></div></div>
+      <div class="rp"><div class="rp__t"><div class="ava ava--s ava--r ava--jaune">EM</div><div><b>Élise Marchand <img class="verif" src="img/sceau-mini.svg" alt="Compte vérifié"></b><br><small class="muted">Électricité Marchand · Dijon</small></div></div><p>Nous avons gardé notre outil actuel : son éditeur propose la mise à jour. Je vous conseille de demander la date de mise à disposition par écrit.</p><div class="btns"><button class="btn btn--ghost btn--s" type="button" data-like aria-pressed="false">Utile · 12</button></div></div>
+      <div class="rp"><div class="rp__t"><div class="ava ava--s ava--r ava--ciel">NG</div><div><b>Nicolas Garonne <img class="verif" src="img/sceau-mini.svg" alt="Compte vérifié"></b><br><small class="muted">Numérique Garonne · Toulouse</small></div></div><p>Côté technique, regardez surtout l'export des données : c'est ce qui décide du coût si vous changez de plateforme plus tard.</p><div class="btns"><button class="btn btn--ghost btn--s" type="button" data-like aria-pressed="false">Utile · 9</button></div></div>
+    </section>
+
+    <section class="carte bloc" aria-label="Répondre">
+      <h2>Votre réponse</h2>
+      <form class="form" data-rep-form><div class="champ" data-cible-rep hidden></div><div class="champ"><label for="rep">Message</label><textarea id="rep" required placeholder="Partagez votre expérience"></textarea></div><div class="btns"><button class="btn" type="submit">Publier la réponse</button></div></form>
+      <p class="note" data-rep-refus hidden role="status">Pour répondre, il faut un compte dont l'entreprise est vérifiée. <a href="inscription.html" style="color:var(--bleu);font-weight:700">Créer un compte</a> ou <button class="lien" type="button" data-demo-entrer>essayer la démo</button>.</p>
+    </section>
   </div>
-</header>
-<main id="contenu">
-
-<section class="b-s-tete">
-  <div class="conteneur">
-    <nav class="b-fil" aria-label="Fil d'Ariane"><ol><li><a href="forum.html">Forum</a></li><li><a href="forum.html">Numérique et outils</a></li><li aria-current="page">S-2087</li></ol></nav>
-    <h1>Comment structurer un devis de maintenance informatique ?</h1>
-    <p class="b-s-meta"><span class="num">S-2087</span><span>Ouvert le 22/12/2026</span><span>7 réponses</span><span class="statut statut--verifie">Ouvert</span></p>
-  </div>
-</section>
-
-<div class="conteneur b-s-corps">
-  <div>
-    <ol class="b-fil-msg" aria-label="Messages du sujet">
-      <li class="b-msg b-msg--origine" id="m1">
-        <span class="b-msg__n">0001</span>
-        <div class="b-msg__c">
-          <div class="b-msg__aut"><strong>Claire Aubrac</strong><span class="badge-verifie">Vérifiée</span><small>Aubrac Services (fictif)</small><span class="num">22/12/2026, 09:14</span></div>
-          <p>Bonjour, nous sommes six postes et un serveur. Je prépare un devis de maintenance pour un client du même gabarit. Faut-il chiffrer au poste, au forfait mensuel, ou à l'intervention ? Et comment présenter les délais sans m'engager sur ce que je ne maîtrise pas ?</p>
-          <div class="b-msg__pied"><button class="b-lien" type="button" data-signaler="m1">Signaler ce message</button></div>
-        </div>
-      </li>
-      <li class="b-msg" id="m2">
-        <span class="b-msg__n">0002</span>
-        <div class="b-msg__c">
-          <div class="b-msg__aut"><strong>Paul Garnier</strong><span class="badge-verifie">Vérifiée</span><small>Garnier &amp; Fils (fictif)</small><span class="num">22/12/2026, 09:52</span></div>
-          <p>Chez nous, un forfait mensuel couvre l'assistance courante, et chaque projet (changement de poste, migration) fait l'objet d'une ligne séparée. L'avantage : le client sait ce qui est inclus et ce qui ne l'est pas. À vérifier avec votre propre comptable, bien sûr.</p>
-          <div class="b-msg__pied"><button class="b-lien" type="button" data-signaler="m2">Signaler ce message</button></div>
-        </div>
-      </li>
-      <li class="b-msg" id="m3">
-        <span class="b-msg__n">0003</span>
-        <div class="b-msg__c">
-          <div class="b-msg__aut"><strong>Nadia Tessier</strong><span class="statut statut--neutre">Non vérifiée</span><small>Studio Tessier (fictif)</small><span class="num">22/12/2026, 10:30</span></div>
-          <p>Pour les délais, nous indiquons un délai d'intervention visé, distinct de l'engagement de rétablissement. Les deux sont écrits, avec un exemple chiffré pour chaque cas.</p>
-          <div class="b-msg__pied"><button class="b-lien" type="button" data-signaler="m3">Signaler ce message</button></div>
-        </div>
-      </li>
-      <li class="b-msg b-msg--masque" id="m4">
-        <span class="b-msg__n">0004</span>
-        <div class="b-msg__c">
-          <div class="b-masque">
-            <span class="tampon">Masqué</span>
-            <p><strong>Ce message a été masqué par la modération.</strong></p>
-            <p class="petit discret">Motif : démarchage commercial sans rapport avec le sujet. Décision du 22/12/2026, 11:05.</p>
-          </div>
-        </div>
-      </li>
-      <li class="b-msg" id="m5">
-        <span class="b-msg__n">0005</span>
-        <div class="b-msg__c">
-          <div class="b-msg__aut"><strong>Hugo Lacoste</strong><span class="badge-verifie">Vérifiée</span><small>Chais Lacoste (fictif)</small><span class="num">22/12/2026, 11:40</span></div>
-          <p>Un conseil de client, pas de prestataire : joignez toujours la liste du parc couvert. Cela évite les discussions sur ce qui est « un poste ».</p>
-          <div class="b-msg__pied"><button class="b-lien" type="button" data-signaler="m5">Signaler ce message</button></div>
-        </div>
-      </li>
-    </ol>
-
-    <div class="b-repondre-f" id="zone-rep">
-      <h2>Répondre</h2>
-      <p class="petit discret" style="margin:0">Vous répondez avec un compte vérifié (démonstration).</p>
-      <form id="form-rep-s" novalidate>
-        <div class="champ"><label for="s-msg">Votre réponse</label><textarea id="s-msg" rows="5"></textarea></div>
-        <p class="erreur-b" id="s-err" role="alert" hidden></p>
-        <div class="rangee" style="margin-top:var(--e4)"><button class="btn" type="submit">Publier la réponse</button><span class="petit discret">Simulation : rien n'est publié.</span></div>
-      </form>
-      <p class="b-etat-txt" id="s-ok" role="status" tabindex="-1"></p>
-    </div>
-  </div>
-
-  <aside class="b-lateral" aria-label="Actions sur le sujet">
-    <div class="b-boite">
-      <h2>Partager</h2>
-      <p class="petit discret">Un lien vers ce sujet, sans suivi.</p>
-      <div class="rangee"><button class="btn btn--secondaire btn--petit" type="button" id="btn-copier">Copier le lien</button><a class="btn btn--secondaire btn--petit" id="lien-mail" href="mailto:?subject=Sujet%20du%20forum%20PME-Online">Par e-mail</a></div>
-      <p class="b-etat-txt" id="copie-ok" role="status"></p>
-    </div>
-
-    <div class="b-boite" id="signalement">
-      <h2>Signaler un contenu</h2>
-      <form id="form-signal" novalidate>
-        <div class="champ"><label for="g-cible">Contenu concerné</label><select id="g-cible"><option value="">Le sujet entier</option><option value="m1">Message 0001</option><option value="m2">Message 0002</option><option value="m3">Message 0003</option><option value="m5">Message 0005</option></select></div>
-        <div class="champ" style="margin-top:var(--e4)"><label for="g-motif">Motif</label><select id="g-motif"><option value="">Choisir un motif</option><option>Contenu trompeur</option><option>Démarchage ou publicité</option><option>Propos injurieux</option><option>Données personnelles</option><option>Autre</option></select></div>
-        <div class="champ" style="margin-top:var(--e4)"><label for="g-note">Précisions (facultatif)</label><textarea id="g-note" rows="3"></textarea></div>
-        <p class="erreur-b" id="g-err" role="alert" hidden style="margin-top:var(--e3)"></p>
-        <button class="btn btn--prune" type="submit" style="margin-top:var(--e4)">Envoyer le signalement</button>
-      </form>
-      <p class="b-etat-txt" id="g-ok" role="status" tabindex="-1"></p>
-    </div>
-
-    <div class="b-boite b-boite--mod">
-      <h2>Modération</h2>
-      <p class="petit">Aperçu réservé à l'équipe de modération. Les actions sont simulées.</p>
-      <label class="case"><input type="checkbox" id="mod-voir" aria-controls="mod-actions"> <span>Afficher les actions de modération</span></label>
-      <div class="rangee" id="mod-actions" hidden>
-        <button class="btn btn--secondaire btn--petit" type="button" data-mod="Sujet épinglé en tête de catégorie">Épingler</button>
-        <button class="btn btn--secondaire btn--petit" type="button" data-mod="Sujet verrouillé : plus de réponses">Verrouiller</button>
-        <button class="btn btn--prune btn--petit" type="button" data-mod="Message sélectionné masqué">Masquer un message</button>
-      </div>
-      <p class="b-etat-txt" id="mod-ok" role="status"></p>
-    </div>
-  </aside>
-</div>
-
+  <aside class="cote"><section class="carte bloc"><h2>À lire aussi</h2><ul class="liste-s"><li><a href="guide.html">Créer son entreprise : les sept étapes</a></li><li><a href="forum.html">Premier recrutement : CDI ou freelance ?</a></li></ul></section></aside>
 </main>
-<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
-  <div class="conteneur bandeau-appel__grille">
-    <div>
-      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
-      <p>Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
-    </div>
-    <div class="rangee"><a class="btn btn--jaune" href="verification.html">Demander la vérification</a><a class="btn btn--clair" href="guide.html">Comment ça marche</a></div>
-  </div>
-</section>
-<footer class="pied sur-nuit">
-  <div class="conteneur">
-    <div class="pied__grille">
-      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
-      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
-      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
-      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
-    </div>
-    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
-  </div>
-</footer>
-<script src="js/base.js"></script>
-<script src="js/lot-b.js"></script>
+<script src="js/shell.js"></script>
+<script>
+(function () {
+  var fil = document.querySelector('section[aria-label="Réponses"]'), form = document.querySelector('[data-rep-form]');
+  var champ = document.querySelector('[data-cible-rep]'), zone = document.getElementById('rep'), refus = document.querySelector('[data-rep-refus]');
+  var cible = null, n = fil.querySelectorAll('.rp').length;
+  function esc(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function infos(r) { var b = r.querySelector('.rp__t b'), p = r.querySelector(':scope > p'); return { id: r.id, num: r.getAttribute('data-n'), nom: b ? b.firstChild.textContent.trim() : '', texte: p ? p.textContent.trim() : '' }; }
+  function barre(r) {
+    if (r.querySelector('.rp__a')) return;
+    var d = document.createElement('div'); d.className = 'rp__a';
+    d.innerHTML = '<button type="button" data-rp="repondre">Répondre</button><button type="button" data-rp="citer">Citer</button><a href="#' + r.id + '" aria-label="Lien vers la réponse n°' + r.getAttribute('data-n') + '">#' + r.getAttribute('data-n') + '</a>';
+    r.appendChild(d);
+  }
+  fil.querySelectorAll('.rp').forEach(function (r, i) { r.id = 'r' + (i + 1); r.setAttribute('data-n', i + 1); barre(r); });
+  function viser(r, citer) {
+    var i = infos(r); cible = i;
+    champ.hidden = false;
+    champ.innerHTML = '<p class="rp__vise">En réponse à <b>' + esc(i.nom) + '</b> (#' + i.num + ') <button type="button" data-rp="annuler" aria-label="Annuler la réponse ciblée">Annuler</button></p>' + (citer ? '' : '');
+    if (citer) { zone.value = '[citation de ' + i.nom + '] ' + i.texte.slice(0, 160) + (i.texte.length > 160 ? '…' : '') + '\n\n' + zone.value; }
+    else if (zone.value.indexOf('@' + i.nom) < 0) zone.value = '@' + i.nom + ' ' + zone.value;
+    form.scrollIntoView({ behavior: 'smooth', block: 'center' }); zone.focus();
+  }
+  fil.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-rp]'); if (!b) return;
+    var r = b.closest('.rp'); viser(r, b.getAttribute('data-rp') === 'citer');
+  });
+  form.addEventListener('click', function (e) { if (e.target.closest('[data-rp="annuler"]')) { cible = null; champ.hidden = true; champ.innerHTML = ''; } });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var c = PME.compte(); if (!c) { refus.hidden = false; return; }
+    var v = zone.value.trim(); if (!v) return;
+    n += 1;
+    var r = document.createElement('div'); r.className = 'rp'; r.id = 'r' + n; r.setAttribute('data-n', n);
+    var cit = cible ? '<blockquote class="rp__cit"><a href="#' + cible.id + '"><b>' + esc(cible.nom) + '</b> a écrit (#' + cible.num + ')</a><span>' + esc(cible.texte.slice(0, 160)) + (cible.texte.length > 160 ? '…' : '') + '</span></blockquote>' : '';
+    r.innerHTML = '<div class="rp__t"><div class="ava ava--s ava--r" data-moi></div><div><b>' + esc(c.prenom + ' ' + c.nom) + '</b><br><small class="muted">' + esc(c.entreprise) + ' · à l\'instant' + (cible ? ' · en réponse à ' + esc(cible.nom) + ' (#' + cible.num + ')' : '') + '</small></div></div>' + cit + '<p></p>';
+    r.querySelector(':scope > p').textContent = v;
+    fil.appendChild(r); barre(r); PME.appliquer();
+    var h = fil.querySelector('h2'); if (h) h.textContent = (parseInt(h.textContent, 10) + 1) + ' réponses';
+    zone.value = ''; cible = null; champ.hidden = true; champ.innerHTML = ''; refus.hidden = true;
+    r.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();
+</script>
 </body>
 </html>

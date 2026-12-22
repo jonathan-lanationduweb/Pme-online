@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paramètres du profil · PME-Online</title>
+<meta name="description" content="Choisissez votre photo de profil ou vos initiales, vos informations et la visibilité de votre profil. Démonstration.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/social.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="app" data-active="">
+<main id="contenu" class="page">
+  <p data-connecte hidden><a class="btn btn--ghost btn--s" href="compte.html">← Retour à mon accueil</a></p>
+  <div class="ph"><div><h1>Paramètres du profil</h1><p>Votre photo, vos informations et qui peut voir votre profil.</p></div></div>
+
+  <section class="carte bloc" data-visiteur>
+    <h2>Connexion nécessaire</h2>
+    <p class="muted">Ces réglages s'appliquent à votre compte. Entrez avec le compte de démonstration pour les essayer.</p>
+    <div class="btns"><button class="btn btn--jaune" type="button" data-demo-entrer>Entrer avec le compte de démonstration</button><a class="btn btn--ghost" href="connexion.html">Connexion</a></div>
+  </section>
+
+  <form id="reglages" class="grid" data-connecte hidden style="align-content:start">
+    <section class="carte bloc">
+      <h2>Photo de profil</h2>
+      <div class="avatar-ligne">
+        <div class="ava ava--r" id="apercu" style="width:96px;height:96px;font-size:32px" aria-hidden="true"></div>
+        <fieldset class="choix" style="flex:1">
+          <legend class="sr" style="position:absolute;left:-999px">Affichage de l'avatar</legend>
+          <label><input type="radio" name="mode" value="initiales"> Afficher mes initiales</label>
+          <label><input type="radio" name="mode" value="avatar"> Choisir un avatar illustré</label>
+          <label><input type="radio" name="mode" value="photo"> Utiliser ma photo</label>
+        </fieldset>
+      </div>
+      <div class="champ" id="zone-avatar" hidden><span id="la" style="font-weight:700;font-size:15px">Avatars proposés</span><div class="avatars-grille" id="grille" role="group" aria-labelledby="la"></div></div>
+      <div class="champ" id="zone-photo" hidden><label for="fichier">Choisir une photo</label><input id="fichier" type="file" accept="image/*"><small>Recadrée en carré et réduite. Elle reste dans votre navigateur : rien n'est envoyé.</small></div>
+      <div class="champ" id="zone-coul"><span id="lc" style="font-weight:700;font-size:15px">Couleur des initiales</span>
+        <div class="sc-choix" role="group" aria-labelledby="lc"><button type="button" class="sc-bleu" data-c="bleu" aria-label="Bleu" aria-pressed="true"></button><button type="button" class="sc-prune" data-c="prune" aria-label="Prune" aria-pressed="false"></button><button type="button" class="sc-nuit" data-c="nuit" aria-label="Nuit" aria-pressed="false"></button><button type="button" class="sc-jaune" data-c="jaune" aria-label="Jaune-vert" aria-pressed="false"></button><button type="button" style="background:var(--ciel)" data-c="ciel" aria-label="Bleu ciel" aria-pressed="false"></button></div>
+      </div>
+    </section>
+
+    <section class="carte bloc">
+      <h2>Informations</h2>
+      <div class="grid grid--2">
+        <div class="champ"><label for="prenom">Prénom</label><input id="prenom" autocomplete="given-name" required></div>
+        <div class="champ"><label for="nom">Nom</label><input id="nom" autocomplete="family-name" required></div>
+        <div class="champ"><label for="poste">Fonction</label><input id="poste"></div>
+        <div class="champ"><label for="entreprise">Entreprise</label><input id="entreprise"></div>
+        <div class="champ"><label for="ville">Ville</label><input id="ville"></div>
+      </div>
+      <div class="champ"><label for="bio">Présentation</label><textarea id="bio" maxlength="300"></textarea></div>
+    </section>
+
+    <section class="carte bloc">
+      <h2>Visibilité du profil</h2>
+      <fieldset class="choix"><legend class="sr" style="position:absolute;left:-999px">Qui voit mon profil</legend>
+        <label><input type="radio" name="vis" value="tous"> Tout le monde, y compris sans compte</label>
+        <label><input type="radio" name="vis" value="membres"> Les membres connectés</label>
+        <label><input type="radio" name="vis" value="relations"> Mes relations seulement</label>
+      </fieldset>
+    </section>
+
+    <div class="btns"><button class="btn" type="submit">Enregistrer</button><a class="btn btn--ghost" href="profil.html">Voir mon profil</a></div>
+    <p class="ok" role="status" id="merci">Enregistré dans votre navigateur.</p>
+  </form>
+</main>
+<script src="js/shell.js"></script>
+<script>
+(function () {
+  var c = PME.compte(); if (!c) return;
+  var f = document.getElementById('reglages'), ap = document.getElementById('apercu');
+  var estAvatar = c.photo && c.photo.indexOf('img/avatars/') === 0;
+  var mode = estAvatar ? 'avatar' : c.photo ? 'photo' : 'initiales', photo = estAvatar ? '' : (c.photo || ''), avatar = estAvatar ? c.photo : '', coul = c.couleur || 'bleu';
+  PME.api.get('avatars').then(function (d) {
+    var g = document.getElementById('grille');
+    g.innerHTML = d.avatars.map(function (a) { return '<button type="button" data-av="' + a.src + '" aria-label="' + a.nom + '" aria-pressed="' + (a.src === avatar) + '"><img src="' + a.src + '" alt=""></button>'; }).join('');
+  }, function () { document.getElementById('grille').textContent = 'Les avatars n\'ont pas pu être chargés.'; });
+  ['prenom', 'nom', 'poste', 'entreprise', 'ville', 'bio'].forEach(function (k) { f.elements[k].value = c[k] || ''; });
+  f.elements.mode.value = mode; f.elements.vis.value = c.visibilite || 'tous';
+  function dessiner() {
+    var tmp = { prenom: f.elements.prenom.value, nom: f.elements.nom.value, photo: mode === 'photo' ? photo : mode === 'avatar' ? avatar : '', couleur: coul };
+    Object.keys(PME.COUL).forEach(function (k) { if (PME.COUL[k]) ap.classList.remove(PME.COUL[k]); });
+    if (PME.COUL[coul]) ap.classList.add(PME.COUL[coul]);
+    ap.innerHTML = tmp.photo ? '<img src="' + tmp.photo + '" alt="">' : '';
+    if (!tmp.photo) ap.textContent = PME.initiales(tmp);
+    document.getElementById('zone-photo').hidden = mode !== 'photo';
+    document.getElementById('zone-avatar').hidden = mode !== 'avatar';
+    document.getElementById('zone-coul').hidden = (mode === 'photo' && !!photo) || (mode === 'avatar' && !!avatar);
+    f.querySelectorAll('[data-av]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-av') === avatar); });
+    f.querySelectorAll('[data-c]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === coul); });
+  }
+  f.addEventListener('change', function (e) { if (e.target.name === 'mode') { mode = e.target.value; dessiner(); } });
+  f.addEventListener('input', function (e) { if (e.target.id === 'prenom' || e.target.id === 'nom') dessiner(); });
+  f.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-c]'); if (b) { coul = b.getAttribute('data-c'); dessiner(); }
+    var v = e.target.closest('[data-av]'); if (v) { avatar = v.getAttribute('data-av'); mode = 'avatar'; f.elements.mode.value = 'avatar'; dessiner(); }
+  });
+  document.getElementById('fichier').addEventListener('change', function (e) {
+    var fi = e.target.files[0]; if (!fi) return;
+    PME.reduire(fi, 256, function (u) { photo = u; mode = 'photo'; f.elements.mode.value = 'photo'; dessiner(); }, true);
+  });
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = { prenom: f.elements.prenom.value.trim(), nom: f.elements.nom.value.trim(), poste: f.elements.poste.value.trim(), entreprise: f.elements.entreprise.value.trim(), ville: f.elements.ville.value.trim(), bio: f.elements.bio.value.trim(), photo: mode === 'photo' ? photo : mode === 'avatar' ? avatar : '', couleur: coul, visibilite: f.elements.vis.value };
+    var ok = PME.enregistrer(n);
+    var m = document.getElementById('merci');
+    m.textContent = ok ? 'Enregistré dans votre navigateur.' : 'Enregistrement impossible : l\'image est peut-être trop lourde.';
+    m.classList.add('on'); PME.appliquer(); m.setAttribute('tabindex', '-1'); m.focus();
+  });
+  dessiner();
+})();
+</script>
+</body>
+</html>
