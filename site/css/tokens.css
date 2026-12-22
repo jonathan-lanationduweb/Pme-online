@@ -18,9 +18,9 @@
   --filet-fort: #6A708A;         /* bords de champ : 4,37:1 sur papier (non-texte >= 3) */
 
   /* Typographie : installer les fichiers dans /fonts (voir DIRECTION.md) */
-  --f-titre: "Bodoni Moda", "Didot", "Bodoni MT", "Playfair Display", Georgia, serif;
-  --f-texte: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-  --f-chiffre: "Courier Prime", "Courier New", Courier, monospace;
+  --f-titre: "Schibsted Grotesk", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --f-texte: "Schibsted Grotesk", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --f-chiffre: "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
 
   /* Échelle (rapport environ 1,25) */
   --t-xs: .8125rem;   /* 13 */
