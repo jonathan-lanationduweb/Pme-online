@@ -41,7 +41,9 @@
           <label><input type="checkbox" checked> Atelier Morel SARL · Lyon · vérifiée</label>
           <label><input type="checkbox" checked> Menuiserie Roche · Grenoble · vérifiée</label>
           <label><input type="checkbox"> Agencements Bonnet · Villeurbanne</label>
+          <label><input type="checkbox" data-autre> Autre entreprise</label>
         </fieldset>
+        <div class="champ" data-autre-champ hidden><label for="autre">Nom de l'entreprise ou précision</label><input id="autre" placeholder="Nom, ville ou secteur recherché"></div>
         <div class="btns"><button class="btn btn--ghost" type="button" data-precedent>Retour</button><button class="btn" type="button" data-suivant>Continuer</button></div>
       </div>
       <div class="etape" hidden>
@@ -55,5 +57,8 @@
   <aside class="cote"><section class="carte bloc"><h2>Suivi de mes demandes</h2><ul class="liste-s"><li><b>D-0042</b> · Plateau d'accueil <span class="chip chip--b">3 réponses</span></li><li><b>D-0039</b> · Rangements <span class="chip">Clôturée</span></li></ul></section></aside>
 </main>
 <script src="js/shell.js"></script>
+<script>
+(function () { var c = document.querySelector('[data-autre]'), z = document.querySelector('[data-autre-champ]'); if (!c) return; c.addEventListener('change', function () { z.hidden = !c.checked; if (c.checked) document.getElementById('autre').focus(); }); })();
+</script>
 </body>
 </html>
