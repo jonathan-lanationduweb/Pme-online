@@ -2,3 +2,9 @@ node_modules/
 .claude/
 *.log
 .env
+
+# Fichiers de travail locaux, hors du dépôt
+captures/
+docs/
+lancer-le-site.cmd
+serveur.mjs
