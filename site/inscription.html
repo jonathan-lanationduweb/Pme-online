@@ -32,7 +32,7 @@
     </div>
     <div class="etape" hidden>
       <h2>3. Mot de passe</h2>
-      <form class="form" data-demo><div class="champ"><label for="pw">Mot de passe</label><input id="pw" type="password" autocomplete="new-password" minlength="10"><small>10 caractères minimum.</small></div><label class="petit"><input type="checkbox" required> J'accepte les conditions d'utilisation.</label><div class="btns"><button class="btn btn--ghost" type="button" data-precedent>Retour</button><button class="btn" type="submit">Créer mon compte</button></div></form>
+      <form class="form" data-demo><div class="champ"><label for="pw">Mot de passe</label><input id="pw" type="password" autocomplete="new-password" minlength="10" required><small>10 caractères minimum.</small></div><div class="champ"><label for="pw2">Confirmer le mot de passe</label><input id="pw2" type="password" autocomplete="new-password" minlength="10" required><small data-pw-etat role="status" aria-live="polite"></small></div><label class="petit"><input type="checkbox" required> J'accepte les conditions d'utilisation.</label><div class="btns"><button class="btn btn--ghost" type="button" data-precedent>Retour</button><button class="btn" type="submit">Créer mon compte</button></div></form>
       <p class="ok" role="status">Compte de démonstration créé dans votre navigateur. <a href="compte.html" style="color:var(--bleu);font-weight:700">Ouvrir mon compte</a></p>
     </div>
   </section>
@@ -40,6 +40,11 @@
 </main>
 <script src="js/shell.js"></script>
 <script>
+(function () {
+  var a = document.getElementById('pw'), b = document.getElementById('pw2'), t = document.querySelector('[data-pw-etat]');
+  function v() { var ok = !b.value || a.value === b.value; b.setCustomValidity(ok ? '' : 'Les deux mots de passe sont différents'); t.textContent = !b.value ? '' : (ok ? 'Les deux mots de passe sont identiques.' : 'Les deux mots de passe sont différents.'); }
+  a.addEventListener('input', v); b.addEventListener('input', v);
+})();
 document.querySelector('form[data-demo]').addEventListener('submit', function () {
   var c = PME.demo(), n = (document.getElementById('nom').value || '').trim().split(/\s+/), e = document.getElementById('ent').value.trim();
   if (n[0]) { c.prenom = n[0]; c.nom = n.slice(1).join(' ') || ''; }

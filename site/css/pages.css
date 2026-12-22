@@ -392,3 +392,32 @@
   .tags a { padding: 9px 12px; }
   .nav a, .ib { min-height: 44px; }
 }
+
+/* commentaires : petits écrans */
+@media (max-width: 520px) {
+  .coms { padding-top: 10px; }
+  .com { gap: 8px; }
+  .com__b { font-size: 14px; padding: 8px 10px; }
+  .com__m { margin-left: 4px; gap: 4px 12px; flex-wrap: wrap; }
+  .com__m button { min-height: 40px; padding: 8px 2px; }
+  .coms__f { flex-wrap: wrap; }
+  .coms__f .ava { display: none; }
+  .coms__f input { flex: 1 1 100%; min-width: 0; font-size: 16px; }
+  .coms__f .btn { flex: 1 1 100%; min-height: 44px; }
+  .partage__l { flex-wrap: wrap; }
+  .partage__l input { flex: 1 1 100%; min-width: 0; font-size: 16px; }
+  .partage__l .btn, .partage > .btn { flex: 1 1 100%; min-height: 44px; }
+}
+
+/* mot de passe : afficher / masquer */
+.mdp { position: relative; display: block; }
+.mdp input { padding-right: 104px !important; }
+.mdp__b { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); min-height: 40px; min-width: 88px; padding: 0 12px; border: 0; border-radius: 9px; background: rgba(23, 33, 61, .07); color: var(--nuit); font: 700 14px var(--f-texte); cursor: pointer; }
+.mdp__b:hover { background: rgba(23, 33, 61, .13); }
+.mdp__b[aria-pressed="true"] { background: var(--prune); color: #fff; }
+/* étapes d'inscription : boutons espacés et centrés */
+.etape { display: grid; gap: 20px; }
+.etape .btns, .carte form .btns { justify-content: center; margin-top: 12px; padding-top: 4px; gap: 12px; }
+.etape .btns .btn { min-width: 0; flex: 1 1 132px; max-width: 220px; }
+.etape .btns:only-child, .etape > .btns { margin-top: 8px; }
+.etape .form { gap: 18px; }

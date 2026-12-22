@@ -160,6 +160,14 @@
   b.insertAdjacentHTML('beforeend', bandeau + pied + tabs);
   appliquerMoi();
 
+  /* champs mot de passe : bouton Afficher / Masquer */
+  document.querySelectorAll('input[type="password"]').forEach(function (inp) {
+    var w = document.createElement('div'); w.className = 'mdp'; inp.parentNode.insertBefore(w, inp); w.appendChild(inp);
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'mdp__b'; b.textContent = 'Afficher'; b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Afficher le mot de passe');
+    b.addEventListener('click', function () { var on = inp.type === 'password'; inp.type = on ? 'text' : 'password'; b.textContent = on ? 'Masquer' : 'Afficher'; b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Masquer le mot de passe' : 'Afficher le mot de passe'); });
+    w.appendChild(b);
+  });
+
   /* menu mobile : tout ce qui n'a pas de place dans la barre du bas */
   (function () {
     var f = document.querySelector('[data-feuille]'), b = document.querySelector('[data-menu-plus]'); if (!f || !b) return;
