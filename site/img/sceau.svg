@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Sceau : entreprise vérifiée, existence et mandat contrôlés">
+  <defs>
+    <path id="haut" d="M30 100A70 70 0 0 1 170 100"/>
+    <path id="bas" d="M20 100A80 80 0 0 0 180 100"/>
+  </defs>
+  <g fill="none" stroke="#3B4C9E">
+    <circle cx="100" cy="100" r="95" stroke-width="5" pathLength="96" stroke-dasharray=".5 .5"/>
+    <circle cx="100" cy="100" r="88" stroke-width="2"/>
+    <circle cx="100" cy="100" r="62" stroke-width="1.5"/>
+    <!-- coche + deux lignes de registre -->
+    <path d="M72 96l18 18 38-40" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+    <path d="M72 134h56M80 144h40" stroke-width="2"/>
+  </g>
+  <g fill="#3B4C9E" font-family="'Source Serif 4','Iowan Old Style',Georgia,serif" font-weight="700" font-size="11.5" letter-spacing="2.6">
+    <text text-anchor="middle"><textPath href="#haut" startOffset="50%">ENTREPRISE VÉRIFIÉE</textPath></text>
+    <text text-anchor="middle"><textPath href="#bas" startOffset="50%">EXISTENCE · MANDAT</textPath></text>
+    <path d="M19 100l4-4 4 4-4 4zM173 100l4-4 4 4-4 4z"/>
+  </g>
+</svg>

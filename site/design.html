@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Référence visuelle · PME-Online</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<style>
+  /* Réservé à cette page de référence */
+  .heros { padding-block: var(--e12) var(--e16); }
+  .heros__grille { display: grid; gap: var(--e12); align-items: center; }
+  @media (min-width: 960px) { .heros__grille { grid-template-columns: 5fr 6fr; gap: var(--e16); } }
+  .heros h1 { margin-bottom: var(--e6); max-width: 19ch; }
+  .heros h1 mark { background: linear-gradient(transparent 62%, var(--jaune) 62%); color: inherit; padding: 0 2px; }
+  .heros .lede { font-size: var(--t-l); line-height: 1.5; color: var(--encre-2); max-width: 34ch; }
+  .heros .rangee { margin-top: var(--e8); }
+  .planche { background: var(--ciel); padding: var(--e6); border: var(--filet-1); position: relative; }
+  .planche__titre { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: var(--e4); font-size: var(--t-xs); color: var(--nuit); }
+  .planche .registre { box-shadow: 6px 6px 0 var(--nuit); }
+  .planche .sceau { position: absolute; right: var(--e4); bottom: calc(var(--e8) * -1); --taille: 144px; z-index: 2; }
+  @media (min-width: 768px) { .planche { padding: var(--e8); } .planche .sceau { --taille: 176px; right: var(--e6); } }
+  .planche__note { margin: var(--e8) 0 0; font-size: var(--t-xs); color: var(--nuit); max-width: 24ch; }
+  .teinte { border: var(--filet-1); background: var(--papier-clair); display: grid; align-content: space-between; min-height: 168px; }
+  .teinte i { display: block; height: 88px; border-bottom: var(--filet-1); }
+  .teinte div { padding: var(--e3) var(--e4); font-size: var(--t-xs); }
+  .teinte strong { display: block; font-size: var(--t-s); }
+  table { border-collapse: collapse; width: 100%; font-size: var(--t-s); background: var(--papier-clair); border: var(--filet-1); }
+  th, td { text-align: left; padding: var(--e3) var(--e4); border-bottom: 1px solid var(--filet); }
+  td.chiffre { text-align: right; white-space: nowrap; }
+  .defil { overflow-x: auto; }
+  .echelle > * { margin-bottom: var(--e3); }
+  .echelle small { display: block; color: var(--encre-2); font-family: var(--f-chiffre); font-size: var(--t-xs); }
+  .bloc { margin-top: var(--e12); } .bloc > h3 { margin-bottom: var(--e5); }
+</style>
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="design.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="#">Annuaire</a><a href="#">Réseau</a><a href="#">Forum</a><a href="#" aria-current="page">Opportunités</a><a href="#">Ressources</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="#">Connexion</a>
+      <a class="btn btn--petit" href="#">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- Héros : ce que montre le visuel = une page du registre avec le sceau posé sur la ligne contrôlée -->
+<section class="heros">
+  <div class="conteneur heros__grille">
+    <div>
+      <h1>Traitez avec des entreprises <mark>contrôlées</mark>, une ligne après l'autre</h1>
+      <p class="lede">L'annuaire des PME françaises où le sceau bleu n'est posé qu'après vérification de l'existence et du mandat.</p>
+      <div class="rangee">
+        <a class="btn" href="#">Parcourir l'annuaire</a>
+        <a class="btn btn--secondaire" href="#">Créer un compte</a>
+      </div>
+    </div>
+    <div class="planche" data-reveal>
+      <div class="planche__titre"><span>Registre PME-Online</span><span class="chiffre">Page 41</span></div>
+      <ol class="registre">
+        <li class="ligne"><span class="ligne__n">0409</span><div class="ligne__corps"><a class="ligne__nom" href="#">Brasserie du Quai SAS</a><span class="ligne__meta">Restauration · Nantes</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne"><span class="ligne__n">0410</span><div class="ligne__corps"><a class="ligne__nom" href="#">Atelier Morel SARL</a><span class="ligne__meta">Menuiserie · Lyon</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne"><span class="ligne__n">0411</span><div class="ligne__corps"><a class="ligne__nom" href="#">Cabinet Lefèvre &amp; Associés</a><span class="ligne__meta">Expertise comptable · Lille</span></div><span class="ligne__etat"><span class="statut statut--attente">En attente</span></span></li>
+        <li class="ligne"><span class="ligne__n">0412</span><div class="ligne__corps"><a class="ligne__nom" href="#">Pâtisserie Duval</a><span class="ligne__meta">Alimentation · Rennes</span></div><span class="ligne__etat"><span class="statut statut--neutre">Non vérifiée</span></span></li>
+      </ol>
+      <img class="sceau" src="img/sceau.svg" alt="Sceau : existence et mandat contrôlés" data-pose>
+      <p class="planche__note">Données fictives, SIREN de démonstration.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Couleurs -->
+<section class="section section--feuille">
+  <div class="conteneur">
+    <div class="titre-section"><h2>Couleurs</h2><span class="num">01</span></div>
+    <div class="grille" style="grid-template-columns: repeat(auto-fit, minmax(160px, 1fr))">
+      <div class="teinte"><i style="background:#17213D"></i><div><strong>Nuit</strong>#17213D · pied de page, encre</div></div>
+      <div class="teinte"><i style="background:#3B4C9E"></i><div><strong>Bleu</strong>#3B4C9E · bandeau, actions, sceau</div></div>
+      <div class="teinte"><i style="background:#F4F2EC"></i><div><strong>Papier</strong>#F4F2EC · fond</div></div>
+      <div class="teinte"><i style="background:#B9D8F2"></i><div><strong>Ciel</strong>#B9D8F2 · surfaces</div></div>
+      <div class="teinte"><i style="background:#7A1F5C"></i><div><strong>Prune</strong>#7A1F5C · actif, marge, refus</div></div>
+      <div class="teinte"><i style="background:#D6D373"></i><div><strong>Jaune-vert</strong>#D6D373 · attente, appel</div></div>
+    </div>
+    <div class="bloc defil">
+      <table>
+        <caption class="sr-only">Contrastes calculés</caption>
+        <thead><tr><th>Texte sur fond</th><th class="chiffre">Ratio</th><th>Usage</th></tr></thead>
+        <tbody>
+          <tr><td>Nuit sur papier</td><td class="chiffre">14,20</td><td>Texte courant</td></tr>
+          <tr><td>Encre 2 #4A5068 sur papier</td><td class="chiffre">7,11</td><td>Texte secondaire</td></tr>
+          <tr><td>Encre 2 sur ciel</td><td class="chiffre">5,37</td><td>Secondaire sur surface</td></tr>
+          <tr><td>Bleu sur papier</td><td class="chiffre">6,91</td><td>Liens, sceau</td></tr>
+          <tr><td>Papier sur bleu</td><td class="chiffre">6,91</td><td>Bouton, bandeau</td></tr>
+          <tr><td>Jaune sur bleu</td><td class="chiffre">4,95</td><td>Détail seulement, jamais en texte long</td></tr>
+          <tr><td>Prune sur papier</td><td class="chiffre">8,61</td><td>Actif, erreur</td></tr>
+          <tr><td>Nuit sur jaune</td><td class="chiffre">10,16</td><td>Statut en attente</td></tr>
+          <tr><td>Ciel sur nuit</td><td class="chiffre">10,72</td><td>Pied de page</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Typographie -->
+<section class="section">
+  <div class="conteneur">
+    <div class="titre-section"><h2>Typographie</h2><span class="num">02</span></div>
+    <div class="grille grille--2">
+      <div class="echelle">
+        <h1>Le registre</h1><small>Titre 1 · Source Serif 4 600 · 36 à 60 px</small>
+        <h2>Des entreprises vérifiées</h2><small>Titre 2 · 30 à 42 px</small>
+        <h3>Atelier Morel SARL</h3><small>Titre 3 · 24 à 30 px</small>
+        <h4>Existence et mandat</h4><small>Titre 4 · 21 px</small>
+      </div>
+      <div class="echelle">
+        <p>Corps de texte en IBM Plex Sans 400, 17 px sur 27, ligne limitée à 66 caractères. Les textes courts ne finissent pas par un point, les paragraphes oui.</p>
+        <p class="discret">Texte secondaire en 4A5068, jamais plus clair.</p>
+        <p class="chiffre">SIREN 123 456 789 · N° 0412 · 14/11/2026</p><small>Chiffres · IBM Plex Mono, chiffres tabulaires</small>
+        <p><a href="#">Un lien souligné, en bleu</a> qui passe en prune au survol.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Boutons et champs -->
+<section class="section section--ciel">
+  <div class="conteneur">
+    <div class="titre-section"><h2>Boutons et champs</h2><span class="num">03</span></div>
+    <div class="grille grille--2">
+      <div class="pile">
+        <h3>Boutons</h3>
+        <div class="rangee"><a class="btn" href="#">Demander un devis</a><a class="btn btn--secondaire" href="#">Voir la fiche</a><a class="btn btn--prune" href="#">Retirer la connexion</a></div>
+        <div class="rangee"><a class="btn btn--petit" href="#">Petit</a><button class="btn" disabled>Indisponible</button><a class="lien-fleche" href="#">Voir les appels d'offres</a></div>
+        <p class="petit discret">Le bleu porte l'action principale. La prune est réservée à ce qui détruit ou retire. Le jaune apparaît sur le bandeau bleu.</p>
+      </div>
+      <form class="pile" onsubmit="return false">
+        <h3>Champs</h3>
+        <div class="champ"><label for="f-siren">Nom, SIREN ou SIRET</label><input id="f-siren" type="text" inputmode="numeric" value="123 456 789"><p class="aide">Neuf chiffres pour le SIREN.</p></div>
+        <div class="champ champ--erreur"><label for="f-mail">E-mail professionnel</label><input id="f-mail" type="email" value="contact@atelier" aria-invalid="true" aria-describedby="e-mail"><p class="erreur" id="e-mail">L'adresse doit contenir un domaine.</p></div>
+        <div class="champ"><label for="f-note">Décrivez votre besoin</label><textarea id="f-note" rows="4"></textarea></div>
+        <label class="case"><input type="checkbox"> <span>J'accepte les conditions d'utilisation</span></label>
+        <div class="rangee"><button class="btn">Continuer</button><button class="btn btn--secondaire" type="button">Retour</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Cartes entreprise -->
+<section class="section">
+  <div class="conteneur">
+    <div class="titre-section"><h2>Fiche entreprise</h2><span class="num">04</span></div>
+    <div class="grille grille--3">
+      <article class="entreprise" data-reveal style="--i:0">
+        <div class="entreprise__tete"><span class="num">N° 0410</span><span class="badge-verifie">Vérifiée</span></div>
+        <h3 class="entreprise__nom"><a href="#">Atelier Morel SARL</a></h3>
+        <p class="entreprise__activite">Menuiserie sur mesure, agencement</p>
+        <dl class="fiche"><div><dt>SIREN</dt><dd>123 456 789</dd></div><div><dt>Siège</dt><dd class="texte">Lyon (69)</dd></div><div><dt>Effectif</dt><dd class="texte">10 à 19</dd></div></dl>
+        <div class="entreprise__controle"><img src="img/sceau-mini.svg" alt="" width="40" height="40"><span>Existence et mandat contrôlés le 14/11/2026</span></div>
+        <div class="entreprise__pied"><a class="btn btn--petit" href="#">Demander un devis</a><a class="btn btn--secondaire btn--petit" href="#">Message</a></div>
+      </article>
+      <article class="entreprise entreprise--attente" data-reveal style="--i:1">
+        <div class="entreprise__tete"><span class="num">N° 0411</span><span class="statut statut--attente">En attente</span></div>
+        <h3 class="entreprise__nom"><a href="#">Cabinet Lefèvre &amp; Associés</a></h3>
+        <p class="entreprise__activite">Expertise comptable, paie</p>
+        <dl class="fiche"><div><dt>SIREN</dt><dd>987 654 321</dd></div><div><dt>Siège</dt><dd class="texte">Lille (59)</dd></div><div><dt>Effectif</dt><dd class="texte">20 à 49</dd></div></dl>
+        <div class="entreprise__controle"><span>Pièces déposées le 18/12/2026, examen en cours</span></div>
+        <div class="entreprise__pied"><a class="btn btn--secondaire btn--petit" href="#">Voir la fiche</a></div>
+      </article>
+      <article class="entreprise entreprise--vide" data-reveal style="--i:2">
+        <div class="entreprise__tete"><span class="num">N° 0412</span><span class="statut statut--neutre">Non vérifiée</span></div>
+        <h3 class="entreprise__nom"><a href="#">Pâtisserie Duval</a></h3>
+        <p class="entreprise__activite">Pâtisserie, traiteur</p>
+        <dl class="fiche"><div><dt>SIREN</dt><dd>456 123 789</dd></div><div><dt>Siège</dt><dd class="texte">Rennes (35)</dd></div></dl>
+        <div class="entreprise__pied"><a class="btn btn--secondaire btn--petit" href="#">Voir la fiche</a></div>
+      </article>
+    </div>
+
+    <div class="bloc">
+      <h3>Statuts, badge et tampon</h3>
+      <div class="rangee">
+        <span class="badge-verifie">Entreprise vérifiée</span>
+        <span class="statut statut--verifie">Vérifiée</span><span class="statut statut--attente">En attente</span><span class="statut statut--refuse">Refusée</span><span class="statut statut--neutre">Non vérifiée</span>
+        <span class="tampon">Spécimen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Registre -->
+<section class="section section--ciel">
+  <div class="conteneur">
+    <div class="titre-section"><h2>Registre et sceau</h2><span class="num">05</span></div>
+    <div class="grille grille--2" style="align-items:start">
+      <div>
+        <ol class="registre">
+          <li class="ligne"><span class="ligne__n">0001</span><div class="ligne__corps"><a class="ligne__nom" href="#">Demande de devis D-0042</a><span class="ligne__meta">Agencement de bureaux · 3 réponses</span></div><span class="ligne__etat"><span class="statut statut--attente">En cours</span></span></li>
+          <li class="ligne"><span class="ligne__n">0002</span><div class="ligne__corps"><a class="ligne__nom" href="#">Appel d'offres AO-0017</a><span class="ligne__meta">Maintenance informatique · clôture le 15/01/2027</span></div><span class="ligne__etat"><span class="statut statut--verifie">Publié</span></span></li>
+          <li class="ligne"><span class="ligne__n">0003</span><div class="ligne__corps"><a class="ligne__nom" href="#">Demande de devis D-0039</a><span class="ligne__meta">Impression, 2 000 pièces</span></div><span class="ligne__etat"><span class="statut statut--refuse">Close</span></span></li>
+        </ol>
+        <p class="petit discret" style="margin-top:var(--e4)">Un numéro, une marge prune, un état : toutes les listes du site s'écrivent ainsi.</p>
+      </div>
+      <div class="rangee" style="justify-content:center; padding-block: var(--e6)">
+        <img class="sceau" src="img/sceau.svg" alt="Sceau de vérification" style="--taille: 220px" data-pose>
+        <div class="message message--info" data-signe="i" style="max-width: 340px"><p><strong>Le sceau ne s'achète pas</strong>Il est posé après contrôle de l'existence et du mandat.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Onglets, messages, états -->
+<section class="section">
+  <div class="conteneur">
+    <div class="titre-section"><h2>Navigation et états</h2><span class="num">06</span></div>
+    <div class="onglets" role="tablist" aria-label="Exemple"><a href="#" aria-current="true">Présentation</a><a href="#">Services</a><a href="#">Appels d'offres</a><a href="#">Activité</a></div>
+    <div class="grille grille--3" style="margin-top:var(--e8)">
+      <div class="message message--attente" data-signe="…"><p><strong>Vérification en cours</strong>Délai indicatif provisoire.</p></div>
+      <div class="message message--erreur" data-signe="!"><p><strong>Impossible de charger</strong>Réessayez dans un instant.</p></div>
+      <div class="pile" aria-hidden="true"><div class="squelette" style="width:60%"></div><div class="squelette"></div><div class="squelette" style="width:80%"></div></div>
+    </div>
+    <div class="bloc"><nav class="pagination" aria-label="Pagination"><a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">3</a></nav></div>
+  </div>
+</section>
+
+</main>
+
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Gratuit. Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="#">Créer un compte</a><a class="btn btn--clair" href="#">Comment ça marche</a></div>
+  </div>
+</section>
+
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="design.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="#">Annuaire</a></li><li><a href="#">Forum</a></li><li><a href="#">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="#">Demander un devis</a></li><li><a href="#">Appels d'offres</a></li><li><a href="#">Offres gratuite et premium</a></li></ul></div>
+      <div><h2>Informations</h2><ul><li><a href="#">Mentions légales</a></li><li><a href="#">Confidentialité</a></li><li><a href="#">Cookies</a></li><li><a href="#">Signaler un contenu</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+
+<script src="js/base.js"></script>
+</body>
+</html>

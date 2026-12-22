@@ -1,0 +1,50 @@
+/* PME-Online - tokens. Direction : « Le Registre et le Sceau ». Voir docs/DIRECTION.md */
+:root {
+  /* Les six couleurs imposées par Jonathan (11/12/2026) */
+  --nuit: #17213D;     /* pied de page, encre principale */
+  --bleu: #3B4C9E;     /* section avant le pied de page, actions, sceau */
+  --papier: #F4F2EC;   /* fond */
+  --ciel: #B9D8F2;     /* surfaces claires */
+  --prune: #7A1F5C;    /* accent : actif, marge du registre, refus */
+  --jaune: #D6D373;    /* accent : attente, appel à l'action sur bleu */
+
+  /* Neutres dérivés (teintés vers la nuit) */
+  --papier-clair: #FBFAF6;       /* feuille posée sur le fond */
+  --ciel-clair: #DDEBF7;         /* lignes alternées sur ciel */
+  --bleu-fonce: #2F3D82;         /* survol du bleu (papier dessus : 9,6:1) */
+  --encre: var(--nuit);          /* texte principal */
+  --encre-2: #4A5068;            /* texte secondaire : 7,11:1 sur papier, 5,37:1 sur ciel */
+  --filet: rgba(23, 33, 61, .16);  /* filets décoratifs, sans exigence de contraste */
+  --filet-fort: #6A708A;         /* bords de champ : 4,37:1 sur papier (non-texte >= 3) */
+
+  /* Typographie : installer les fichiers dans /fonts (voir DIRECTION.md) */
+  --f-titre: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --f-texte: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --f-chiffre: "IBM Plex Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+
+  /* Échelle (rapport environ 1,25) */
+  --t-xs: .8125rem;   /* 13 */
+  --t-s: .9375rem;    /* 15 */
+  --t-m: 1.0625rem;   /* 17 corps */
+  --t-l: 1.3125rem;   /* 21 */
+  --t-xl: clamp(1.5rem, 1.2rem + 1.2vw, 1.875rem);   /* 24 a 30 */
+  --t-2xl: clamp(1.875rem, 1.4rem + 2vw, 2.625rem);  /* 30 a 42 */
+  --t-3xl: clamp(2.25rem, 1.3rem + 4vw, 3.75rem);    /* 36 a 60 */
+
+  /* Espacement : grille de 4 */
+  --e1: 4px; --e2: 8px; --e3: 12px; --e4: 16px; --e5: 20px; --e6: 24px;
+  --e8: 32px; --e10: 40px; --e12: 48px; --e16: 64px; --e20: 80px; --e24: 96px;
+
+  /* Formes : coins presque droits, c'est du papier */
+  --r-1: 2px; --r-2: 4px;
+  --filet-1: 1.5px solid var(--encre);
+  --filet-double: 4px double var(--encre);
+
+  /* Mouvement */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --d-1: 120ms; --d-2: 200ms; --d-3: 420ms;
+
+  --largeur: 1200px;
+  --marge: 20px;
+}
+@media (min-width: 768px) { :root { --marge: 32px; } }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="PME-Online">
+  <!-- Sceau denté, P de registre, point de contrôle prune -->
+  <circle cx="24" cy="24" r="22.5" fill="none" stroke="#17213D" stroke-width="2.4" pathLength="48" stroke-dasharray=".55 .45"/>
+  <circle cx="24" cy="24" r="18.5" fill="none" stroke="#17213D" stroke-width="1.2"/>
+  <path d="M17 14.5V34M17 14.5H25a6.25 6.25 0 0 1 0 12.5H17" fill="none" stroke="#17213D" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <circle cx="25" cy="20.75" r="1.9" fill="#7A1F5C"/>
+</svg>
