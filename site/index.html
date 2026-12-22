@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PME-Online · Le registre des PME françaises contrôlées</title>
+<meta name="description" content="Annuaire de PME françaises dont l'existence et le mandat sont contrôlés avant la pose du sceau bleu. Données de démonstration.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/accueil.css">
+<link rel="stylesheet" href="css/ac.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Opportunités</a><a href="guide.html">Ressources</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- HÉROS : un registre ouvert, une ligne scellée -->
+<section class="heros">
+  <span class="heros__filigrane" aria-hidden="true">N° 0410</span>
+  <div class="conteneur heros__grille">
+    <div class="heros__texte">
+      <h1 class="heros__titre"><span class="mot" style="--i:0">Une</span> <span class="mot" style="--i:1">PME,</span> <span class="mot" style="--i:2">une</span> <span class="mot" style="--i:3">ligne,</span> <span class="mot" style="--i:4">un</span> <mark class="mot" style="--i:5">sceau.</mark></h1>
+      <p class="lede">L'annuaire des PME françaises où le sceau bleu n'est posé qu'après vérification de l'existence et du mandat.</p>
+      <form class="recherche" role="search" action="annuaire.html" method="get" aria-label="Rechercher une entreprise">
+        <div class="champ">
+          <label for="h-q">Nom, SIREN ou activité</label>
+          <div class="recherche__ligne">
+            <input id="h-q" name="q" type="search" autocomplete="off">
+            <button class="btn" type="submit">Rechercher</button>
+          </div>
+        </div>
+      </form>
+      <div class="rangee heros__liens">
+        <a class="lien-fleche" href="annuaire.html">Parcourir tout l'annuaire</a>
+        <a class="lien-fleche" href="verification.html">Faire vérifier mon entreprise</a>
+      </div>
+    </div>
+
+    <div class="heros__scene">
+      <svg class="registre-svg" viewBox="0 0 720 500" role="img" aria-label="Un registre ouvert, lignes 0409 à 0420 ; la ligne 0410 vient d'être scellée par un tampon bleu. Entreprises et données fictives.">
+        <defs>
+          <filter id="encre" x="-10%" y="-10%" width="120%" height="120%">
+            <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/>
+            <feDisplacementMap in="SourceGraphic" in2="n" scale="3.4" xChannelSelector="R" yChannelSelector="G" result="d"/>
+            <feTurbulence type="fractalNoise" baseFrequency=".45" numOctaves="3" seed="9" result="t"/>
+            <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.9" result="m"/>
+            <feComposite in="d" in2="m" operator="in"/>
+          </filter>
+          <path id="hs-haut" d="M30 100A70 70 0 0 1 170 100"/>
+          <path id="hs-bas" d="M20 100A80 80 0 0 0 180 100"/>
+        </defs>
+        <!-- ombre franche et pages -->
+        <polygon points="50,80 370,68 370,450 50,462" fill="#17213D"/>
+        <polygon points="370,68 690,80 690,462 370,450" fill="#17213D"/>
+        <polygon points="40,70 360,58 360,440 40,452" fill="#FBFAF6" stroke="#17213D" stroke-width="2.5" stroke-linejoin="round"/>
+        <polygon points="360,58 680,70 680,452 360,440" fill="#FBFAF6" stroke="#17213D" stroke-width="2.5" stroke-linejoin="round"/>
+        <line x1="360" y1="58" x2="360" y2="440" stroke="#17213D" stroke-width="3"/>
+
+        <g transform="translate(40 70) matrix(1 -0.0375 0 1 0 0)">
+          <line x1="62" y1="0" x2="62" y2="382" stroke="#7A1F5C" stroke-width="1.5"/>
+          <g font-family="IBM Plex Mono, Consolas, monospace" font-size="9.5" fill="#4A5068"><text x="12" y="26">N°</text><text x="76" y="26">ENTREPRISE</text><text x="308" y="26" text-anchor="end">CONTRÔLE</text></g>
+          <line x1="0" y1="33" x2="320" y2="33" stroke="#17213D" stroke-width="1.5"/><line x1="0" y1="37" x2="320" y2="37" stroke="#17213D" stroke-width="1.5"/>
+          <g class="hs-surligne"><rect x="70" y="105" width="178" height="26" fill="#D6D373"/></g>
+          <g class="hs-l" style="--i:0" transform="translate(0 56)"><text class="hs-n" x="12" y="16">0409</text><text class="hs-nom" x="76" y="16">Brasserie du Quai</text><text class="hs-meta" x="76" y="30">Restauration · Nantes</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:1" transform="translate(0 108)"><text class="hs-n" x="12" y="16">0410</text><text class="hs-nom" x="76" y="16">Atelier Morel</text><text class="hs-meta" x="76" y="30">Menuiserie · Lyon</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:2" transform="translate(0 160)"><text class="hs-n" x="12" y="16">0411</text><text class="hs-nom" x="76" y="16">Cabinet Lefèvre</text><text class="hs-meta" x="76" y="30">Expertise comptable · Lille</text><text class="hs-etat" x="308" y="16" text-anchor="end">En attente</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:3" transform="translate(0 212)"><text class="hs-n" x="12" y="16">0412</text><text class="hs-nom" x="76" y="16">Pâtisserie Duval</text><text class="hs-meta" x="76" y="30">Alimentation · Rennes</text><text class="hs-etat" x="308" y="16" text-anchor="end">À contrôler</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:4" transform="translate(0 264)"><text class="hs-n" x="12" y="16">0413</text><text class="hs-nom" x="76" y="16">Garage des Halles</text><text class="hs-meta" x="76" y="30">Réparation auto · Tours</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:5" transform="translate(0 316)"><text class="hs-n" x="12" y="16">0414</text><text class="hs-nom" x="76" y="16">Imprimerie Deux Rives</text><text class="hs-meta" x="76" y="30">Impression · Strasbourg</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+        </g>
+
+        <g transform="translate(360 58) matrix(1 0.0375 0 1 0 0)">
+          <line x1="62" y1="0" x2="62" y2="382" stroke="#7A1F5C" stroke-width="1.5"/>
+          <g font-family="IBM Plex Mono, Consolas, monospace" font-size="9.5" fill="#4A5068"><text x="12" y="26">N°</text><text x="76" y="26">ENTREPRISE</text><text x="308" y="26" text-anchor="end">CONTRÔLE</text></g>
+          <line x1="0" y1="33" x2="320" y2="33" stroke="#17213D" stroke-width="1.5"/><line x1="0" y1="37" x2="320" y2="37" stroke="#17213D" stroke-width="1.5"/>
+          <g class="hs-l" style="--i:6" transform="translate(0 56)"><text class="hs-n" x="12" y="16">0415</text><text class="hs-nom" x="76" y="16">Numérique Garonne</text><text class="hs-meta" x="76" y="30">Informatique · Toulouse</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:7" transform="translate(0 108)"><text class="hs-n" x="12" y="16">0416</text><text class="hs-nom" x="76" y="16">Transports Vasseur</text><text class="hs-meta" x="76" y="30">Transport · Amiens</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:8" transform="translate(0 160)"><text class="hs-n" x="12" y="16">0417</text><text class="hs-nom" x="76" y="16">Bureau d'études Aubrac</text><text class="hs-meta" x="76" y="30">Ingénierie · Clermont-Fd</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:9" transform="translate(0 212)"><text class="hs-n" x="12" y="16">0418</text><text class="hs-nom" x="76" y="16">Cidrerie du Bocage</text><text class="hs-meta" x="76" y="30">Boissons · Caen</text><text class="hs-etat" x="308" y="16" text-anchor="end">En attente</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:10" transform="translate(0 264)"><text class="hs-n" x="12" y="16">0419</text><text class="hs-nom" x="76" y="16">Électricité Marchand</text><text class="hs-meta" x="76" y="30">Bâtiment · Dijon</text><text class="hs-etat" x="308" y="16" text-anchor="end">Vérifiée</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+          <g class="hs-l" style="--i:11" transform="translate(0 316)"><text class="hs-n" x="12" y="16">0420</text><text class="hs-nom" x="76" y="16">Ferblanterie Lenoir</text><text class="hs-meta" x="76" y="30">Métallerie · Metz</text><text class="hs-etat" x="308" y="16" text-anchor="end">À contrôler</text><line x1="0" y1="40" x2="320" y2="40"/></g>
+        </g>
+
+        <!-- le tampon tombe sur la ligne 0410 -->
+        <g transform="translate(236 192)">
+          <g class="hs-chute">
+            <g transform="translate(-66 -66) scale(.66)" filter="url(#encre)" style="mix-blend-mode:multiply">
+              <g fill="none" stroke="#3B4C9E">
+                <circle cx="100" cy="100" r="95" stroke-width="5" pathLength="96" stroke-dasharray=".5 .5"/>
+                <circle cx="100" cy="100" r="88" stroke-width="2"/>
+                <circle cx="100" cy="100" r="62" stroke-width="1.5"/>
+              </g>
+              <g class="hs-encre">
+                <path d="M72 96l18 18 38-40" fill="none" stroke="#3B4C9E" stroke-width="8" stroke-linecap="square"/>
+                <path d="M72 134h56M80 144h40" fill="none" stroke="#3B4C9E" stroke-width="2"/>
+                <g fill="#3B4C9E" font-family="Source Serif 4, Georgia, serif" font-weight="700" font-size="11.5" letter-spacing="2.6">
+                  <text text-anchor="middle"><textPath href="#hs-haut" startOffset="50%">ENTREPRISE VÉRIFIÉE</textPath></text>
+                  <text text-anchor="middle"><textPath href="#hs-bas" startOffset="50%">EXISTENCE · MANDAT</textPath></text>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </svg>
+      <p class="heros__note petit">Registre fictif, page 41. Données de démonstration.</p>
+    </div>
+  </div>
+</section>
+
+<!-- (a) bande de registre : noms d'entreprises fictives, défilement lent -->
+<section class="bande" aria-label="Entreprises inscrites au registre de démonstration">
+  <div class="bande__piste">
+    <ul class="bande__liste">
+      <li><span class="num">0409</span><b>Brasserie du Quai</b><i>Nantes</i></li>
+      <li><span class="num">0410</span><b>Atelier Morel</b><i>Lyon</i></li>
+      <li><span class="num">0388</span><b>Numérique Garonne</b><i>Toulouse</i></li>
+      <li><span class="num">0361</span><b>Imprimerie des Deux Rives</b><i>Strasbourg</i></li>
+      <li><span class="num">0342</span><b>Transports Vasseur</b><i>Amiens</i></li>
+      <li><span class="num">0317</span><b>Bureau d'études Aubrac</b><i>Clermont-Ferrand</i></li>
+      <li><span class="num">0296</span><b>Cidrerie du Bocage</b><i>Caen</i></li>
+      <li><span class="num">0274</span><b>Électricité Marchand</b><i>Dijon</i></li>
+      <li><span class="num">0251</span><b>Ferblanterie Lenoir</b><i>Metz</i></li>
+      <li><span class="num">0233</span><b>Garage des Halles</b><i>Tours</i></li>
+    </ul>
+    <ul class="bande__liste" aria-hidden="true">
+      <li><span class="num">0409</span><b>Brasserie du Quai</b><i>Nantes</i></li>
+      <li><span class="num">0410</span><b>Atelier Morel</b><i>Lyon</i></li>
+      <li><span class="num">0388</span><b>Numérique Garonne</b><i>Toulouse</i></li>
+      <li><span class="num">0361</span><b>Imprimerie des Deux Rives</b><i>Strasbourg</i></li>
+      <li><span class="num">0342</span><b>Transports Vasseur</b><i>Amiens</i></li>
+      <li><span class="num">0317</span><b>Bureau d'études Aubrac</b><i>Clermont-Ferrand</i></li>
+      <li><span class="num">0296</span><b>Cidrerie du Bocage</b><i>Caen</i></li>
+      <li><span class="num">0274</span><b>Électricité Marchand</b><i>Dijon</i></li>
+      <li><span class="num">0251</span><b>Ferblanterie Lenoir</b><i>Metz</i></li>
+      <li><span class="num">0233</span><b>Garage des Halles</b><i>Tours</i></li>
+    </ul>
+  </div>
+</section>
+
+<!-- (b0) plein cadre : visuel qui se révèle au défilement, carte posée dessus -->
+<section class="plein" aria-labelledby="t-plein">
+  <figure class="visuel visuel--reveal plein__fond">
+    <img src="img/ac-menuiserie.svg" alt="Illustration en deux encres d'un atelier de menuiserie : établi avec étau, panneau d'outils, scie à ruban, planches empilées, enseigne Atelier Morel." width="1200" height="700">
+  </figure>
+  <div class="conteneur plein__cadre">
+    <div class="plein__carte">
+      <p class="kicker">Un réseau, des métiers</p>
+      <h2 id="t-plein">Du bois, du pain, de l'encre.</h2>
+      <p>PME-Online met en relation des professionnels : trouvez un fournisseur, répondez à un appel d'offres, posez votre question au forum. Gratuit pour démarrer.</p>
+      <a class="lien-fleche" href="reseau.html">Découvrir le réseau</a>
+    </div>
+    <p class="plein__legende petit">Illustration de l'atelier Morel, Lyon (entreprise fictive).</p>
+  </div>
+</section>
+
+<!-- (b) le chiffre qui change au défilement -->
+<section class="chiffre sur-nuit" aria-labelledby="t-chiffre">
+  <div class="chiffre__haut">
+    <div class="chiffre__scene">
+      <div class="conteneur chiffre__cadre">
+        <p class="kicker kicker--jaune">Le registre en quatre chiffres</p>
+        <h2 id="t-chiffre" class="sr-only">Le registre en quatre chiffres</h2>
+        <div class="chiffre__pile">
+          <div class="chiffre__pas" style="--k:1"><span class="chiffre__n">1 284</span><p>entreprises inscrites au registre, chacune sur sa ligne numérotée.</p></div>
+          <div class="chiffre__pas" style="--k:2"><span class="chiffre__n">48 h</span><p>de délai moyen entre la demande et la décision de contrôle.</p></div>
+          <div class="chiffre__pas" style="--k:3"><span class="chiffre__n">2</span><p>contrôles avant le sceau : l'existence légale et le mandat du signataire.</p></div>
+          <div class="chiffre__pas" style="--k:4"><span class="chiffre__n">0410</span><p>la ligne de l'Atelier Morel, scellée le 14/11/2026. La prochaine peut être la vôtre.</p></div>
+        </div>
+        <p class="petit chiffre__note">Chiffres fictifs, présentés pour la démonstration.</p>
+      </div>
+      <span class="chiffre__barre" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<!-- (b2) chapitres : défilement horizontal avec accroche -->
+<section class="chap" aria-labelledby="t-chap">
+  <div class="conteneur chap__tete">
+    <div>
+      <p class="kicker">Ce que vous y faites</p>
+      <h2 id="t-chap">Cinq gestes, cinq métiers.</h2>
+    </div>
+    <div class="chap__commandes" aria-label="Faire défiler les chapitres">
+      <button class="btn btn--secondaire btn--petit" type="button" data-chap="-1">Précédent</button>
+      <button class="btn btn--petit" type="button" data-chap="1">Suivant</button>
+    </div>
+  </div>
+  <div class="chap__piste" role="region" aria-label="Chapitres, défilement horizontal" tabindex="0">
+    <article class="chap__item">
+      <figure class="visuel"><img src="img/ac-brasserie.svg" alt="Illustration en deux encres d'une brasserie : trois cuves de fermentation, comptoir avec cinq tireuses, fûts empilés, enseigne Brasserie du Quai." width="1200" height="700" loading="lazy"></figure>
+      <div class="chap__texte"><span class="chap__n" aria-hidden="true">01</span><h3>L'annuaire, gratuit</h3><p>Votre entreprise obtient sa ligne au registre, sans frais. Les professionnels vous trouvent par métier et par ville.</p><a class="lien-fleche" href="annuaire.html">Parcourir l'annuaire</a></div>
+    </article>
+    <article class="chap__item">
+      <figure class="visuel"><img src="img/ac-imprimerie.svg" alt="Illustration en deux encres d'une imprimerie : presse offset à quatre rouleaux, casse typographique, piles de papier, feuilles qui sèchent sur une corde." width="1200" height="700" loading="lazy"></figure>
+      <div class="chap__texte"><span class="chap__n" aria-hidden="true">02</span><h3>Les devis</h3><p>Décrivez votre besoin une fois, recevez plusieurs devis comparables, dans l'esprit des sites de devis que vous connaissez.</p><a class="lien-fleche" href="devis.html">Demander un devis</a></div>
+    </article>
+    <article class="chap__item">
+      <figure class="visuel"><img src="img/ac-entrepot.svg" alt="Illustration en deux encres d'un entrepôt et d'un camion : rayonnages de palettes, quai 3, camion Transports Vasseur au quai." width="1200" height="700" loading="lazy"></figure>
+      <div class="chap__texte"><span class="chap__n" aria-hidden="true">03</span><h3>Les appels d'offres</h3><p>Publiez un besoin, fixez une clôture, comparez les réponses. Les profils LNDW reçoivent vos offres en priorité.</p><a class="lien-fleche" href="appels-d-offres.html">Voir les appels d'offres</a></div>
+    </article>
+    <article class="chap__item">
+      <figure class="visuel"><img src="img/ac-boulangerie.svg" alt="Illustration en deux encres d'une devanture de boulangerie : auvent rayé, vitrine de baguettes et de boules, porte, balance, enseigne Boulangerie Pâtisserie." width="1200" height="700" loading="lazy"></figure>
+      <div class="chap__texte"><span class="chap__n" aria-hidden="true">04</span><h3>La prospection</h3><p>Écrivez aux entreprises de votre ville et de votre secteur, depuis un profil qui montre qui vous êtes.</p><a class="lien-fleche" href="reseau.html">Ouvrir le réseau</a></div>
+    </article>
+    <article class="chap__item">
+      <figure class="visuel"><img src="img/ac-bureau-etudes.svg" alt="Illustration en deux encres d'un bureau d'études : table à dessin inclinée, plan d'élévation, compas, maquette, tube à plans, lampe articulée." width="1200" height="700" loading="lazy"></figure>
+      <div class="chap__texte"><span class="chap__n" aria-hidden="true">05</span><h3>Le badge bleu</h3><p>Une vérification par API publique contrôle l'existence de l'entreprise. Le badge bleu n'est posé qu'ensuite.</p><a class="lien-fleche" href="verification.html">Faire vérifier mon entreprise</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- (c) comment le sceau est posé : trois temps -->
+<section class="pose section classeur" aria-labelledby="t-pose">
+  <div class="conteneur">
+    <p class="kicker">Avant la pose</p>
+    <h2 id="t-pose" class="pose__titre">Le sceau se pose en trois temps</h2>
+    <div class="pose__scene">
+      <span class="pose__filet" aria-hidden="true"></span>
+      <ol class="pose__temps">
+        <li class="pose__temps-1">
+          <svg viewBox="0 0 240 180" aria-hidden="true">
+            <rect x="48" y="22" width="124" height="150" fill="#FBFAF6" stroke="#17213D" stroke-width="2"/>
+            <rect x="48" y="22" width="124" height="26" fill="#B9D8F2" stroke="#17213D" stroke-width="2"/>
+            <text x="58" y="40" font-family="IBM Plex Mono, Consolas, monospace" font-size="11" fill="#17213D">EXTRAIT</text>
+            <path d="M60 66h86M60 80h100M60 94h70M60 108h92" stroke="#17213D" stroke-width="1.5" fill="none"/>
+            <text x="60" y="132" font-family="IBM Plex Mono, Consolas, monospace" font-size="12" fill="#17213D">123 456 789</text>
+            <circle cx="176" cy="112" r="30" fill="#D6D373" fill-opacity=".55" stroke="#17213D" stroke-width="3"/>
+            <path d="M198 134l26 26" stroke="#17213D" stroke-width="7" stroke-linecap="square"/>
+            <path d="M163 112l9 9 16-19" fill="none" stroke="#3B4C9E" stroke-width="4"/>
+          </svg>
+          <span class="pose__n">Temps 1</span>
+          <h3>L'existence</h3>
+          <p>Le numéro SIREN est confronté aux registres officiels : l'entreprise est inscrite, active, à l'adresse déclarée.</p>
+        </li>
+        <li class="pose__temps-2">
+          <svg viewBox="0 0 240 180" aria-hidden="true">
+            <rect x="34" y="22" width="150" height="150" fill="#FBFAF6" stroke="#17213D" stroke-width="2"/>
+            <path d="M48 48h100M48 62h120M48 76h84" stroke="#17213D" stroke-width="1.5" fill="none"/>
+            <path d="M48 140c14-30 22-30 28-8s14 12 24-8 14 4 24-2 10-8 20-4" fill="none" stroke="#7A1F5C" stroke-width="3" stroke-linecap="round"/>
+            <path d="M48 152h124" stroke="#17213D" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <polygon points="196,60 212,66 150,132 140,134 142,122" fill="#D6D373" stroke="#17213D" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M142 122l8 12" stroke="#17213D" stroke-width="2"/>
+          </svg>
+          <span class="pose__n">Temps 2</span>
+          <h3>Le mandat</h3>
+          <p>La personne qui gère le compte prouve qu'elle peut engager l'entreprise. Une signature, une pièce, une décision.</p>
+        </li>
+        <li class="pose__temps-3">
+          <svg viewBox="0 0 240 180" aria-hidden="true">
+            <rect x="24" y="52" width="150" height="120" fill="#FBFAF6" stroke="#17213D" stroke-width="2"/>
+            <path d="M38 118h90M38 132h60M38 146h80" stroke="#17213D" stroke-width="1.5" fill="none"/>
+            <g fill="none" stroke="#3B4C9E"><circle cx="150" cy="116" r="40" stroke-width="4" stroke-dasharray="3 2"/><circle cx="150" cy="116" r="33" stroke-width="2"/><path d="M134 116l12 12 22-26" stroke-width="6"/></g>
+            <rect x="130" y="20" width="40" height="14" fill="#17213D"/>
+            <rect x="143" y="34" width="14" height="30" fill="#17213D"/>
+            <rect x="126" y="64" width="48" height="8" fill="#7A1F5C"/>
+          </svg>
+          <span class="pose__n">Temps 3</span>
+          <h3>Le sceau</h3>
+          <p>Seulement alors, le sceau bleu est posé sur la ligne, daté. Il est retiré si l'une des deux conditions cesse d'être vraie.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- réseau : maquette du fil d'activité -->
+<section class="rs sur-bleu" aria-labelledby="t-rs">
+  <div class="conteneur rs__grille">
+    <div class="rs__texte">
+      <p class="kicker kicker--jaune">Le réseau</p>
+      <h2 id="t-rs">Un fil, comme vos réseaux habituels.</h2>
+      <p>Publiez, répondez, réagissez. Chaque message affiche l'entreprise qui parle, et le badge bleu quand elle a été contrôlée. Simple sur ordinateur, simple sur mobile.</p>
+      <a class="btn btn--jaune" href="inscription.html">Rejoindre gratuitement</a>
+      <p class="petit rs__note">Maquette du fil. Entreprises et messages fictifs.</p>
+    </div>
+    <div class="rs__fil" aria-label="Maquette du fil d'activité">
+      <article class="post">
+        <header class="post__tete"><span class="post__av" aria-hidden="true">AM</span><div><b>Atelier Morel</b><span class="badge-verifie">Vérifiée</span></div><time class="post__t" datetime="2026-12-22T09:10">il y a 2 h</time></header>
+        <p>Nous cherchons un fournisseur de chants ABS pour 180 m² d'agencement. Livraison en janvier à Lyon, devis sous une semaine.</p>
+        <p class="post__tag num">AO-0016 · clôture 09/01/2027</p>
+        <footer class="post__rx"><span>Utile <b class="chiffre">24</b></span><span>Commentaires <b class="chiffre">6</b></span><span>Partager</span></footer>
+      </article>
+      <article class="post post--decale">
+        <header class="post__tete"><span class="post__av post__av--b" aria-hidden="true">BA</span><div><b>Bureau d'études Aubrac</b><span class="badge-verifie">Vérifiée</span></div><time class="post__t" datetime="2026-12-21T17:40">hier</time></header>
+        <p>Plans de la salle commune livrés. Merci aux deux artisans qui ont répondu en moins de 48 h.</p>
+        <figure class="visuel post__img"><img src="img/ac-bureau-etudes.svg" alt="Planche de plans et table à dessin du bureau d'études Aubrac, illustration en deux encres." width="1200" height="700" loading="lazy"></figure>
+        <footer class="post__rx"><span>Utile <b class="chiffre">41</b></span><span>Commentaires <b class="chiffre">3</b></span><span>Partager</span></footer>
+      </article>
+      <article class="post">
+        <header class="post__tete"><span class="post__av post__av--p" aria-hidden="true">BQ</span><div><b>Brasserie du Quai</b><span class="statut statut--attente">En attente de contrôle</span></div><time class="post__t" datetime="2026-12-20T11:00">samedi</time></header>
+        <p>Quelqu'un utilise déjà une plateforme de facturation électronique en restauration ? Retours bienvenus.</p>
+        <footer class="post__rx"><span>Utile <b class="chiffre">9</b></span><span>Commentaires <b class="chiffre">14</b></span><span>Partager</span></footer>
+      </article>
+      <aside class="notif" aria-label="Notification de démonstration"><span class="notif__pt" aria-hidden="true"></span><p><b>Transports Vasseur</b> a répondu à AO-0014.</p></aside>
+    </div>
+  </div>
+</section>
+
+<!-- Entreprises vérifiées : fiche posée de travers à côté du registre -->
+<section class="verif section section--feuille" aria-labelledby="t-verif">
+  <div class="conteneur verif__grille">
+    <div class="verif__tete">
+      <p class="kicker">Au registre</p>
+      <h2 id="t-verif">Des entreprises contrôlées, une ligne chacune</h2>
+      <p class="petit discret">Entreprises et SIREN fictifs, présentés pour la démonstration.</p>
+    </div>
+    <article class="entreprise verif__une rot-1" data-reveal>
+      <div class="entreprise__tete"><span class="num">N° 0410</span><span class="badge-verifie">Vérifiée</span></div>
+      <h3 class="entreprise__nom"><a href="entreprise.html">Atelier Morel SARL</a></h3>
+      <p class="entreprise__activite">Menuiserie sur mesure et agencement de locaux professionnels, atelier de neuf personnes à Lyon.</p>
+      <dl class="fiche"><div><dt>SIREN</dt><dd>123 456 789 (fictif)</dd></div><div><dt>Siège</dt><dd class="texte">Lyon (69)</dd></div><div><dt>Effectif</dt><dd class="texte">10 à 19</dd></div><div><dt>Inscrite depuis</dt><dd>03/2026</dd></div></dl>
+      <div class="entreprise__controle"><img src="img/sceau-mini.svg" alt="" width="40" height="40"><span>Existence et mandat contrôlés le 14/11/2026</span></div>
+      <div class="entreprise__pied"><a class="btn btn--petit" href="devis.html">Demander un devis</a><a class="btn btn--secondaire btn--petit" href="entreprise.html">Voir la fiche</a></div>
+    </article>
+    <ol class="registre verif__liste" data-reveal style="--i:1">
+      <li class="ligne"><span class="ligne__n">0409</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Brasserie du Quai SAS</a><span class="ligne__meta">Restauration · Nantes (44)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+      <li class="ligne"><span class="ligne__n">0388</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Numérique Garonne SAS</a><span class="ligne__meta">Maintenance informatique · Toulouse (31)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+      <li class="ligne"><span class="ligne__n">0361</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Imprimerie des Deux Rives</a><span class="ligne__meta">Impression, signalétique · Strasbourg (67)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+      <li class="ligne"><span class="ligne__n">0342</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Transports Vasseur &amp; Fils</a><span class="ligne__meta">Transport routier · Amiens (80)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+      <li class="ligne"><span class="ligne__n">0317</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Bureau d'études Aubrac</a><span class="ligne__meta">Ingénierie du bâtiment · Clermont-Ferrand (63)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- (d) appels d'offres : fiches de classeur à onglets décalés -->
+<section class="ao section section--ciel classeur" aria-labelledby="t-ao">
+  <figure class="visuel ao__bandeau" aria-hidden="false">
+    <img src="img/ac-entrepot.svg" alt="Illustration en deux encres d'un quai de chargement : rayonnages de palettes à gauche, camion Transports Vasseur à droite." width="1200" height="700" loading="lazy">
+  </figure>
+  <div class="conteneur ao__grille">
+    <div class="ao__intro">
+      <p class="kicker">Opportunités</p>
+      <h2 id="t-ao">Appels d'offres récents</h2>
+      <p class="ao__chapo">Des demandes publiées par des PME, avec une date de clôture et un nombre de réponses déjà reçues. Les profils LNDW les reçoivent en priorité.</p>
+      <a class="lien-fleche" href="appels-d-offres.html">Tous les appels d'offres</a>
+    </div>
+    <ul class="ao__classeur">
+      <li class="ao-fiche" style="--dec:0%;--rot:-.8deg">
+        <span class="ao-fiche__onglet num">AO-0017</span>
+        <h3><a href="appel-d-offres.html">Maintenance du parc informatique, 25 postes</a></h3>
+        <p class="ao-fiche__meta">Services numériques · Île-de-France</p>
+        <p class="ao-fiche__pied"><span class="num">clôture 15/01/2027</span><span class="statut statut--verifie">Ouvert</span></p>
+      </li>
+      <li class="ao-fiche" style="--dec:22%;--rot:.6deg">
+        <span class="ao-fiche__onglet num">AO-0016</span>
+        <h3><a href="appel-d-offres.html">Agencement de bureaux sur 180 m²</a></h3>
+        <p class="ao-fiche__meta">Bâtiment · Auvergne-Rhône-Alpes</p>
+        <p class="ao-fiche__pied"><span class="num">clôture 09/01/2027</span><span class="statut statut--verifie">Ouvert</span></p>
+      </li>
+      <li class="ao-fiche" style="--dec:44%;--rot:-.4deg">
+        <span class="ao-fiche__onglet num">AO-0014</span>
+        <h3><a href="appel-d-offres.html">Transport de palettes, deux tournées par semaine</a></h3>
+        <p class="ao-fiche__meta">Logistique · Hauts-de-France</p>
+        <p class="ao-fiche__pied"><span class="num">clôture 05/01/2027</span><span class="statut statut--attente">Clôture proche</span></p>
+      </li>
+      <li class="ao-fiche ao-fiche--clos" style="--dec:66%;--rot:.9deg">
+        <span class="ao-fiche__onglet num">AO-0011</span>
+        <h3><a href="appel-d-offres.html">Impression de 2 000 catalogues</a></h3>
+        <p class="ao-fiche__meta">Impression · Grand Est</p>
+        <p class="ao-fiche__pied"><span class="num">clos le 18/12/2026</span><span class="statut statut--refuse">Clos</span></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- forum : fil daté, grosses dates -->
+<section class="forum section" aria-labelledby="t-forum">
+  <div class="conteneur">
+    <div class="forum__tete">
+      <h2 id="t-forum">Le fil du forum</h2>
+      <p class="forum__citation">Les réponses viennent de dirigeants et d'équipes dont le profil est rattaché à une entreprise du registre.</p>
+    </div>
+    <ol class="fil">
+      <li><time class="fil__date" datetime="2026-12-21"><b>21</b><span>déc. 2026</span></time><div><a href="sujet.html">Facturation électronique : quelle plateforme choisir avant 2027 ?</a><span class="petit discret">Gestion · 14 réponses · dernier message il y a 2 heures</span></div></li>
+      <li><time class="fil__date" datetime="2026-12-20"><b>20</b><span>déc. 2026</span></time><div><a href="sujet.html">Comment calculer un tarif horaire de sous-traitance ?</a><span class="petit discret">Artisanat · 9 réponses · dernier message hier</span></div></li>
+      <li><time class="fil__date" datetime="2026-12-19"><b>19</b><span>déc. 2026</span></time><div><a href="sujet.html">Retour d'expérience sur le recrutement d'un premier alternant</a><span class="petit discret">Ressources humaines · 22 réponses · dernier message hier</span></div></li>
+      <li><time class="fil__date" datetime="2026-12-17"><b>17</b><span>déc. 2026</span></time><div><a href="sujet.html">Assurance décennale : les points à relire dans le contrat</a><span class="petit discret">Bâtiment · 6 réponses · dernier message le 18/12</span></div></li>
+    </ol>
+    <a class="btn btn--secondaire forum__bouton" href="forum.html">Ouvrir le forum</a>
+  </div>
+</section>
+
+<!-- guide : trois rangs, grands chiffres -->
+<section class="guide-x sur-nuit" aria-labelledby="t-guide">
+  <figure class="visuel visuel--photo guide-x__visuel">
+    <!-- Emplacement photo : remplacer img/ac-bureau-etudes.svg par une photo ; le duotone bleu s'applique tout seul. -->
+    <img src="img/ac-bureau-etudes.svg" alt="Illustration d'un bureau d'études : table à dessin, plans, compas et maquette, traitée en duotone bleu." width="1200" height="700" loading="lazy">
+  </figure>
+  <div class="conteneur guide-x__corps">
+    <p class="kicker kicker--jaune">Ressources et académie</p>
+    <h2 id="t-guide">Guide PME</h2>
+    <ol class="guide-x__liste">
+      <li data-reveal>
+        <span class="guide-x__n" aria-hidden="true">1</span>
+        <div><h3><a href="guide.html">Lire un devis sans se tromper</a></h3><p>Les mentions obligatoires, les conditions de paiement et les pièges de la rédaction, point par point.</p></div>
+        <span class="petit discret chiffre">8 min</span>
+      </li>
+      <li data-reveal style="--i:1">
+        <span class="guide-x__n" aria-hidden="true">2</span>
+        <div><h3><a href="guide.html">Vérifier un fournisseur avant de signer</a></h3><p>Existence légale, mandat du signataire, assurances : ce que le sceau couvre et ce qu'il laisse à votre jugement.</p></div>
+        <span class="petit discret chiffre">6 min</span>
+      </li>
+      <li data-reveal style="--i:2">
+        <span class="guide-x__n" aria-hidden="true">3</span>
+        <div><h3><a href="guide.html">Rédiger un appel d'offres efficace</a></h3><p>Cadrer le besoin, fixer une date de clôture réaliste et comparer les réponses sur des critères écrits.</p></div>
+        <span class="petit discret chiffre">10 min</span>
+      </li>
+    </ol>
+    <a class="lien-fleche" href="guide.html">Tout le guide et l'académie</a>
+  </div>
+</section>
+
+</main>
+
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Gratuit. Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="inscription.html">Créer un compte</a><a class="btn btn--clair" href="verification.html">Comment ça marche</a></div>
+    <figure class="visuel visuel--photo bandeau-appel__visuel">
+      <img src="img/ac-boulangerie.svg" alt="Illustration d'une devanture de boulangerie, traitée en duotone bleu." width="1200" height="700" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p class="pied__mot">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Faire vérifier mon entreprise</a></li></ul></div>
+      <div><h2>Compte</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+
+<script src="js/base.js"></script>
+<script src="js/lot-a.js"></script>
+<script src="js/accueil.js"></script>
+</body>
+</html>

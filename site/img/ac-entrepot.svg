@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+<title>Entrepôt et camion : quai de chargement, rayonnages de palettes, chariot élévateur, camion au quai</title>
+<defs>
+<pattern id="db" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.6" fill="#3B4C9E"/></pattern>
+<pattern id="dn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.3" fill="#17213D"/></pattern>
+<pattern id="hn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 3h6" stroke="#17213D" stroke-width="1.3"/></pattern>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="11"/><feColorMatrix values="0 0 0 0 .957 0 0 0 0 .949 0 0 0 0 .925 0 0 0 -3.2 1.62"/></filter>
+</defs>
+<rect width="1200" height="700" fill="#F4F2EC"/>
+<g transform="translate(4 4)" style="mix-blend-mode:multiply" fill="#3B4C9E">
+ <rect width="1200" height="600" fill="url(#db)"/>
+ <rect y="600" width="1200" height="100"/>
+ <!-- caisse du camion -->
+ <rect x="560" y="210" width="480" height="330"/>
+ <path d="M1040 320h80l50 80v140h-130z"/>
+ <rect x="30" y="80" width="470" height="30"/>
+ <rect x="70" y="140" width="130" height="62" fill="#F4F2EC"/><rect x="230" y="150" width="130" height="52" fill="#F4F2EC"/>
+</g>
+<g fill="#17213D" stroke="#17213D" stroke-linejoin="round" stroke-linecap="round">
+ <!-- bardage et bandeau du bâtiment -->
+ <path d="M0 40h1200" stroke-width="6"/>
+ <g stroke-width="2" opacity=".5"><path d="M60 0v40M120 0v40M180 0v40M240 0v40M300 0v40M360 0v40M420 0v40M480 0v40M540 0v40M600 0v40M660 0v40M720 0v40M780 0v40M840 0v40M900 0v40M960 0v40M1020 0v40M1080 0v40M1140 0v40"/></g>
+ <!-- rayonnage à gauche -->
+ <g stroke-width="8" fill="none"><path d="M40 120v480M250 120v480M460 120v480"/><path d="M40 214h420M40 322h420M40 430h420M40 538h420" stroke-width="10"/></g>
+ <g fill="#F4F2EC" stroke-width="4">
+  <rect x="58" y="142" width="86" height="68"/><rect x="154" y="152" width="86" height="58"/><rect x="268" y="150" width="80" height="60"/><rect x="358" y="140" width="90" height="70"/>
+  <rect x="58" y="252" width="100" height="66"/><rect x="170" y="262" width="70" height="56"/><rect x="268" y="244" width="90" height="74"/><rect x="370" y="258" width="78" height="60"/>
+  <rect x="62" y="360" width="76" height="66"/><rect x="148" y="352" width="92" height="74"/><rect x="268" y="364" width="170" height="62"/>
+  <rect x="58" y="470" width="90" height="64"/><rect x="160" y="466" width="80" height="68"/><rect x="268" y="474" width="84" height="60"/><rect x="364" y="468" width="84" height="66"/>
+ </g>
+ <g stroke-width="3" fill="none"><path d="M58 176h86M154 180h86M268 178h80M358 176h90M58 286h100M268 280h90M62 394h76M148 390h92M268 395h170M58 502h90M160 500h80M268 504h84M364 500h84"/></g>
+ <g fill="url(#dn)" stroke="none"><rect x="64" y="188" width="30" height="16"/><rect x="274" y="224" width="0" height="0"/><rect x="154" y="290" width="0" height="0"/></g>
+ <g stroke-width="2.5" fill="none"><path d="M70 160h24M164 166h30M278 166h24M368 160h30M70 270h30M276 262h36M280 380h50M70 484h28M170 482h30"/></g>
+ <!-- étiquettes de rayon -->
+ <g fill="#F4F2EC" stroke-width="3"><rect x="40" y="228" width="40" height="14"/><rect x="250" y="228" width="40" height="14"/><rect x="460" y="228" width="40" height="14" opacity="0"/></g>
+ <text x="60" y="239" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="9" stroke="none">A-12</text><text x="270" y="239" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="9" stroke="none">B-07</text>
+ <!-- panneau de quai -->
+ <rect x="30" y="76" width="470" height="38" fill="none" stroke-width="5"/>
+ <text x="265" y="104" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-weight="600" font-size="24" stroke="none">QUAI 3 · EXPÉDITION</text>
+ <!-- chariot élévateur -->
+ <g transform="translate(40 0)">
+ <rect x="500" y="520" width="20" height="80" stroke-width="3"/><path d="M500 560h-14v14h60v-14z" stroke-width="3"/>
+ <path d="M524 600h-30" stroke-width="4" fill="none"/>
+ </g>
+ <!-- sol et marquage -->
+ <path d="M0 600h1200" stroke-width="6"/>
+ <path d="M0 650h130M170 650h130M340 650h130M510 650h130M680 650h130M850 650h130M1020 650h130" stroke="#F4F2EC" stroke-width="10" fill="none"/>
+ <!-- palette devant -->
+ <g fill="#F4F2EC" stroke-width="4"><rect x="480" y="540" width="70" height="54"/><rect x="480" y="582" width="70" height="12" fill="url(#hn)"/></g>
+ <!-- camion : porte arrière ouverte vers la gauche, caisse -->
+ <rect x="556" y="206" width="484" height="336" fill="#F4F2EC" stroke-width="8"/>
+ <g stroke-width="3" opacity=".6"><path d="M590 206v336M640 206v336M690 206v336M740 206v336M790 206v336M840 206v336M890 206v336M940 206v336M990 206v336" fill="none"/></g>
+ <rect x="586" y="236" width="424" height="90" fill="#17213D" stroke="none"/>
+ <text x="798" y="298" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="700" font-size="54" fill="#F4F2EC" stroke="none">TRANSPORTS VASSEUR</text>
+ <text x="798" y="364" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="20" stroke="none">&amp; Fils · Amiens · depuis 1974</text>
+ <rect x="586" y="400" width="424" height="14" fill="url(#hn)" stroke="none"/>
+ <path d="M556 520h484v22H556z" stroke-width="4"/>
+ <!-- cabine -->
+ <path d="M1040 318h86l54 84v144h-140z" fill="#F4F2EC" stroke-width="8"/>
+ <path d="M1062 340h52l36 58h-88z" fill="#B9D8F2" stroke-width="5"/>
+ <path d="M1062 340h52l36 58h-88z" fill="url(#dn)" stroke="none" opacity=".4"/>
+ <path d="M1150 452h30M1060 452h30" stroke-width="4"/><rect x="1166" y="496" width="24" height="26" fill="#F4F2EC" stroke-width="3"/>
+ <rect x="1030" y="520" width="170" height="24" stroke-width="4"/>
+ <!-- roues -->
+ <g stroke-width="8" fill="#F4F2EC"><circle cx="700" cy="580" r="52"/><circle cx="880" cy="580" r="52"/><circle cx="1118" cy="580" r="52"/></g>
+ <g stroke="none"><circle cx="700" cy="580" r="30"/><circle cx="880" cy="580" r="30"/><circle cx="1118" cy="580" r="30"/></g>
+ <g stroke-width="2" stroke="#F4F2EC"><path d="M700 560v40M680 580h40M880 560v40M860 580h40M1118 560v40M1098 580h40" fill="none"/></g>
+ <!-- plaque -->
+ <rect x="566" y="520" width="0" height="0"/>
+</g>
+<!-- zone calme pour texte : x 520 à 1200, y 0 à 190 -->
+<rect width="1200" height="700" filter="url(#gr)" opacity=".9"/>
+</svg>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réseau · PME-Online</title>
+<meta name="description" content="Le fil d'activité des entreprises que vous suivez, des connexions suggérées et la publication d'une actualité. Données de démonstration.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/reseau.css">
+<link rel="stylesheet" href="css/p2.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html">Annuaire</a><a href="reseau.html" aria-current="page">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Opportunités</a><a href="guide.html">Ressources</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="r-tete">
+  <div class="conteneur r-tete__grille">
+    <div>
+      <p class="petit discret r-fil"><a href="index.html">Accueil</a> / Réseau</p>
+      <h1>Le réseau</h1>
+    </div>
+    <p class="r-tete__lede">Les nouvelles des entreprises que vous suivez, rangées dans l'ordre du registre. Aperçu de démonstration, sans compte réel.</p>
+  </div>
+</section>
+
+<div class="conteneur r-grille">
+
+  <div class="r-fil-col">
+
+    <section class="r-publier" id="publier" aria-labelledby="t-publier">
+      <h2 id="t-publier">Publier une actualité</h2>
+      <form id="r-form" data-simule="publication" novalidate>
+        <div class="champ"><label for="r-texte">Votre message</label><textarea id="r-texte" name="texte" rows="4" maxlength="500" aria-describedby="r-aide r-erreur"></textarea>
+          <p class="aide" id="r-aide"><span class="num" id="r-compte">500</span> caractères restants. Pas de coordonnées personnelles.</p>
+          <p class="erreur" id="r-erreur" hidden></p></div>
+        <div class="rangee r-publier__actions"><button class="btn" type="submit">Publier</button><span class="petit discret">Démonstration : le message reste sur cette page et disparaît à l'actualisation.</span></div>
+      </form>
+    </section>
+
+    <div class="r-filtres" role="group" aria-label="Filtrer le fil">
+      <button type="button" class="r-filtre" data-filtre="tout" aria-pressed="true">Tout</button>
+      <button type="button" class="r-filtre" data-filtre="suivi" aria-pressed="false">Entreprises suivies</button>
+      <button type="button" class="r-filtre" data-filtre="ao" aria-pressed="false">Appels d'offres</button>
+    </div>
+
+    <h2 class="sr-only">Fil d'activité</h2>
+    <ol class="r-fil-liste" id="r-fil">
+      <li class="r-item" data-type="ao" data-reveal>
+        <div class="r-item__marge"><span class="num">0416</span></div>
+        <article>
+          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Atelier Morel SARL</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-21">21/12/2026</time></header>
+          <p>Nous publions un appel d'offres pour l'agencement de 180 m² de bureaux à Villeurbanne. Visite du site possible jusqu'au 05/01/2027.</p>
+          <p class="r-item__lien"><a class="lien-fleche" href="appel-d-offres.html">Lire l'appel d'offres AO-0016</a></p>
+          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="7"><span>Utile</span> <span class="num">7</span></button><a href="reseau.html#message">Répondre</a></div>
+        </article>
+      </li>
+      <li class="r-item" data-type="suivi" data-reveal style="--i:1">
+        <div class="r-item__marge"><span class="num">0388</span></div>
+        <article>
+          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Numérique Garonne SAS</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-20">20/12/2026</time></header>
+          <p>Fermeture annuelle du 24/12/2026 au 02/01/2027. Les demandes de maintenance urgentes restent traitées par l'astreinte.</p>
+          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="3"><span>Utile</span> <span class="num">3</span></button><a href="reseau.html#message">Répondre</a></div>
+        </article>
+      </li>
+      <li class="r-item" data-type="suivi" data-reveal style="--i:2">
+        <div class="r-item__marge"><span class="num">0361</span></div>
+        <article>
+          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Imprimerie des Deux Rives</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-18">18/12/2026</time></header>
+          <p>Nouvelle presse numérique installée en novembre : les petites séries de moins de 500 exemplaires sont désormais livrées sous cinq jours ouvrés.</p>
+          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="12"><span>Utile</span> <span class="num">12</span></button><a href="reseau.html#message">Répondre</a></div>
+        </article>
+      </li>
+      <li class="r-item" data-type="ao" data-reveal style="--i:3">
+        <div class="r-item__marge"><span class="num">0342</span></div>
+        <article>
+          <header class="r-item__tete"><a class="r-auteur" href="entreprise.html">Transports Vasseur &amp; Fils</a><span class="badge-verifie">Vérifiée</span><time class="num" datetime="2026-12-17">17/12/2026</time></header>
+          <p>Recherche d'un prestataire pour deux tournées hebdomadaires de palettes entre Amiens et Lille, à compter du 15/01/2027.</p>
+          <p class="r-item__lien"><a class="lien-fleche" href="appel-d-offres.html">Lire l'appel d'offres AO-0014</a></p>
+          <div class="r-item__actions"><button class="r-util" type="button" aria-pressed="false" data-n="4"><span>Utile</span> <span class="num">4</span></button><a href="reseau.html#message">Répondre</a></div>
+        </article>
+      </li>
+    </ol>
+    <p class="r-vide" id="r-vide" hidden>Aucune actualité dans cette catégorie pour le moment.</p>
+  </div>
+
+  <aside class="r-lateral" aria-label="Connexions et messages">
+    <section aria-labelledby="t-sugg">
+      <div class="titre-section"><h2 id="t-sugg">Connexions suggérées</h2></div>
+      <ol class="registre r-sugg">
+        <li class="ligne ligne--haute"><span class="ligne__n">0317</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Bureau d'études Aubrac</a><span class="ligne__meta">Ingénierie du bâtiment · 63</span></div><span class="ligne__etat"><button class="btn btn--secondaire btn--petit r-conn" type="button" aria-pressed="false" data-nom="Bureau d'études Aubrac">Se connecter</button></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">0251</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Logistique Tardy</a><span class="ligne__meta">Entreposage · 95</span></div><span class="ligne__etat"><button class="btn btn--secondaire btn--petit r-conn" type="button" aria-pressed="false" data-nom="Logistique Tardy">Se connecter</button></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">0409</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Brasserie du Quai SAS</a><span class="ligne__meta">Restauration · 44</span></div><span class="ligne__etat"><button class="btn btn--secondaire btn--petit r-conn" type="button" aria-pressed="false" data-nom="Brasserie du Quai SAS">Se connecter</button></span></li>
+      </ol>
+      <p class="petit discret r-conn-etat" id="r-conn-etat" role="status"></p>
+      <a class="lien-fleche" href="annuaire.html">Chercher d'autres entreprises</a>
+    </section>
+
+    <section class="r-message" id="message" aria-labelledby="t-message">
+      <h2 id="t-message">Écrire un message</h2>
+      <form data-simule="message" id="r-msg" novalidate>
+        <div class="champ"><label for="m-dest">Destinataire</label>
+          <select id="m-dest" name="dest"><option>Atelier Morel SARL</option><option>Numérique Garonne SAS</option><option>Imprimerie des Deux Rives</option></select></div>
+        <div class="champ"><label for="m-txt">Message</label><textarea id="m-txt" name="msg" rows="3" aria-describedby="m-erreur"></textarea><p class="erreur" id="m-erreur" hidden></p></div>
+        <button class="btn" type="submit">Envoyer</button>
+        <div class="message message--info" data-signe="i" id="m-ok" role="status" hidden><p><strong>Message simulé</strong>Rien n'a été envoyé : ceci est une démonstration.</p></div>
+      </form>
+    </section>
+  </aside>
+</div>
+</main>
+
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Gratuit. Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="inscription.html">Créer un compte</a><a class="btn btn--clair" href="verification.html">Comment ça marche</a></div>
+  </div>
+</section>
+
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p class="pied__mot">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Faire vérifier mon entreprise</a></li></ul></div>
+      <div><h2>Compte</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+
+<script src="js/base.js"></script>
+<script src="js/lot-a.js"></script>
+</body>
+</html>

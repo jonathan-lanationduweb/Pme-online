@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forum · PME-Online</title>
+<meta name="description" content="Le forum des dirigeants de PME : catégories, sujets récents. Écrire est réservé aux comptes vérifiés.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/forum.css">
+<link rel="stylesheet" href="css/p2.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html" aria-current="page">Forum</a><a href="appels-d-offres.html">Appels d'offres</a><a href="guide.html">Guide PME</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="b-tete">
+  <div class="conteneur b-tete__grille">
+    <div>
+      <h1>Le forum, entre dirigeants vérifiés</h1>
+      <p class="b-lede">Posez une question, partagez un retour d'expérience. Tout le monde peut lire ; seuls les comptes vérifiés peuvent écrire, pour que chaque voix ait un nom et une entreprise réels.</p>
+    </div>
+    <aside class="b-acces" aria-label="Votre accès au forum">
+      <p class="b-acces__t">Aperçu de démonstration</p>
+      <fieldset class="b-bascule">
+        <legend>Voir le forum comme</legend>
+        <label><input type="radio" name="compte" value="non" checked><span>Compte non vérifié</span></label>
+        <label><input type="radio" name="compte" value="oui"><span>Compte vérifié</span></label>
+      </fieldset>
+      <button class="btn" type="button" id="btn-nouveau" aria-controls="zone-nouveau">Nouveau sujet</button>
+    </aside>
+  </div>
+</section>
+
+<div class="conteneur">
+  <div id="zone-nouveau" class="b-zone" aria-live="polite">
+    <div class="message message--erreur" data-signe="!" id="acces-refuse" role="alert" hidden>
+      <p><strong>Accès refusé : ce compte n'est pas vérifié</strong>Pour publier un sujet ou répondre, l'existence de votre entreprise et votre mandat doivent être contrôlés. <a href="verification.html">Demander la vérification</a>.</p>
+    </div>
+    <form id="form-sujet" class="b-nouveau" hidden novalidate>
+      <h2>Nouveau sujet</h2>
+      <div class="b-duo">
+        <div class="champ"><label for="n-cat">Catégorie</label><select id="n-cat"><option>Gestion et trésorerie</option><option>Recrutement et RH</option><option>Numérique et outils</option><option>Commercial et marchés</option><option>Réglementation et obligations</option><option>Présentations</option></select></div>
+        <div class="champ"><label for="n-titre">Titre</label><input id="n-titre" type="text" maxlength="100"></div>
+      </div>
+      <div class="champ"><label for="n-msg">Votre message</label><textarea id="n-msg" rows="5"></textarea><p class="aide">Pas de données personnelles ni de pièces confidentielles. Les contenus sont modérables.</p></div>
+      <p class="erreur-b" id="n-err" role="alert" hidden></p>
+      <div class="rangee"><button class="btn" type="submit">Publier</button><span class="petit discret">Simulation : rien n'est publié.</span></div>
+    </form>
+    <div class="message message--info" data-signe="i" id="n-ok" role="status" hidden tabindex="-1"><p><strong>Sujet prêt, non publié</strong>Démonstration : en conditions réelles, il apparaîtrait en tête de sa catégorie.</p></div>
+  </div>
+</div>
+
+<section class="section b-forum">
+  <div class="conteneur b-forum__grille">
+
+    <div class="b-cats">
+      <div class="titre-section"><h2>Catégories</h2><span class="num">06</span></div>
+      <ol class="registre b-cats__liste">
+        <li class="ligne"><span class="ligne__n">C-01</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Gestion et trésorerie</a><span class="ligne__meta">Factures, délais de paiement, financement</span></div><span class="ligne__etat num">142</span></li>
+        <li class="ligne"><span class="ligne__n">C-02</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Recrutement et RH</a><span class="ligne__meta">Embaucher, former, fidéliser</span></div><span class="ligne__etat num">96</span></li>
+        <li class="ligne"><span class="ligne__n">C-03</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Numérique et outils</a><span class="ligne__meta">Logiciels, sécurité, site web</span></div><span class="ligne__etat num">118</span></li>
+        <li class="ligne"><span class="ligne__n">C-04</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Commercial et marchés</a><span class="ligne__meta">Devis, appels d'offres, prospection</span></div><span class="ligne__etat num">87</span></li>
+        <li class="ligne"><span class="ligne__n">C-05</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Réglementation et obligations</a><span class="ligne__meta">Retours d'expérience, sans valeur de conseil</span></div><span class="ligne__etat num">64</span></li>
+        <li class="ligne"><span class="ligne__n">C-06</span><div class="ligne__corps"><a class="ligne__nom" href="forum.html">Présentations</a><span class="ligne__meta">Dites qui vous êtes</span></div><span class="ligne__etat num">53</span></li>
+      </ol>
+      <p class="petit discret b-cats__n">Nombres de sujets : données fictives.</p>
+    </div>
+
+    <div class="b-recents">
+      <div class="titre-section"><h2>Sujets récents</h2><span class="num">22/12/2026</span></div>
+      <ol class="registre b-sujets">
+        <li class="ligne ligne--haute p2-epingle"><span class="ligne__n">S-2087</span><div class="ligne__corps"><span class="p2-pin">Sujet épinglé</span><a class="ligne__nom" href="sujet.html">Comment structurer un devis de maintenance informatique ?</a><span class="ligne__meta">Numérique et outils · par Claire Aubrac, Aubrac Services (fictif) · il y a 2 h <span class="badge-verifie">Vérifiée</span></span></div><span class="ligne__etat"><span class="b-rep num">7<small>réponses</small></span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">S-2086</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Délais de paiement : comment relancer sans abîmer la relation</a><span class="ligne__meta">Gestion et trésorerie · par Paul Garnier, Garnier &amp; Fils (fictif) · hier</span></div><span class="ligne__etat"><span class="b-rep num">12<small>réponses</small></span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">S-2084</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Apprenti en atelier : retour après un an</a><span class="ligne__meta">Recrutement et RH · par Nadia Tessier, Studio Tessier (fictif) · 20/12/2026</span></div><span class="ligne__etat"><span class="b-rep num">4<small>réponses</small></span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">S-2081</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Première réponse à un appel d'offres : par où commencer ?</a><span class="ligne__meta">Commercial et marchés · par Hugo Lacoste, Chais Lacoste (fictif) · 18/12/2026</span></div><span class="ligne__etat"><span class="b-rep num">9<small>réponses</small></span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">S-2079</span><div class="ligne__corps"><a class="ligne__nom" href="sujet.html">Sauvegarde des données : quelle routine pour six postes ?</a><span class="ligne__meta">Numérique et outils · par Samir Delcourt, Maison Delcourt (fictif) · 16/12/2026</span></div><span class="ligne__etat"><span class="b-rep num">5<small>réponses</small></span></span></li>
+      </ol>
+      <nav class="pagination b-pagi" aria-label="Pagination"><a href="forum.html" aria-current="page">1</a><a href="forum.html" aria-label="Page 2, démonstration">2</a><a href="forum.html" aria-label="Page 3, démonstration">3</a></nav>
+    </div>
+
+  </div>
+</section>
+
+</main>
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="verification.html">Demander la vérification</a><a class="btn btn--clair" href="guide.html">Comment ça marche</a></div>
+  </div>
+</section>
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
+      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+<script src="js/base.js"></script>
+<script src="js/lot-b.js"></script>
+</body>
+</html>

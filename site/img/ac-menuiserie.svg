@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+<title>Atelier de menuiserie : établi, panneau d'outils, scie à ruban, planches</title>
+<defs>
+<pattern id="db" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.6" fill="#3B4C9E"/></pattern>
+<pattern id="dn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.3" fill="#17213D"/></pattern>
+<pattern id="hn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 3h6" stroke="#17213D" stroke-width="1.3"/></pattern>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 .957 0 0 0 0 .949 0 0 0 0 .925 0 0 0 -3.2 1.62"/></filter>
+</defs>
+<rect width="1200" height="700" fill="#F4F2EC"/>
+<!-- calque bleu, décalé de 4 px (registre) -->
+<g transform="translate(4 3)" style="mix-blend-mode:multiply" fill="#3B4C9E">
+ <rect x="0" y="0" width="1200" height="520" fill="url(#db)"/>
+ <rect x="0" y="560" width="1200" height="140"/>
+ <rect x="92" y="82" width="288" height="236" fill="#F4F2EC"/>
+ <rect x="92" y="82" width="288" height="236" fill="url(#db)" opacity=".55"/>
+ <rect x="470" y="70" width="430" height="240" fill="#F4F2EC"/>
+ <rect x="470" y="70" width="430" height="240" fill="url(#db)" opacity=".35"/>
+ <rect x="930" y="96" width="220" height="86"/>
+ <rect x="890" y="300" width="230" height="250" fill="#F4F2EC"/><rect x="890" y="300" width="230" height="250" fill="url(#db)"/>
+ <path d="M110 560l1080 0v26H110z" fill="#17213D" opacity="0"/>
+ <g fill="none" stroke="#3B4C9E" stroke-width="6" stroke-linecap="round"><path d="M200 640c30-30 62 20 90-10s50 6 66-14"/><path d="M520 650c24-26 50 14 72-8s40 4 58-12"/><path d="M760 625c20-22 44 12 62-6"/></g>
+</g>
+<!-- calque nuit -->
+<g fill="#17213D" stroke="#17213D" stroke-linejoin="round">
+ <!-- fenêtre -->
+ <rect x="88" y="78" width="296" height="244" fill="none" stroke-width="9"/>
+ <path d="M236 78v244M88 200h296" stroke-width="7" fill="none"/>
+ <path d="M104 304L370 96M104 200L236 96" stroke-width="1.6" opacity=".5" fill="none"/>
+ <path d="M60 322h352v16H60z"/>
+ <!-- panneau d'outils -->
+ <rect x="466" y="66" width="438" height="248" fill="none" stroke-width="7"/>
+ <rect x="478" y="78" width="414" height="224" fill="url(#dn)" opacity=".25" stroke="none"/>
+ <!-- scie égoïne -->
+ <path d="M490 110h170l12 34H490z" fill="#F4F2EC" stroke-width="4"/><path d="M490 144l8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8 8-8 8 8" fill="none" stroke-width="2"/>
+ <path d="M660 110h40q16 6 14 24l-4 10h-50z" stroke-width="4"/><circle cx="688" cy="130" r="6" fill="#F4F2EC" stroke="none"/>
+ <!-- équerre -->
+ <path d="M500 170h12v100h70v12H500z" stroke-width="3"/><path d="M500 190h8M500 210h8M500 230h8M500 250h8M522 270v6M542 270v6M562 270v6" stroke="#F4F2EC" stroke-width="2"/>
+ <!-- ciseaux à bois -->
+ <g stroke-width="2"><rect x="610" y="170" width="12" height="60" fill="#F4F2EC"/><rect x="606" y="230" width="20" height="54" rx="6"/><rect x="640" y="170" width="12" height="60" fill="#F4F2EC"/><rect x="636" y="230" width="20" height="54" rx="6"/><rect x="670" y="170" width="12" height="60" fill="#F4F2EC"/><rect x="666" y="230" width="20" height="54" rx="6"/></g>
+ <!-- marteau -->
+ <g transform="rotate(-18 760 220)"><rect x="754" y="150" width="12" height="130" rx="3"/><rect x="730" y="136" width="62" height="26" rx="3"/><path d="M730 142l-16 6 16 8z"/></g>
+ <!-- serre-joint -->
+ <path d="M820 130h12v150h12v-12h24v-12h-24v-14h24v-12h-24V130h24v-12h-48z" stroke-width="3"/><circle cx="866" cy="262" r="9" fill="#F4F2EC" stroke-width="3"/>
+ <!-- enseigne -->
+ <path d="M1010 40v56M1100 40v56" stroke-width="3" fill="none"/>
+ <rect x="930" y="94" width="220" height="86" stroke-width="5" fill="#F4F2EC"/>
+ <rect x="940" y="104" width="200" height="66" fill="none" stroke-width="2"/>
+ <text x="1040" y="136" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="700" font-size="28" stroke="none">ATELIER MOREL</text>
+ <text x="1040" y="158" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="13" stroke="none">menuiserie · Lyon · 1962</text>
+ <!-- scie à ruban -->
+ <circle cx="940" cy="360" r="46" fill="#F4F2EC" stroke-width="8"/><circle cx="940" cy="360" r="12"/>
+ <circle cx="940" cy="500" r="46" fill="#F4F2EC" stroke-width="8"/><circle cx="940" cy="500" r="12"/>
+ <path d="M1040 340c20 0 28 20 28 40v100c0 18-14 26-28 26h-100" fill="none" stroke-width="12"/>
+ <path d="M894 360v140M986 360v140" stroke-width="2"/>
+ <rect x="900" y="560" width="190" height="14"/><rect x="1010" y="440" width="100" height="14"/><rect x="1056" y="454" width="14" height="106"/>
+ <path d="M940 316v-26h140v-12" fill="none" stroke-width="10"/>
+ <!-- établi -->
+ <rect x="110" y="410" width="720" height="30" stroke-width="3"/>
+ <rect x="110" y="440" width="720" height="12" fill="url(#hn)" stroke-width="2"/>
+ <path d="M140 452v108M800 452v108M140 500h660" stroke-width="12" fill="none"/>
+ <rect x="170" y="500" width="600" height="14"/>
+ <rect x="60" y="392" width="58" height="46"/><rect x="66" y="372" width="16" height="22"/><rect x="40" y="400" width="26" height="8"/>
+ <!-- planche sur l'établi, rabot, copeaux -->
+ <rect x="260" y="378" width="380" height="32" fill="#F4F2EC" stroke-width="4"/><path d="M274 394c40-8 60 8 100 0s70 6 120-2" stroke-width="1.6" fill="none"/>
+ <path d="M300 378l10-26h110l16 26z" stroke-width="4"/><rect x="340" y="344" width="30" height="12" rx="4"/>
+ <path d="M700 410c-6-30 26-34 30-14s-16 20-18 6" fill="none" stroke-width="3"/><path d="M730 410c10-24 40-18 36 0" fill="none" stroke-width="3"/>
+ <rect x="440" y="394" width="70" height="16" rx="8" transform="rotate(-6 440 400)"/><rect x="480" y="396" width="90" height="8" transform="rotate(14 480 396)" fill="#F4F2EC" stroke-width="2"/>
+ <!-- sous l'établi : planches debout -->
+ <g stroke-width="3" fill="#F4F2EC"><rect x="190" y="520" width="26" height="170" transform="rotate(4 190 520)"/><rect x="226" y="522" width="26" height="170" transform="rotate(4 226 520)"/><rect x="262" y="524" width="26" height="170" transform="rotate(4 262 520)"/></g>
+ <!-- tas de planches à droite -->
+ <g stroke-width="3" fill="#F4F2EC"><rect x="320" y="600" width="400" height="24"/><rect x="330" y="624" width="380" height="24"/><rect x="316" y="648" width="410" height="24"/><rect x="340" y="672" width="360" height="24"/></g>
+ <path d="M340 612h60M520 636h90M360 660h120M560 684h80" stroke-width="1.6" fill="none"/>
+ <!-- sol -->
+ <path d="M0 560h1200" stroke-width="5" fill="none"/>
+ <!-- lampe suspendue -->
+ <path d="M580 0v30" stroke-width="3" fill="none"/><path d="M540 80l20-50h40l20 50z"/><path d="M552 90h56" stroke-width="3" fill="none"/>
+</g>
+<!-- trame de fond, côté gauche calme conservée : texte possible zone x 0 à 400, y 330 à 700 -->
+<rect width="1200" height="700" filter="url(#gr)" opacity=".9"/>
+</svg>

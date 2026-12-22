@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+<title>Imprimerie : presse offset à rouleaux, piles de papier, casse typographique, feuilles qui sèchent</title>
+<defs>
+<pattern id="db" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.6" fill="#3B4C9E"/></pattern>
+<pattern id="dn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.3" fill="#17213D"/></pattern>
+<pattern id="hn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 3h6" stroke="#17213D" stroke-width="1.3"/></pattern>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 .957 0 0 0 0 .949 0 0 0 0 .925 0 0 0 -3.2 1.62"/></filter>
+</defs>
+<rect width="1200" height="700" fill="#F4F2EC"/>
+<g transform="translate(5 -3)" style="mix-blend-mode:multiply" fill="#3B4C9E">
+ <rect width="1200" height="580" fill="url(#db)"/>
+ <rect y="620" width="1200" height="80"/>
+ <rect x="300" y="190" width="620" height="330"/>
+ <rect x="940" y="300" width="220" height="150"/>
+ <rect x="60" y="260" width="200" height="260" fill="#F4F2EC"/><rect x="60" y="260" width="200" height="260" fill="url(#db)" opacity=".6"/>
+ <g><rect x="60" y="60" width="150" height="190"/><rect x="230" y="40" width="150" height="190"/><rect x="400" y="70" width="150" height="190"/></g>
+</g>
+<g fill="#17213D" stroke="#17213D" stroke-linejoin="round" stroke-linecap="round">
+ <!-- corde et feuilles qui sèchent -->
+ <path d="M0 24Q300 54 600 26T1200 36" fill="none" stroke-width="3"/>
+ <g fill="#F4F2EC" stroke-width="4"><rect x="56" y="56" width="150" height="190"/><rect x="226" y="36" width="150" height="190"/><rect x="396" y="66" width="150" height="190"/></g>
+ <g stroke="none"><rect x="70" y="72" width="122" height="20"/><rect x="70" y="104" width="80" height="6"/><rect x="70" y="118" width="100" height="6"/><rect x="70" y="132" width="90" height="6"/><rect x="70" y="170" width="122" height="62" fill="url(#dn)"/>
+ <rect x="240" y="52" width="40" height="40"/><rect x="290" y="52" width="70" height="6"/><rect x="290" y="64" width="60" height="6"/><rect x="240" y="108" width="120" height="6"/><rect x="240" y="122" width="100" height="6"/><rect x="240" y="136" width="120" height="6"/><rect x="240" y="150" width="90" height="6"/>
+ <rect x="410" y="82" width="122" height="80" fill="url(#hn)"/><rect x="410" y="178" width="122" height="6"/><rect x="410" y="192" width="80" height="6"/></g>
+ <g stroke-width="4" fill="none"><path d="M120 52v-20M290 32v-8M460 62v-20"/></g>
+ <!-- presse offset -->
+ <rect x="296" y="186" width="624" height="334" fill="none" stroke-width="9"/>
+ <path d="M296 250h624M296 450h624" stroke-width="4"/>
+ <g fill="#F4F2EC" stroke-width="6"><circle cx="400" cy="340" r="62"/><circle cx="540" cy="340" r="62"/><circle cx="680" cy="340" r="62"/><circle cx="820" cy="340" r="62"/></g>
+ <g stroke-width="3" fill="none"><circle cx="400" cy="340" r="40"/><circle cx="540" cy="340" r="40"/><circle cx="680" cy="340" r="40"/><circle cx="820" cy="340" r="40"/></g>
+ <g stroke="none"><circle cx="400" cy="340" r="12"/><circle cx="540" cy="340" r="12"/><circle cx="680" cy="340" r="12"/><circle cx="820" cy="340" r="12"/></g>
+ <g stroke="none" fill="#F4F2EC"><rect x="372" y="206" width="56" height="26"/><rect x="512" y="206" width="56" height="26"/><rect x="652" y="206" width="56" height="26"/><rect x="792" y="206" width="56" height="26"/></g>
+ <g stroke-width="3" fill="none"><path d="M380 262l40 0M520 262h40M660 262h40M800 262h40"/></g>
+ <!-- encriers : cyan = bleu, noir -->
+ <g stroke="none"><rect x="376" y="212" width="48" height="14" fill="#17213D"/><rect x="516" y="212" width="48" height="14" fill="#17213D"/></g>
+ <rect x="296" y="450" width="624" height="70" fill="url(#hn)" stroke-width="4"/>
+ <text x="608" y="494" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="700" font-size="34" fill="#F4F2EC" stroke="none">IMPRIMERIE DEUX RIVES</text>
+ <!-- bande de papier en sortie -->
+ <path d="M920 420h80l30 -14h120v28h-120l-30 14h-80z" fill="#F4F2EC" stroke-width="4"/>
+ <g fill="#F4F2EC" stroke-width="4"><rect x="940" y="456" width="220" height="14"/><rect x="936" y="470" width="228" height="14"/><rect x="940" y="484" width="220" height="14"/><rect x="934" y="498" width="232" height="14"/><rect x="940" y="512" width="220" height="14"/></g>
+ <rect x="960" y="296" width="190" height="150" fill="#F4F2EC" stroke-width="5"/>
+ <path d="M974 316h60M974 332h150M974 348h130M974 364h150M974 380h100" stroke-width="2.5"/><rect x="1060" y="300" width="0" height="0"/><rect x="1084" y="378" width="52" height="52" fill="url(#dn)" stroke-width="2"/>
+ <!-- casse typographique -->
+ <rect x="56" y="256" width="208" height="270" fill="none" stroke-width="7"/>
+ <g stroke-width="3" fill="none"><path d="M56 300h208M56 344h208M56 388h208M56 432h208M56 476h208M110 256v270M160 256v270M212 256v270"/></g>
+ <g stroke="none"><rect x="70" y="276" width="14" height="18"/><rect x="124" y="320" width="14" height="18"/><rect x="176" y="364" width="14" height="18"/><rect x="228" y="408" width="14" height="18"/><rect x="72" y="452" width="14" height="18"/><rect x="126" y="496" width="14" height="18"/><rect x="226" y="276" width="14" height="18"/><rect x="72" y="364" width="14" height="18"/></g>
+ <text x="160" y="243" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="14" stroke="none">CASSE · CORPS 12</text>
+ <!-- piles de papier -->
+ <g fill="#F4F2EC" stroke-width="4"><rect x="50" y="530" width="240" height="22"/><rect x="56" y="552" width="228" height="22"/><rect x="48" y="574" width="244" height="22"/><rect x="60" y="596" width="220" height="22"/></g>
+ <path d="M70 541h80M80 563h100M64 585h60" stroke-width="1.5"/>
+ <!-- pots d'encre -->
+ <g fill="#F4F2EC" stroke-width="4"><rect x="320" y="534" width="70" height="60" rx="6"/><rect x="410" y="534" width="70" height="60" rx="6"/><rect x="500" y="534" width="70" height="60" rx="6"/></g>
+ <g stroke="none"><rect x="330" y="548" width="50" height="14"/><rect x="420" y="548" width="50" height="14" fill="url(#dn)"/><rect x="510" y="548" width="50" height="14"/></g>
+ <g stroke-width="4"><path d="M600 534h110l10 60H590z" fill="#F4F2EC"/><path d="M720 540l60 6v50l-60-6z" fill="url(#hn)"/></g>
+ <!-- repères de registre -->
+ <g stroke-width="3" fill="none"><circle cx="1130" cy="640" r="20"/><path d="M1100 640h60M1130 610v60"/><circle cx="1130" cy="640" r="8"/></g>
+ <path d="M0 620h1200" stroke-width="5"/>
+</g>
+<rect width="1200" height="700" filter="url(#gr)" opacity=".9"/>
+</svg>

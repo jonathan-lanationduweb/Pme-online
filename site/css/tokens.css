@@ -18,9 +18,9 @@
   --filet-fort: #6A708A;         /* bords de champ : 4,37:1 sur papier (non-texte >= 3) */
 
   /* Typographie : installer les fichiers dans /fonts (voir DIRECTION.md) */
-  --f-titre: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --f-texte: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
-  --f-chiffre: "IBM Plex Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  --f-titre: "Bodoni Moda", "Didot", "Bodoni MT", "Playfair Display", Georgia, serif;
+  --f-texte: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --f-chiffre: "Courier Prime", "Courier New", Courier, monospace;
 
   /* Échelle (rapport environ 1,25) */
   --t-xs: .8125rem;   /* 13 */
@@ -43,6 +43,11 @@
   /* Mouvement */
   --ease: cubic-bezier(.2, .7, .2, 1);
   --d-1: 120ms; --d-2: 200ms; --d-3: 420ms;
+
+  --ease-pose: cubic-bezier(.3, 1.4, .5, 1);   /* uniquement pour le tampon */
+  --ombre: 6px 6px 0 var(--nuit);               /* ombre franche décalée */
+  --grain: url("../img/grain.svg");
+  --t-geant: clamp(3.25rem, 7.4vw, 9rem);
 
   --largeur: 1200px;
   --marge: 20px;

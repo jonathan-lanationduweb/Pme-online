@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demander un devis · PME-Online</title>
+<meta name="description" content="Décrivez votre besoin, choisissez les entreprises destinataires et suivez les réponses. Démonstration : aucune donnée n'est envoyée.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/devis.css">
+<link rel="stylesheet" href="css/p2.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Appels d'offres</a><a href="guide.html">Guide PME</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="b-tete">
+  <div class="conteneur b-tete__grille">
+    <div>
+      <h1>Demandez un devis, en quatre lignes de registre</h1>
+      <p class="b-lede">Décrivez votre besoin une seule fois, choisissez qui le reçoit, puis comparez les réponses. Les entreprises vérifiées sont signalées par le sceau.</p>
+    </div>
+    <aside class="b-folio" aria-label="État de la demande en cours">
+      <p class="b-folio__t">Folio de la demande</p>
+      <dl class="fiche">
+        <div><dt>Référence</dt><dd>D-0043</dd></div>
+        <div><dt>État</dt><dd class="texte"><span class="statut statut--neutre">Brouillon</span></dd></div>
+        <div><dt>Date</dt><dd>22/12/2026</dd></div>
+      </dl>
+      <p class="b-folio__n">Démonstration : rien n'est envoyé ni enregistré.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section b-corps">
+  <div class="conteneur">
+    <div class="onglets b-onglets" role="tablist" aria-label="Demandes de devis">
+      <a href="#nouvelle" role="tab" id="t-nouvelle" aria-controls="nouvelle" aria-current="true">Nouvelle demande</a>
+      <a href="#suivi" role="tab" id="t-suivi" aria-controls="suivi">Suivi de mes demandes <span class="num b-compte">4</span></a>
+    </div>
+
+    <div id="nouvelle" role="tabpanel" aria-labelledby="t-nouvelle" class="b-panneau">
+      <div class="b-devis">
+        <ol class="b-etapes" aria-label="Progression" id="etapes">
+          <li aria-current="step" data-e="1"><span class="b-etapes__n">1</span><span class="b-etapes__t">Besoin<small>Ce que vous cherchez</small></span></li>
+          <li data-e="2"><span class="b-etapes__n">2</span><span class="b-etapes__t">Détails<small>Budget, lieu, délai</small></span></li>
+          <li data-e="3"><span class="b-etapes__n">3</span><span class="b-etapes__t">Destinataires<small>Qui reçoit la demande</small></span></li>
+          <li data-e="4"><span class="b-etapes__n">4</span><span class="b-etapes__t">Récapitulatif<small>Relire, puis envoyer</small></span></li>
+        </ol>
+
+        <form id="form-devis" class="b-feuille" novalidate>
+          <p class="b-etat sr-only" id="etat-etape" aria-live="polite"></p>
+
+          <fieldset class="b-etape" data-etape="1">
+            <legend><span class="num">Ligne 1</span><span class="b-etape__titre">Décrivez votre besoin</span></legend>
+            <div class="champ"><label for="d-cat">Catégorie</label>
+              <select id="d-cat" name="categorie" required>
+                <option value="">Choisir une catégorie</option>
+                <option>Agencement et menuiserie</option>
+                <option>Maintenance informatique</option>
+                <option>Impression et communication</option>
+                <option>Expertise comptable et paie</option>
+                <option>Restauration et traiteur</option>
+                <option>Autre besoin</option>
+              </select>
+              <p class="aide">Le choix filtre les entreprises proposées à l'étape 3.</p></div>
+            <div class="champ"><label for="d-titre">Titre de la demande</label><input id="d-titre" name="titre" type="text" maxlength="90" required aria-describedby="d-titre-a"><p class="aide" id="d-titre-a">Une phrase courte, par exemple « Agencement d'un local de 60 m² ».</p></div>
+            <div class="champ"><label for="d-desc">Décrivez votre besoin</label><textarea id="d-desc" name="description" rows="5" required aria-describedby="d-desc-a"></textarea><p class="aide" id="d-desc-a">Quantités, contraintes, délais, ce qui est déjà décidé. Évitez les données personnelles.</p></div>
+            <fieldset class="champ b-radios"><legend>Degré d'urgence</legend>
+              <label class="case"><input type="radio" name="urgence" value="Pas urgent" checked> <span>Pas urgent, je compare</span></label>
+              <label class="case"><input type="radio" name="urgence" value="Sous un mois"> <span>Sous un mois</span></label>
+              <label class="case"><input type="radio" name="urgence" value="Urgent"> <span>Urgent, réponse souhaitée rapidement</span></label>
+            </fieldset>
+          </fieldset>
+
+          <fieldset class="b-etape" data-etape="2" hidden>
+            <legend><span class="num">Ligne 2</span><span class="b-etape__titre">Précisez les détails</span></legend>
+            <div class="b-duo">
+              <div class="champ"><label for="d-budget">Budget indicatif</label>
+                <select id="d-budget" name="budget"><option value="Non précisé">Je ne souhaite pas le préciser</option><option>Moins de 2 000 €</option><option>2 000 à 10 000 €</option><option>10 000 à 50 000 €</option><option>Plus de 50 000 €</option></select><p class="aide">Indicatif, non contractuel.</p></div>
+              <div class="champ"><label for="d-date">Date souhaitée</label><input id="d-date" name="date" type="date" min="2026-12-22"></div>
+            </div>
+            <div class="b-duo">
+              <div class="champ"><label for="d-ville">Ville ou code postal</label><input id="d-ville" name="ville" type="text" autocomplete="off" required></div>
+              <div class="champ"><label for="d-zone">Zone d'intervention</label><select id="d-zone" name="zone"><option>Dans ma ville</option><option selected>Dans mon département</option><option>Dans ma région</option><option>Toute la France</option></select></div>
+            </div>
+            <div class="champ"><label for="d-pj">Pièces jointes (facultatif)</label><input id="d-pj" name="pj" type="file" multiple><p class="aide">Plans, cahier des charges. Démonstration : les fichiers ne quittent pas votre appareil.</p></div>
+          </fieldset>
+
+          <fieldset class="b-etape" data-etape="3" hidden>
+            <legend><span class="num">Ligne 3</span><span class="b-etape__titre">Choisissez les destinataires</span></legend>
+            <p class="discret">Cochez de une à cinq entreprises. Les entreprises non vérifiées peuvent répondre, mais leur existence et leur mandat n'ont pas été contrôlés.</p>
+            <label class="case b-filtre"><input type="checkbox" id="d-seulement"> <span>Afficher seulement les entreprises vérifiées</span></label>
+            <ol class="registre b-choix" id="liste-dest">
+              <li class="ligne" data-verifie="1"><span class="ligne__n">0410</span><div class="ligne__corps"><label class="b-choix__l" for="dest-1"><span class="ligne__nom">Atelier Morel SARL</span><span class="ligne__meta">Menuiserie sur mesure · Lyon (69) · SIREN 123 456 789 (fictif)</span></label></div><span class="ligne__etat"><input type="checkbox" id="dest-1" name="dest" value="Atelier Morel SARL"><span class="statut statut--verifie">Vérifiée</span></span></li>
+              <li class="ligne" data-verifie="1"><span class="ligne__n">0427</span><div class="ligne__corps"><label class="b-choix__l" for="dest-2"><span class="ligne__nom">Studio Tessier Agencement</span><span class="ligne__meta">Agencement intérieur · Bordeaux (33) · SIREN 321 654 987 (fictif)</span></label></div><span class="ligne__etat"><input type="checkbox" id="dest-2" name="dest" value="Studio Tessier Agencement"><span class="statut statut--verifie">Vérifiée</span></span></li>
+              <li class="ligne" data-verifie="1"><span class="ligne__n">0433</span><div class="ligne__corps"><label class="b-choix__l" for="dest-3"><span class="ligne__nom">Imprimerie Vasseur &amp; Fils</span><span class="ligne__meta">Impression · Lille (59) · SIREN 741 852 963 (fictif)</span></label></div><span class="ligne__etat"><input type="checkbox" id="dest-3" name="dest" value="Imprimerie Vasseur &amp; Fils"><span class="statut statut--verifie">Vérifiée</span></span></li>
+              <li class="ligne" data-verifie="0"><span class="ligne__n">0411</span><div class="ligne__corps"><label class="b-choix__l" for="dest-4"><span class="ligne__nom">Cabinet Lefèvre &amp; Associés</span><span class="ligne__meta">Expertise comptable · Lille (59) · SIREN 987 654 321 (fictif)</span></label></div><span class="ligne__etat"><input type="checkbox" id="dest-4" name="dest" value="Cabinet Lefèvre &amp; Associés"><span class="statut statut--attente">En attente</span></span></li>
+              <li class="ligne" data-verifie="0"><span class="ligne__n">0412</span><div class="ligne__corps"><label class="b-choix__l" for="dest-5"><span class="ligne__nom">Pâtisserie Duval</span><span class="ligne__meta">Pâtisserie, traiteur · Rennes (35) · SIREN 456 123 789 (fictif)</span></label></div><span class="ligne__etat"><input type="checkbox" id="dest-5" name="dest" value="Pâtisserie Duval"><span class="statut statut--neutre">Non vérifiée</span></span></li>
+            </ol>
+            <p class="erreur-b" id="err-dest" role="alert" hidden>Erreur : choisissez au moins une entreprise.</p>
+            <p class="b-compteur"><span class="num" id="n-dest">0</span> destinataire sélectionné sur 5 au maximum</p>
+          </fieldset>
+
+          <fieldset class="b-etape" data-etape="4" hidden>
+            <legend><span class="num">Ligne 4</span><span class="b-etape__titre">Relisez avant d'envoyer</span></legend>
+            <dl class="fiche b-recap" id="recap"></dl>
+            <label class="case"><input type="checkbox" id="d-ok" required> <span>J'accepte que ces informations soient transmises aux entreprises choisies (simulation : aucune transmission réelle).</span></label>
+            <p class="erreur-b" id="err-ok" role="alert" hidden>Erreur : cochez la case pour envoyer.</p>
+          </fieldset>
+
+          <div class="b-actions rangee" id="actions">
+            <button class="btn btn--secondaire" type="button" id="btn-retour" hidden>Retour</button>
+            <button class="btn" type="button" id="btn-suite">Continuer</button>
+          </div>
+          <p class="erreur-b" id="err-champs" role="alert" hidden></p>
+        </form>
+
+        <div class="b-confirme" id="confirmation" role="status" hidden tabindex="-1">
+          <div class="b-confirme__tete"><span class="tampon">Simulation</span><span class="num">D-0043 · 22/12/2026</span></div>
+          <h2>Votre demande est enregistrée sur la page</h2>
+          <p>En conditions réelles, chaque entreprise choisie recevrait votre demande et pourrait y répondre ; vous seriez prévenu par message. Ici, rien n'a été envoyé et rien n'est conservé.</p>
+          <div class="rangee"><a class="btn" href="#suivi" data-onglet="suivi">Voir le suivi</a><button class="btn btn--secondaire" type="button" id="btn-nouvelle">Nouvelle demande</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="suivi" role="tabpanel" aria-labelledby="t-suivi" class="b-panneau" hidden>
+      <div class="titre-section"><h2>Suivi de mes demandes</h2><span class="num">4 demandes · données fictives</span></div>
+      <ol class="registre">
+        <li class="ligne ligne--haute"><span class="ligne__n">D-0042</span><div class="ligne__corps"><a class="ligne__nom" href="#suivi">Agencement de bureaux, 60 m²</a><span class="ligne__meta">Envoyée le 14/12/2026 · 3 entreprises · 3 réponses reçues</span></div><span class="ligne__etat"><span class="statut statut--attente">En cours</span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">D-0041</span><div class="ligne__corps"><a class="ligne__nom" href="#suivi">Maintenance de 12 postes</a><span class="ligne__meta">Envoyée le 02/12/2026 · 2 entreprises · 1 réponse reçue</span></div><span class="ligne__etat"><span class="statut statut--attente">En cours</span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">D-0039</span><div class="ligne__corps"><a class="ligne__nom" href="#suivi">Impression, 2 000 pièces</a><span class="ligne__meta">Envoyée le 19/11/2026 · Devis accepté le 29/11/2026</span></div><span class="ligne__etat"><span class="statut statut--verifie">Conclue</span></span></li>
+        <li class="ligne ligne--haute"><span class="ligne__n">D-0036</span><div class="ligne__corps"><a class="ligne__nom" href="#suivi">Traiteur, 40 couverts</a><span class="ligne__meta">Envoyée le 03/11/2026 · Sans réponse à ce jour</span></div><span class="ligne__etat"><span class="statut statut--refuse">Close</span></span></li>
+      </ol>
+      <p class="petit discret b-note">Une demande se ferme d'elle-même sans réponse ; le délai exact sera précisé avant la mise en service.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="verification.html">Demander la vérification</a><a class="btn btn--clair" href="guide.html">Comment ça marche</a></div>
+  </div>
+</section>
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
+      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+<script src="js/base.js"></script>
+<script src="js/lot-b.js"></script>
+</body>
+</html>

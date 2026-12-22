@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Créer un compte · PME-Online</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/compte.css">
+<link rel="stylesheet" href="css/p2.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Opportunités</a><a href="guide.html">Ressources</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html" aria-current="page">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="contenu" class="c-page">
+  <div class="conteneur c-grille c-grille--insc">
+
+    <aside class="c-etapes-bloc" aria-label="Progression">
+      <p class="c-num num">Ouverture d'une ligne</p>
+      <h1>Créer un compte</h1>
+      <p class="discret">Trois étapes, environ deux minutes. La vérification de l'entreprise se fait ensuite, quand vous le souhaitez.</p>
+      <img class="p2-carnet p2-carnet--insc" src="img/p2-carnet.svg" alt="" width="320" height="400">
+      <ol class="c-etapes registre" id="c-etapes">
+        <li class="ligne" data-etape="1" aria-current="step"><span class="ligne__n">01</span><div class="ligne__corps"><span class="ligne__nom">Type de compte</span><span class="ligne__meta">Qui êtes-vous ?</span></div></li>
+        <li class="ligne" data-etape="2"><span class="ligne__n">02</span><div class="ligne__corps"><span class="ligne__nom">Vos informations</span><span class="ligne__meta">Nom et e-mail</span></div></li>
+        <li class="ligne" data-etape="3"><span class="ligne__n">03</span><div class="ligne__corps"><span class="ligne__nom">Mot de passe</span><span class="ligne__meta">Et conditions</span></div></li>
+      </ol>
+    </aside>
+
+    <section class="c-feuille" aria-labelledby="t-etape">
+      <form class="c-form" id="c-inscription" data-simule="inscription" novalidate>
+        <p class="c-etat num" id="c-etat" aria-live="polite">Étape 1 sur 3</p>
+
+        <fieldset class="c-pas" data-pas="1">
+          <legend id="t-etape">Quel type de compte souhaitez-vous ?</legend>
+          <div class="c-choix">
+            <label class="c-option"><input type="radio" name="type" value="dirigeant" checked><span class="c-option__corps"><strong>Dirigeant ou représentant</strong><span>Vous gérez une entreprise et pourrez demander la vérification de sa fiche.</span></span></label>
+            <label class="c-option"><input type="radio" name="type" value="collaborateur"><span class="c-option__corps"><strong>Collaborateur d'une entreprise</strong><span>Vous agissez pour le compte d'une équipe, sans engager seul l'entreprise.</span></span></label>
+            <label class="c-option"><input type="radio" name="type" value="acheteur"><span class="c-option__corps"><strong>Acheteur ou visiteur</strong><span>Vous cherchez des fournisseurs, demandez des devis ou lisez le forum.</span></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="c-pas" data-pas="2">
+          <legend>Vos informations</legend>
+          <div class="c-deux">
+            <div class="champ"><label for="i-prenom">Prénom</label><input id="i-prenom" name="prenom" type="text" autocomplete="given-name" required aria-describedby="i-prenom-e"><p class="erreur" id="i-prenom-e" hidden></p></div>
+            <div class="champ"><label for="i-nom">Nom</label><input id="i-nom" name="nom" type="text" autocomplete="family-name" required aria-describedby="i-nom-e"><p class="erreur" id="i-nom-e" hidden></p></div>
+          </div>
+          <div class="champ"><label for="i-mail">E-mail professionnel</label><input id="i-mail" name="mail" type="email" autocomplete="email" required aria-describedby="i-mail-a i-mail-e"><p class="aide" id="i-mail-a">Utilisé pour la connexion et les notifications.</p><p class="erreur" id="i-mail-e" hidden></p></div>
+          <div class="champ"><label for="i-ent">Nom de l'entreprise <span class="discret">(facultatif)</span></label><input id="i-ent" name="entreprise" type="text" autocomplete="organization"></div>
+        </fieldset>
+
+        <fieldset class="c-pas" data-pas="3">
+          <legend>Choisissez un mot de passe</legend>
+          <div class="champ"><label for="i-mdp">Mot de passe</label>
+            <div class="c-mdp"><input id="i-mdp" name="mdp" type="password" autocomplete="new-password" required aria-describedby="i-mdp-a i-mdp-e"><button class="c-voir" type="button" data-voir="i-mdp" aria-pressed="false">Afficher</button></div>
+            <p class="aide" id="i-mdp-a">12 caractères au moins.</p>
+            <div class="c-force" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <p class="petit discret" id="i-force" aria-live="polite"></p>
+            <p class="erreur" id="i-mdp-e" hidden></p></div>
+          <label class="case"><input type="checkbox" id="i-cgu" name="cgu" required aria-describedby="i-cgu-e"> <span>J'accepte les conditions d'utilisation et la politique de confidentialité.</span></label>
+          <p class="erreur c-cgu-e" id="i-cgu-e" hidden></p>
+        </fieldset>
+
+        <div class="c-nav rangee">
+          <button class="btn btn--secondaire" type="button" id="c-retour" hidden>Retour</button>
+          <button class="btn" type="submit" id="c-suite">Continuer</button>
+        </div>
+        <p class="petit discret c-note">Démonstration : rien n'est envoyé ni enregistré.</p>
+      </form>
+
+      <div class="c-fin" id="c-fin" hidden>
+        <p class="c-fin__num num" aria-hidden="true">N° 0413</p>
+        <div>
+          <h2 id="c-fin-titre" tabindex="-1">Compte créé (simulation)</h2>
+          <p>Votre ligne serait ouverte au registre. Prochaine étape possible : faire contrôler votre entreprise pour recevoir le sceau.</p>
+          <div class="rangee"><a class="btn" href="verification.html">Faire vérifier mon entreprise</a><a class="btn btn--secondaire" href="annuaire.html">Parcourir l'annuaire</a></div>
+        </div>
+      </div>
+
+      <p class="c-bas">Déjà un compte ? <a class="lien-fleche" href="connexion.html">Se connecter</a></p>
+    </section>
+  </div>
+</main>
+
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p class="pied__mot">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Faire vérifier mon entreprise</a></li></ul></div>
+      <div><h2>Compte</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+
+<script src="js/base.js"></script>
+<script src="js/lot-a.js"></script>
+</body>
+</html>

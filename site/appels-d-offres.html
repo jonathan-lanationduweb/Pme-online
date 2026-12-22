@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appels d'offres · PME-Online</title>
+<meta name="description" content="Appels d'offres de démonstration : filtrez par secteur, zone, budget indicatif et date de clôture.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/offres.css">
+<link rel="stylesheet" href="css/p2.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html" aria-current="page">Appels d'offres</a><a href="guide.html">Guide PME</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+<main id="contenu">
+
+<section class="b-tete">
+  <div class="conteneur b-tete__grille">
+    <div>
+      <h1>Appels d'offres ouverts aux PME</h1>
+      <p class="b-lede">Chaque appel est une ligne du registre : une date de clôture, un secteur, une zone, un budget indicatif. Répondez en quelques minutes depuis la fiche.</p>
+    </div>
+    <aside class="b-folio" aria-label="Repères">
+      <p class="b-folio__t">Registre des appels · page 1</p>
+      <dl class="fiche">
+        <div><dt>Appels affichés</dt><dd>8</dd></div>
+        <div><dt>Mis à jour le</dt><dd>22/12/2026</dd></div>
+      </dl>
+      <p class="b-folio__n">Annonces fictives, montants indicatifs : aucun n'est contractuel.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section b-corps">
+  <div class="conteneur b-liste">
+
+    <form class="b-filtres" id="filtres" aria-label="Filtrer les appels d'offres" onsubmit="return false">
+      <h2 class="b-filtres__t">Filtrer</h2>
+      <div class="champ"><label for="f-mot">Mot-clé</label><input id="f-mot" type="search" autocomplete="off" placeholder="Ex. maintenance, travaux"></div>
+      <div class="champ"><label for="f-secteur">Secteur</label>
+        <select id="f-secteur"><option value="">Tous les secteurs</option><option>Informatique</option><option>Bâtiment et agencement</option><option>Communication et impression</option><option>Restauration collective</option><option>Transport et logistique</option><option>Conseil et formation</option></select></div>
+      <div class="champ"><label for="f-zone">Zone</label>
+        <select id="f-zone"><option value="">Toute la France</option><option>Auvergne-Rhône-Alpes</option><option>Bretagne</option><option>Hauts-de-France</option><option>Nouvelle-Aquitaine</option><option>Pays de la Loire</option><option>Île-de-France</option></select></div>
+      <div class="champ"><label for="f-budget">Budget indicatif</label>
+        <select id="f-budget"><option value="">Tous les budgets</option><option value="1">Moins de 10 000 €</option><option value="2">10 000 à 50 000 €</option><option value="3">Plus de 50 000 €</option></select></div>
+      <div class="champ"><label for="f-cloture">Clôture</label>
+        <select id="f-cloture"><option value="">Toutes les dates</option><option value="30">Dans les 30 jours</option><option value="60">Dans les 60 jours</option><option value="90">Dans les 90 jours</option></select></div>
+      <button class="btn btn--secondaire" type="reset" id="f-raz">Réinitialiser</button>
+    </form>
+
+    <div class="b-resultats">
+      <div class="b-resultats__tete">
+        <p class="b-resultats__n" id="n-res" role="status" aria-live="polite"><span class="num">8</span> appels d'offres</p>
+        <div class="champ b-tri"><label for="f-tri">Trier par</label>
+          <select id="f-tri"><option value="cloture">Clôture la plus proche</option><option value="numero">Numéro de registre</option><option value="budget">Budget décroissant</option></select></div>
+      </div>
+
+      <ol class="registre b-ao" id="liste-ao">
+        <li class="ligne ligne--haute" data-secteur="Informatique" data-zone="Pays de la Loire" data-budget="2" data-montant="28000" data-cloture="2027-01-15" data-numero="17">
+          <span class="ligne__n">AO-0017</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Maintenance d'un parc de 45 postes informatiques</a><span class="ligne__meta">Informatique · Nantes (Pays de la Loire) · Coopérative Agri-Val (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">28 000 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">15/01/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Bâtiment et agencement" data-zone="Auvergne-Rhône-Alpes" data-budget="3" data-montant="64000" data-cloture="2027-02-05" data-numero="21">
+          <span class="ligne__n">AO-0021</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Agencement de l'accueil et de six bureaux</a><span class="ligne__meta">Bâtiment et agencement · Lyon (Auvergne-Rhône-Alpes) · Groupe Hélios Santé (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">64 000 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">05/02/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Communication et impression" data-zone="Hauts-de-France" data-budget="1" data-montant="6500" data-cloture="2027-01-08" data-numero="19">
+          <span class="ligne__n">AO-0019</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Impression de 3 000 catalogues et signalétique</a><span class="ligne__meta">Communication et impression · Lille (Hauts-de-France) · Maison Delcourt (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">6 500 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">08/01/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Restauration collective" data-zone="Bretagne" data-budget="2" data-montant="35000" data-cloture="2027-02-19" data-numero="23">
+          <span class="ligne__n">AO-0023</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Fourniture de repas pour un site de 120 personnes</a><span class="ligne__meta">Restauration collective · Rennes (Bretagne) · Association Les Trois Ponts (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">35 000 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">19/02/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Transport et logistique" data-zone="Nouvelle-Aquitaine" data-budget="3" data-montant="92000" data-cloture="2027-03-12" data-numero="24">
+          <span class="ligne__n">AO-0024</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Transport régulier de palettes, trois tournées par semaine</a><span class="ligne__meta">Transport et logistique · Bordeaux (Nouvelle-Aquitaine) · Chais Lacoste (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">92 000 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">12/03/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Conseil et formation" data-zone="Île-de-France" data-budget="1" data-montant="8200" data-cloture="2027-01-29" data-numero="20">
+          <span class="ligne__n">AO-0020</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Formation à la gestion de la paie pour six personnes</a><span class="ligne__meta">Conseil et formation · Montreuil (Île-de-France) · Réseau Aubrac Services (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">8 200 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">29/01/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Informatique" data-zone="Hauts-de-France" data-budget="2" data-montant="19500" data-cloture="2027-03-26" data-numero="25">
+          <span class="ligne__n">AO-0025</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Refonte d'un site vitrine et formulaire de contact</a><span class="ligne__meta">Informatique · Amiens (Hauts-de-France) · Fédération des Artisans du Santerre (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">19 500 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">26/03/2027</span></span></span></div>
+        </li>
+        <li class="ligne ligne--haute" data-secteur="Bâtiment et agencement" data-zone="Bretagne" data-budget="1" data-montant="9400" data-cloture="2027-01-22" data-numero="22">
+          <span class="ligne__n">AO-0022</span>
+          <div class="ligne__corps"><a class="ligne__nom" href="appel-d-offres.html">Réfection de peinture dans un entrepôt de 800 m²</a><span class="ligne__meta">Bâtiment et agencement · Lorient (Bretagne) · Armement Kerhoas (fictif)</span></div>
+          <div class="ligne__etat b-ao__d"><span class="b-budget num">9 400 €<small>indicatif</small></span><span class="b-cloture"><span class="statut statut--attente">Clôture <span class="num">22/01/2027</span></span></span></div>
+        </li>
+      </ol>
+
+      <div class="b-vide" id="vide" hidden>
+        <div class="message message--info" data-signe="i"><p><strong>Aucun appel ne correspond</strong>Élargissez la zone, le budget ou la date de clôture, ou réinitialisez les filtres.</p></div>
+      </div>
+
+      <nav class="pagination b-pagi" aria-label="Pagination"><a href="appels-d-offres.html" aria-current="page">1</a><a href="appels-d-offres.html" aria-label="Page 2, démonstration">2</a><a href="appels-d-offres.html" aria-label="Page 3, démonstration">3</a></nav>
+    </div>
+  </div>
+</section>
+
+</main>
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="verification.html">Demander la vérification</a><a class="btn btn--clair" href="guide.html">Comment ça marche</a></div>
+  </div>
+</section>
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p style="margin-top:var(--e4);max-width:32ch">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Vérification et sceau</a></li></ul></div>
+      <div><h2>Informations</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche entreprise</a></li><li><a href="sujet.html#signalement">Signaler un contenu</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+<script src="js/base.js"></script>
+<script src="js/lot-b.js"></script>
+</body>
+</html>

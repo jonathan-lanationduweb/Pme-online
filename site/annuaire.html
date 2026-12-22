@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annuaire des entreprises · PME-Online</title>
+<meta name="description" content="Recherchez une PME par secteur, zone et taille, et ne gardez que les entreprises vérifiées. Données de démonstration.">
+<link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/annuaire.css">
+<link rel="stylesheet" href="css/p2.css">
+</head>
+<body>
+<a class="sauter" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <div class="conteneur entete__ligne">
+    <a class="logo" href="index.html" aria-label="PME-Online, accueil"><img src="img/logo-mark.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a>
+    <nav class="nav" aria-label="Principale">
+      <a href="annuaire.html" aria-current="page">Annuaire</a><a href="reseau.html">Réseau</a><a href="forum.html">Forum</a><a href="appels-d-offres.html">Opportunités</a><a href="guide.html">Ressources</a>
+    </nav>
+    <div class="entete__actions">
+      <a class="btn btn--secondaire btn--petit" href="connexion.html">Connexion</a>
+      <a class="btn btn--petit" href="inscription.html">Créer un compte</a>
+    </div>
+    <button class="btn btn--secondaire btn--petit menu-bouton" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main id="contenu">
+<section class="a-tete">
+  <div class="conteneur">
+    <p class="a-fil petit discret"><a href="index.html">Accueil</a> / Annuaire</p>
+    <div class="a-tete__grille">
+      <div class="a-tete__texte">
+        <h1>Le registre, <span class="a-surligne">ligne par ligne</span></h1>
+        <p class="a-tete__lede">Chaque entreprise est une ligne numérotée. Le sceau bleu n'est posé qu'après contrôle de l'existence et du mandat.</p>
+      </div>
+      <p class="a-tete__compte" aria-label="Dernier numéro du registre : 0412">
+        <span class="a-tete__etiq">Dernière ligne inscrite</span>
+        <span class="num a-tete__grand" id="a-total" data-compte="412" aria-hidden="true">0412</span>
+        <span class="a-tete__note">12 entreprises de démonstration affichées ci-dessous</span>
+        <img class="a-tete__regle" src="img/p2-regle.svg" alt="" width="360" height="40">
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="a-corps" aria-label="Recherche et résultats">
+  <div class="conteneur a-grille">
+
+    <form class="a-filtres" id="a-filtres" role="search" aria-label="Filtrer l'annuaire" onsubmit="return false">
+      <div class="a-filtres__titre"><h2>Filtres</h2><button class="a-raz" type="reset" id="a-raz">Tout effacer</button></div>
+      <div class="champ"><label for="a-q">Nom, SIREN ou activité</label><input id="a-q" name="q" type="search" autocomplete="off"></div>
+      <div class="champ"><label for="a-secteur">Secteur</label>
+        <select id="a-secteur" name="secteur"><option value="">Tous les secteurs</option><option>Bâtiment</option><option>Services numériques</option><option>Restauration</option><option>Transport et logistique</option><option>Impression</option><option>Expertise et conseil</option><option>Alimentation</option></select></div>
+      <div class="champ"><label for="a-zone">Zone</label>
+        <select id="a-zone" name="zone"><option value="">Toute la France</option><option>Auvergne-Rhône-Alpes</option><option>Bretagne</option><option>Grand Est</option><option>Hauts-de-France</option><option>Île-de-France</option><option>Nouvelle-Aquitaine</option><option>Occitanie</option><option>Pays de la Loire</option></select></div>
+      <fieldset class="champ a-taille">
+        <legend>Taille</legend>
+        <label class="case"><input type="checkbox" name="taille" value="tpe"> <span>1 à 9 personnes</span></label>
+        <label class="case"><input type="checkbox" name="taille" value="petite"> <span>10 à 49 personnes</span></label>
+        <label class="case"><input type="checkbox" name="taille" value="moyenne"> <span>50 à 249 personnes</span></label>
+      </fieldset>
+      <label class="case a-verif"><input type="checkbox" id="a-verif" name="verifiee"> <span><strong>Entreprises vérifiées seulement</strong><small class="discret">Existence et mandat contrôlés</small></span></label>
+    </form>
+
+    <div class="a-resultats">
+      <div class="a-classeur" id="a-classeur" role="group" aria-label="Raccourcis par secteur"></div>
+      <div class="a-barre">
+        <p class="a-nombre" role="status" aria-live="polite"><span class="num" id="a-n">12</span> <span id="a-n-txt">entreprises</span></p>
+        <div class="champ a-tri"><label for="a-tri">Trier par</label>
+          <select id="a-tri"><option value="n">Numéro de registre</option><option value="nom">Nom, de A à Z</option><option value="verif">Vérifiées d'abord</option></select></div>
+      </div>
+
+      <ol class="registre a-liste" id="a-liste">
+        <li class="ligne ligne--haute" data-n="410" data-nom="Atelier Morel SARL" data-secteur="Bâtiment" data-zone="Auvergne-Rhône-Alpes" data-taille="petite" data-verif="1"><span class="ligne__n">0410</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Atelier Morel SARL</a><span class="ligne__meta">Menuiserie sur mesure · Lyon (69) · 10 à 49 pers.</span><span class="ligne__siren num">SIREN 123 456 789 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="409" data-nom="Brasserie du Quai SAS" data-secteur="Restauration" data-zone="Pays de la Loire" data-taille="petite" data-verif="1"><span class="ligne__n">0409</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Brasserie du Quai SAS</a><span class="ligne__meta">Restauration traditionnelle · Nantes (44) · 10 à 49 pers.</span><span class="ligne__siren num">SIREN 234 567 891 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="411" data-nom="Cabinet Lefèvre &amp; Associés" data-secteur="Expertise et conseil" data-zone="Hauts-de-France" data-taille="petite" data-verif="0"><span class="ligne__n">0411</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Cabinet Lefèvre &amp; Associés</a><span class="ligne__meta">Expertise comptable, paie · Lille (59) · 10 à 49 pers.</span><span class="ligne__siren num">SIREN 987 654 321 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--attente">En attente</span></span></li>
+        <li class="ligne ligne--haute" data-n="412" data-nom="Pâtisserie Duval" data-secteur="Alimentation" data-zone="Bretagne" data-taille="tpe" data-verif="0"><span class="ligne__n">0412</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Pâtisserie Duval</a><span class="ligne__meta">Pâtisserie, traiteur · Rennes (35) · 1 à 9 pers.</span><span class="ligne__siren num">SIREN 456 123 789 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--neutre">Non vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="388" data-nom="Numérique Garonne SAS" data-secteur="Services numériques" data-zone="Occitanie" data-taille="petite" data-verif="1"><span class="ligne__n">0388</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Numérique Garonne SAS</a><span class="ligne__meta">Maintenance informatique · Toulouse (31) · 10 à 49 pers.</span><span class="ligne__siren num">SIREN 345 678 912 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="361" data-nom="Imprimerie des Deux Rives" data-secteur="Impression" data-zone="Grand Est" data-taille="petite" data-verif="1"><span class="ligne__n">0361</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Imprimerie des Deux Rives</a><span class="ligne__meta">Impression, signalétique · Strasbourg (67) · 10 à 49 pers.</span><span class="ligne__siren num">SIREN 456 789 123 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="342" data-nom="Transports Vasseur &amp; Fils" data-secteur="Transport et logistique" data-zone="Hauts-de-France" data-taille="moyenne" data-verif="1"><span class="ligne__n">0342</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Transports Vasseur &amp; Fils</a><span class="ligne__meta">Transport routier de marchandises · Amiens (80) · 50 à 249 pers.</span><span class="ligne__siren num">SIREN 567 891 234 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="317" data-nom="Bureau d'études Aubrac" data-secteur="Bâtiment" data-zone="Auvergne-Rhône-Alpes" data-taille="tpe" data-verif="1"><span class="ligne__n">0317</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Bureau d'études Aubrac</a><span class="ligne__meta">Ingénierie du bâtiment · Clermont-Ferrand (63) · 1 à 9 pers.</span><span class="ligne__siren num">SIREN 678 912 345 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="296" data-nom="Électricité Lemaire" data-secteur="Bâtiment" data-zone="Île-de-France" data-taille="tpe" data-verif="0"><span class="ligne__n">0296</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Électricité Lemaire</a><span class="ligne__meta">Installation électrique · Versailles (78) · 1 à 9 pers.</span><span class="ligne__siren num">SIREN 789 123 456 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--neutre">Non vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="274" data-nom="Océane Conseil" data-secteur="Expertise et conseil" data-zone="Nouvelle-Aquitaine" data-taille="tpe" data-verif="0"><span class="ligne__n">0274</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Océane Conseil</a><span class="ligne__meta">Conseil en organisation · Bordeaux (33) · 1 à 9 pers.</span><span class="ligne__siren num">SIREN 891 234 567 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--attente">En attente</span></span></li>
+        <li class="ligne ligne--haute" data-n="251" data-nom="Logistique Tardy" data-secteur="Transport et logistique" data-zone="Île-de-France" data-taille="moyenne" data-verif="1"><span class="ligne__n">0251</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Logistique Tardy</a><span class="ligne__meta">Entreposage, messagerie · Gonesse (95) · 50 à 249 pers.</span><span class="ligne__siren num">SIREN 912 345 678 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--verifie">Vérifiée</span></span></li>
+        <li class="ligne ligne--haute" data-n="233" data-nom="Studio Fenwick Web" data-secteur="Services numériques" data-zone="Pays de la Loire" data-taille="tpe" data-verif="0"><span class="ligne__n">0233</span><div class="ligne__corps"><a class="ligne__nom" href="entreprise.html">Studio Fenwick Web</a><span class="ligne__meta">Création de sites, maintenance · Angers (49) · 1 à 9 pers.</span><span class="ligne__siren num">SIREN 123 987 654 (fictif)</span></div><span class="ligne__etat"><span class="statut statut--refuse">Refusée</span></span></li>
+      </ol>
+
+      <div class="a-vide" id="a-vide" hidden>
+        <p class="a-vide__titre">Aucune ligne du registre ne correspond.</p>
+        <p>Élargissez la zone, retirez un filtre ou cherchez par une partie du nom.</p>
+        <button class="btn btn--secondaire" type="button" id="a-vide-raz">Effacer les filtres</button>
+      </div>
+
+      <nav class="pagination a-pagination" id="a-pagination" aria-label="Pagination des résultats"></nav>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="bandeau-appel sur-bleu" aria-labelledby="appel">
+  <div class="conteneur bandeau-appel__grille">
+    <div>
+      <h2 id="appel">Faites contrôler votre entreprise, recevez votre sceau</h2>
+      <p>Gratuit. Le badge bleu atteste l'existence et le mandat, pas une opinion.</p>
+    </div>
+    <div class="rangee"><a class="btn btn--jaune" href="inscription.html">Créer un compte</a><a class="btn btn--clair" href="verification.html">Comment ça marche</a></div>
+  </div>
+</section>
+
+<footer class="pied sur-nuit">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div><a class="logo" href="index.html"><img src="img/logo-mark-clair.svg" alt="" width="40" height="40"><span><b>PME</b><span>-Online</span></span></a><p class="pied__mot">Le registre des PME françaises dont l'existence et le mandat sont contrôlés.</p></div>
+      <div><h2>Plateforme</h2><ul><li><a href="annuaire.html">Annuaire</a></li><li><a href="reseau.html">Réseau</a></li><li><a href="forum.html">Forum</a></li><li><a href="guide.html">Guide PME</a></li></ul></div>
+      <div><h2>Opportunités</h2><ul><li><a href="devis.html">Demander un devis</a></li><li><a href="appels-d-offres.html">Appels d'offres</a></li><li><a href="verification.html">Faire vérifier mon entreprise</a></li></ul></div>
+      <div><h2>Compte</h2><ul><li><a href="connexion.html">Connexion</a></li><li><a href="inscription.html">Créer un compte</a></li><li><a href="entreprise.html">Exemple de fiche</a></li></ul></div>
+    </div>
+    <div class="pied__bas"><span>PME-Online, version de travail</span><span class="chiffre">22/12/2026</span></div>
+  </div>
+</footer>
+
+<script src="js/base.js"></script>
+<script src="js/lot-a.js"></script>
+</body>
+</html>

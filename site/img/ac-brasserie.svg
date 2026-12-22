@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+<title>Brasserie artisanale : cuves de fermentation, comptoir et tireuses, fûts, ardoise</title>
+<defs>
+<pattern id="db" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.6" fill="#3B4C9E"/></pattern>
+<pattern id="dn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.3" fill="#17213D"/></pattern>
+<pattern id="hn" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 3h6" stroke="#17213D" stroke-width="1.3"/></pattern>
+<filter id="gr" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="8"/><feColorMatrix values="0 0 0 0 .957 0 0 0 0 .949 0 0 0 0 .925 0 0 0 -3.2 1.62"/></filter>
+</defs>
+<rect width="1200" height="700" fill="#F4F2EC"/>
+<g transform="translate(-4 3)" style="mix-blend-mode:multiply" fill="#3B4C9E">
+ <rect width="1200" height="560" fill="url(#db)"/>
+ <rect y="600" width="1200" height="100"/>
+ <!-- cuves : aplat bleu sur les corps -->
+ <rect x="620" y="60" width="150" height="380" rx="22"/><rect x="800" y="40" width="150" height="400" rx="22"/><rect x="980" y="70" width="150" height="370" rx="22"/>
+ <path d="M620 440l75 90 75-90zM800 440l75 90 75-90zM980 440l75 90 75-90z"/>
+ <rect x="60" y="90" width="380" height="190" fill="#F4F2EC"/><rect x="60" y="90" width="380" height="190" fill="url(#db)" opacity=".4"/>
+ <rect x="470" y="450" width="130" height="150"/>
+</g>
+<g fill="#17213D" stroke="#17213D" stroke-linejoin="round" stroke-linecap="round">
+ <!-- fanions -->
+ <path d="M0 40Q300 110 600 30T1200 50" fill="none" stroke-width="3"/>
+ <g stroke="none"><path d="M60 52l18 0-9 28z"/><path d="M140 66l18 2-10 28z"/><path d="M220 78l18 3-11 28z"/><path d="M300 80l18 2-10 28z"/><path d="M380 74l18 0-9 28z"/><path d="M460 60l18-3-6 28z"/><path d="M540 42l18-4-4 28z"/></g>
+ <!-- cuves -->
+ <g stroke-width="6" fill="none">
+  <rect x="616" y="56" width="150" height="384" rx="22"/><rect x="796" y="36" width="150" height="404" rx="22"/><rect x="976" y="66" width="150" height="374" rx="22"/>
+  <path d="M616 440l75 90 75-90M796 440l75 90 75-90M976 440l75 90 75-90"/>
+  <path d="M616 130h150M796 130h150M976 130h150M616 330h150M796 330h150M976 330h150" stroke-width="3"/>
+  <path d="M640 530v60M692 530v60M742 530v60M820 530v60M872 530v60M922 530v60M1000 530v60M1052 530v60M1102 530v60" stroke-width="9"/>
+ </g>
+ <g fill="#F4F2EC" stroke-width="4"><circle cx="691" cy="210" r="30"/><circle cx="871" cy="200" r="30"/><circle cx="1051" cy="220" r="30"/></g>
+ <g stroke-width="2.5" fill="none"><path d="M691 210l14-12M871 200l-14-14M1051 220l10 16"/><path d="M670 188a30 30 0 0 1 42 0" stroke-width="2"/></g>
+ <g stroke="none"><circle cx="640" cy="84" r="3.5"/><circle cx="670" cy="84" r="3.5"/><circle cx="700" cy="84" r="3.5"/><circle cx="730" cy="84" r="3.5"/><circle cx="820" cy="64" r="3.5"/><circle cx="850" cy="64" r="3.5"/><circle cx="880" cy="64" r="3.5"/><circle cx="910" cy="64" r="3.5"/><circle cx="1000" cy="94" r="3.5"/><circle cx="1030" cy="94" r="3.5"/><circle cx="1060" cy="94" r="3.5"/><circle cx="1090" cy="94" r="3.5"/></g>
+ <path d="M766 150h30M766 360h30M946 150h30M946 360h30" stroke-width="10" fill="none"/>
+ <path d="M560 6v440" stroke-width="12" fill="none"/><path d="M560 150h56M560 360h56" stroke-width="10" fill="none"/>
+ <rect x="1090" y="394" width="28" height="12" fill="#F4F2EC" stroke-width="3"/><text x="1104" y="404" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="9" stroke="none">T 18°</text>
+ <!-- enseigne drapeau -->
+ <path d="M56 86v8M440 86v8" stroke-width="3"/>
+ <rect x="60" y="94" width="380" height="186" fill="none" stroke-width="7"/>
+ <rect x="74" y="108" width="352" height="158" fill="none" stroke-width="2"/>
+ <text x="250" y="170" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="700" font-size="44" stroke="none">BRASSERIE</text>
+ <text x="250" y="226" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-weight="700" font-size="56" stroke="none">DU QUAI</text>
+ <text x="250" y="254" text-anchor="middle" font-family="IBM Plex Mono, Consolas, monospace" font-size="14" stroke="none">bière de Nantes · depuis 2011</text>
+ <!-- comptoir et tireuses -->
+ <rect x="40" y="420" width="520" height="40" stroke-width="3"/>
+ <rect x="40" y="460" width="520" height="140" fill="url(#hn)" stroke-width="5"/>
+ <path d="M120 460v140M240 460v140M360 460v140M480 460v140" stroke-width="3"/>
+ <path d="M90 396h420" stroke-width="12" fill="none"/>
+ <g stroke-width="3"><rect x="120" y="340" width="22" height="58" rx="6"/><rect x="190" y="340" width="22" height="58" rx="6"/><rect x="260" y="340" width="22" height="58" rx="6"/><rect x="330" y="340" width="22" height="58" rx="6"/><rect x="400" y="340" width="22" height="58" rx="6"/></g>
+ <g stroke="none"><circle cx="131" cy="332" r="9"/><circle cx="201" cy="332" r="9"/><circle cx="271" cy="332" r="9"/><circle cx="341" cy="332" r="9"/><circle cx="411" cy="332" r="9"/></g>
+ <!-- chopes -->
+ <g fill="#F4F2EC" stroke-width="4"><path d="M180 420l-8-52h50l-8 52z"/><path d="M222 380h16q10 0 10 14t-10 14h-14" fill="none"/><path d="M450 420l-8-48h46l-8 48z"/><path d="M488 384h14q10 0 10 12t-10 12h-12" fill="none"/></g>
+ <path d="M176 380h42M446 384h38" stroke-width="10" stroke="#F4F2EC"/>
+ <!-- fûts empilés -->
+ <g fill="#F4F2EC" stroke-width="5"><ellipse cx="530" cy="520" rx="62" ry="66"/><ellipse cx="530" cy="520" rx="62" ry="66" fill="url(#dn)" opacity=".35" stroke="none"/><ellipse cx="530" cy="520" rx="30" ry="32" stroke-width="3"/></g>
+ <g fill="#F4F2EC" stroke-width="5"><rect x="580" y="474" width="130" height="126" rx="10"/><path d="M580 506h130M580 568h130" fill="none"/><ellipse cx="645" cy="474" rx="65" ry="12"/></g>
+ <g fill="#F4F2EC" stroke-width="5"><rect x="710" y="500" width="110" height="100" rx="10"/><path d="M710 528h110M710 572h110" fill="none"/></g>
+ <!-- caisses de bouteilles -->
+ <g fill="#F4F2EC" stroke-width="4"><rect x="860" y="540" width="200" height="60"/><rect x="1070" y="540" width="120" height="60"/></g>
+ <g stroke-width="2" fill="none"><path d="M880 540v-48M910 540v-48M940 540v-48M970 540v-48M1000 540v-48M1030 540v-48" stroke-width="14"/><path d="M880 492v-14M910 492v-14M940 492v-14M970 492v-14M1000 492v-14M1030 492v-14" stroke-width="7"/></g>
+ <path d="M0 600h1200" stroke-width="5"/>
+ <!-- ardoise -->
+ <rect x="60" y="294" width="14" height="0"/>
+</g>
+<rect width="1200" height="700" filter="url(#gr)" opacity=".9"/>
+</svg>

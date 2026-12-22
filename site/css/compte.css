@@ -1,0 +1,77 @@
+/* PME-Online - connexion et inscription */
+.pied__mot { margin-top: var(--e4); max-width: 32ch; }
+.entete .btn[aria-current="page"] { --b-fond: var(--nuit); --b-bord: var(--nuit); --b-texte: var(--papier); }
+.c-page { padding-block: var(--e10) var(--e20); }
+.c-grille { display: grid; gap: var(--e10); align-items: start; }
+@media (min-width: 960px) { .c-grille { grid-template-columns: 5fr 4fr; gap: var(--e16); padding-top: var(--e6); } }
+.c-grille--insc { }
+@media (min-width: 960px) { .c-grille--insc { grid-template-columns: 4fr 6fr; } }
+.c-num { color: var(--prune); font-size: var(--t-s); margin-bottom: var(--e3); }
+.c-feuille { background: var(--papier-clair); border: var(--filet-1); border-top: var(--filet-double); padding: var(--e6) var(--e5) var(--e8); }
+@media (min-width: 600px) { .c-feuille { padding: var(--e8) var(--e10) var(--e10); } }
+.c-feuille h1 { margin-bottom: var(--e3); }
+.c-etapes-bloc h1 { margin-bottom: var(--e4); max-width: 12ch; }
+.c-form { display: grid; gap: var(--e5); margin-top: var(--e6); }
+.c-form .btn { justify-self: start; }
+.c-note { margin: 0; }
+.c-bas { margin: var(--e8) 0 0; padding-top: var(--e5); border-top: 1.5px dotted var(--filet-fort); display: flex; flex-wrap: wrap; gap: var(--e3); align-items: center; }
+.c-ligne { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--e2) var(--e5); }
+.c-lien { background: none; border: 0; padding: var(--e2) 0; min-height: 44px; font: 600 var(--t-s) var(--f-texte); color: var(--bleu); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.c-lien:hover { color: var(--prune); }
+.c-mdp { position: relative; }
+.c-mdp input { padding-right: 104px; }
+.c-voir { position: absolute; right: 4px; top: 4px; bottom: 4px; min-width: 88px; background: transparent; border: 0; border-left: 1.5px solid var(--filet); font: 600 var(--t-s) var(--f-texte); color: var(--bleu); cursor: pointer; padding: 0 var(--e3); }
+.c-voir:hover { color: var(--prune); background: var(--ciel-clair); }
+.champ .erreur[hidden], .message[hidden], .c-form[hidden], .btn[hidden], .erreur[hidden] { display: none; }
+.champ--erreur input { border-color: var(--prune); }
+.c-form [aria-invalid="true"] { border-color: var(--prune); border-width: 2px; }
+.c-cgu-e { margin: calc(var(--e3) * -1) 0 0; color: var(--prune); font-weight: 600; font-size: var(--t-s); }
+.c-cgu-e::before { content: "Erreur : "; }
+
+/* Panneau de registre (connexion) */
+.c-registre { display: grid; gap: var(--e6); }
+.c-page-reg { border: var(--filet-1); padding: var(--e6) var(--e5) var(--e6) 96px; min-height: 320px; }
+.c-page-reg::before { left: 72px; }
+.c-reg-titre { font-family: var(--f-titre); font-weight: 600; font-size: var(--t-xl); margin: 0 0 var(--e5); line-height: 32px; }
+.c-reg-liste { list-style: none; margin: 0; padding: 0; }
+.c-reg-liste li { line-height: 32px; min-height: 32px; }
+.c-reg-liste .num { position: absolute; left: -96px; width: 72px; text-align: center; color: var(--encre-2); font-size: var(--t-xs); }
+.c-reg-liste li { position: relative; }
+.c-reg-texte { color: var(--encre-2); max-width: 40ch; }
+@media (max-width: 599px) { .c-page-reg { padding-left: 76px; } .c-page-reg::before { left: 52px; } .c-reg-liste .num { left: -76px; width: 52px; } }
+
+/* Inscription : étapes */
+.c-etapes { margin-top: var(--e8); }
+.c-etapes .ligne { grid-template-columns: 72px 1fr; }
+.c-etapes .ligne__n { font-size: var(--t-m); }
+.c-etapes .ligne:hover { background: transparent; }
+.c-etapes .ligne[aria-current="step"] { background: var(--ciel); }
+.c-etapes .ligne[aria-current="step"] .ligne__n { color: var(--prune); font-weight: 600; }
+.c-etapes .ligne[data-fait="1"] .ligne__nom::after { content: "  \2713"; color: var(--bleu); }
+.c-etapes .ligne:not([aria-current="step"]):not([data-fait="1"]) .ligne__nom { color: var(--encre-2); }
+@media (max-width: 599px) { .c-etapes .ligne { grid-template-columns: 52px 1fr; } }
+.c-etat { margin: 0; color: var(--encre-2); font-size: var(--t-s); }
+.c-pas { border: 0; padding: 0; margin: 0; min-width: 0; display: grid; gap: var(--e5); }
+.c-pas legend { font-family: var(--f-titre); font-weight: 600; font-size: var(--t-xl); line-height: 1.15; padding: 0; margin-bottom: var(--e5); }
+.js .c-pas[hidden] { display: none; }
+.c-deux { display: grid; gap: var(--e5); }
+@media (min-width: 600px) { .c-deux { grid-template-columns: 1fr 1fr; } }
+.c-choix { display: grid; gap: var(--e3); }
+.c-option { display: grid; grid-template-columns: 24px 1fr; gap: var(--e4); padding: var(--e4) var(--e5); border: 1.5px solid var(--filet-fort); background: var(--papier); cursor: pointer; transition: background-color var(--d-1) var(--ease), border-color var(--d-1) var(--ease); }
+.c-option:hover { border-color: var(--encre); background: #fff; }
+.c-option input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--prune); }
+.c-option:has(input:checked) { border: 2px solid var(--prune); background: #fff; padding: calc(var(--e4) - .5px) calc(var(--e5) - .5px); }
+.c-option:has(input:focus-visible) { outline: 3px solid var(--prune); outline-offset: 3px; }
+.c-option__corps { display: grid; gap: var(--e1); }
+.c-option__corps strong { font-family: var(--f-titre); font-size: var(--t-l); line-height: 1.2; }
+.c-option__corps span { color: var(--encre-2); font-size: var(--t-s); }
+.c-nav { margin-top: var(--e3); }
+.c-force { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: var(--e1); }
+.c-force i { height: 6px; background: var(--filet); }
+.c-force[data-niveau="1"] i:nth-child(-n+1) { background: var(--prune); }
+.c-force[data-niveau="2"] i:nth-child(-n+2) { background: var(--jaune); outline: 1px solid var(--nuit); outline-offset: -1px; }
+.c-force[data-niveau="3"] i:nth-child(-n+3), .c-force[data-niveau="4"] i { background: var(--bleu); }
+.c-fin { display: grid; grid-template-columns: auto 1fr; gap: var(--e6); align-items: start; padding-top: var(--e4); }
+.c-fin__num { font-size: var(--t-2xl); color: var(--prune); border: 4px double var(--prune); padding: var(--e2) var(--e3); margin: 0; transform: rotate(-4deg); line-height: 1; }
+.c-fin[hidden] { display: none; }
+@media (max-width: 599px) { .c-fin { grid-template-columns: 1fr; } .c-fin__num { justify-self: start; } }
